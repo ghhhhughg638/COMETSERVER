@@ -2,6 +2,13 @@
 
 Comet Server 的 Windows x64 与 Linux x86_64 二进制发行版，附带中文管理后台。公开发行仓库只提供编译后的服务端程序、配置和网页，不包含项目源码。
 
+## 2026-12-16 · Comet 4.7.5 公开版数据更新
+
+- 卡库新增 262 种卡牌，含新 DIY 内容和 XP-80 露露贝尔。卡组代码表新增 302 项，更新 U-2336 等卡牌的映射。
+- Windows 和 Linux 沿用 11 月 30 日公开版程序，首次部署的版本配置更新为 `Comet 4.7.5`。此包不包含正式服专用的在线验证服务。
+- **旧服升级前请停服并备份数据库、config.yaml 和 config 目录。** 163 个旧代码的卡牌对应关系发生变化，详见 [代码对照表](DECK-CODE-CHANGES.tsv)。已有卡组不会自动迁移，请先在副本上核对卡组。
+- 保留原有账号和密钥配置，在 config.yaml 的 game.version 列表中设置 `Comet 4.7.5`，同时更新 config/library_template.json 和 config/deck_code_library.json 后重启。自定义卡库请先合并改动。
+
 ## 下载
 
 点击仓库页面的 **Code → Download ZIP**，或 `git clone` 整个仓库，解压到一个可写入的独立文件夹。
@@ -24,7 +31,7 @@ Linux x86_64 版本是 `CometServer-linux-x86_64`，需要 glibc 2.38 或更新�
 ## 首次启动
 
 1. 运行一次 `CometServer.exe`。如果旁边没有 `config.yaml`，程序会创建它并退出。
-2. 编辑 `config.yaml`，检查监听地址和端口（默认 `0.0.0.0:5231`，会监听本机所有网络接口，请按实际部署设置防火墙）。
+2. 编辑 `config.yaml`，检查监听地址和端口（默认 `127.0.0.1:5231`，仅本机可访问）。
 3. 创建主管理员（会提示输入至少 10 位密码）：
 
    ```

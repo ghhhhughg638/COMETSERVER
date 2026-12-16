@@ -28,7 +28,7 @@ chmod +x CometServer-linux-x86_64
 ./CometServer-linux-x86_64
 ```
 
-旁边没有 `config.yaml` 时，程序会创建它并退出；检查监听地址和端口（默认 `0.0.0.0:5231`，监听所有网卡，请配置防火墙），然后创建主管理员（会提示输入至少 10 位密码）：
+旁边没有 `config.yaml` 时，程序会创建它并退出；检查监听地址和端口（默认 `127.0.0.1:5231`，仅本机可访问），然后创建主管理员（会提示输入至少 10 位密码）：
 
 ```bash
 ./CometServer-linux-x86_64 --create-admin 你的名字 --owner

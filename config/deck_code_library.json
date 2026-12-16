@@ -1,2034 +1,4 @@
 {
-  "xb": {
-    "card": "card_event_surging_power",
-    "deck_code_id": "xb",
-    "ID": 0
-  },
-  "xc": {
-    "card": "card_unit_1st_defense_battalion",
-    "deck_code_id": "xc",
-    "ID": 0
-  },
-  "xd": {
-    "card": "card_unit_2nd_infantry_regiment_usa",
-    "deck_code_id": "xd",
-    "ID": 0
-  },
-  "xe": {
-    "card": "card_unit_the_bleeders",
-    "deck_code_id": "xe",
-    "ID": 0
-  },
-  "xf": {
-    "card": "card_unit_defiant_mk_i",
-    "deck_code_id": "xf",
-    "ID": 0
-  },
-  "xg": {
-    "card": "card_unit_britain_25_pounder_home",
-    "deck_code_id": "xg",
-    "ID": 0
-  },
-  "xh": {
-    "card": "card_event_keep_calm",
-    "deck_code_id": "xh",
-    "ID": 0
-  },
-  "xi": {
-    "card": "card_unit_white_guard",
-    "deck_code_id": "xi",
-    "ID": 0
-  },
-  "xj": {
-    "card": "card_event_maginot_line",
-    "deck_code_id": "xj",
-    "ID": 0
-  },
-  "xk": {
-    "card": "card_event_the_peoples_army",
-    "deck_code_id": "xk",
-    "ID": 0
-  },
-  "xl": {
-    "card": "card_unit_132nd_omsk",
-    "deck_code_id": "xl",
-    "ID": 0
-  },
-  "xm": {
-    "card": "card_unit_55th_rifles",
-    "deck_code_id": "xm",
-    "ID": 0
-  },
-  "xn": {
-    "card": "card_unit_tupolev_tb_3",
-    "deck_code_id": "xn",
-    "ID": 0
-  },
-  "xo": {
-    "card": "card_unit_panzer_i_a",
-    "deck_code_id": "xo",
-    "ID": 0
-  },
-  "xp": {
-    "card": "card_unit_30_infantry_regiment",
-    "deck_code_id": "xp",
-    "ID": 0
-  },
-  "xq": {
-    "card": "card_unit_18_infantry_regiment",
-    "deck_code_id": "xq",
-    "ID": 0
-  },
-  "xr": {
-    "card": "card_event_minor_nation_conquest",
-    "deck_code_id": "xr",
-    "ID": 0
-  },
-  "xs": {
-    "card": "card_unit_italian_air_home",
-    "deck_code_id": "xs",
-    "ID": 0
-  },
-  "xt": {
-    "card": "card_unit_12th_ulan",
-    "deck_code_id": "xt",
-    "ID": 0
-  },
-  "xu": {
-    "card": "card_event_swift_victory",
-    "deck_code_id": "xu",
-    "ID": 0
-  },
-  "xv": {
-    "card": "card_unit_73rd_infantry_regiment",
-    "deck_code_id": "xv",
-    "ID": 0
-  },
-  "xw": {
-    "card": "card_unit_8th_infantry_regiment",
-    "deck_code_id": "xw",
-    "ID": 0
-  },
-  "xx": {
-    "card": "card_unit_kawasaki_ki_10",
-    "deck_code_id": "xx",
-    "ID": 0
-  },
-  "xy": {
-    "card": "card_unit_36_kradschutzen",
-    "deck_code_id": "xy",
-    "ID": 0
-  },
-  "xz": {
-    "card": "card_unit_oita_regiment",
-    "deck_code_id": "xz",
-    "ID": 0
-  },
-  "xA": {
-    "card": "card_unit_15th_engineers",
-    "deck_code_id": "xA",
-    "ID": 0
-  },
-  "xB": {
-    "card": "card_event_your_courage",
-    "deck_code_id": "xB",
-    "ID": 0
-  },
-  "xC": {
-    "card": "card_unit_pb2y_coronado_bal",
-    "deck_code_id": "xC",
-    "ID": 0
-  },
-  "xD": {
-    "card": "card_unit_mosquito_bomber_bal",
-    "deck_code_id": "xD",
-    "ID": 0
-  },
-  "xE": {
-    "card": "card_unit_ki_61_i_tei_bal",
-    "deck_code_id": "xE",
-    "ID": 0
-  },
-  "xF": {
-    "card": "card_unit_fw_190_f8_bal",
-    "deck_code_id": "xF",
-    "ID": 0
-  },
-  "xG": {
-    "card": "card_unit_flammpanzer_bal",
-    "deck_code_id": "xG",
-    "ID": 0
-  },
-  "xH": {
-    "card": "card_unit_cyclone_division_bal",
-    "deck_code_id": "xH",
-    "ID": 0
-  },
-  "xI": {
-    "card": "card_unit_char_b1_bis_bal",
-    "deck_code_id": "xI",
-    "ID": 0
-  },
-  "xJ": {
-    "card": "card_unit_99th_kholm_bal",
-    "deck_code_id": "xJ",
-    "ID": 0
-  },
-  "xK": {
-    "card": "card_unit_152mm_howitzer_gun_bal",
-    "deck_code_id": "xK",
-    "ID": 0
-  },
-  "xL": {
-    "card": "card_unit_117th_zhytomyr_bal",
-    "deck_code_id": "xL",
-    "ID": 0
-  },
-  "xM": {
-    "card": "card_event_kriegsmarine_bal",
-    "deck_code_id": "xM",
-    "ID": 0
-  },
-  "xN": {
-    "card": "card_event_jungle_warfare_bal",
-    "deck_code_id": "xN",
-    "ID": 0
-  },
-  "xO": {
-    "card": "card_event_crossfire_bal",
-    "deck_code_id": "xO",
-    "ID": 0
-  },
-  "xP": {
-    "card": "card_event_banzai_charge_bal",
-    "deck_code_id": "xP",
-    "ID": 0
-  },
-  "xQ": {
-    "card": "card_unit_french_75_bal",
-    "deck_code_id": "xQ",
-    "ID": 0
-  },
-  "xR": {
-    "card": "card_unit_114th_infantry_regiment_bal",
-    "deck_code_id": "xR",
-    "ID": 0
-  },
-  "xS": {
-    "card": "card_unit_caproni_ca_133",
-    "deck_code_id": "xS",
-    "ID": 0
-  },
-  "xT": {
-    "card": "card_location_concrete_bunker_neutral",
-    "deck_code_id": "xT",
-    "ID": 0
-  },
-  "xU": {
-    "card": "card_unit_the_silent_seventh",
-    "deck_code_id": "xU",
-    "ID": 0
-  },
-  "xV": {
-    "card": "card_unit_maori_battalion",
-    "deck_code_id": "xV",
-    "ID": 0
-  },
-  "xW": {
-    "card": "card_unit_flaming_matilda_anzac",
-    "deck_code_id": "xW",
-    "ID": 0
-  },
-  "xX": {
-    "card": "card_unit_dingo_armored_car",
-    "deck_code_id": "xX",
-    "ID": 0
-  },
-  "xY": {
-    "card": "card_unit_coastwatchers",
-    "deck_code_id": "xY",
-    "ID": 0
-  },
-  "xZ": {
-    "card": "card_unit_anzac_special_fighter",
-    "deck_code_id": "xZ",
-    "ID": 0
-  },
-  "y0": {
-    "card": "card_unit_anzac_hurricane_ii_c_trop",
-    "deck_code_id": "y0",
-    "ID": 0
-  },
-  "y1": {
-    "card": "card_unit_6th_brigade_nz",
-    "deck_code_id": "y1",
-    "ID": 0
-  },
-  "y2": {
-    "card": "card_unit_2_2nd_pioneers",
-    "deck_code_id": "y2",
-    "ID": 0
-  },
-  "y3": {
-    "card": "card_unit_27th_mg_battalion",
-    "deck_code_id": "y3",
-    "ID": 0
-  },
-  "y4": {
-    "card": "card_unit_17th_infantry_brigade",
-    "deck_code_id": "y4",
-    "ID": 0
-  },
-  "y5": {
-    "card": "card_unit_16th_infantry_brigade",
-    "deck_code_id": "y5",
-    "ID": 0
-  },
-  "y6": {
-    "card": "card_unit_14th_brigade_nz",
-    "deck_code_id": "y6",
-    "ID": 0
-  },
-  "y7": {
-    "card": "card_event_z_special_unit",
-    "deck_code_id": "y7",
-    "ID": 0
-  },
-  "y8": {
-    "card": "card_event_the_double_sunrise",
-    "deck_code_id": "y8",
-    "ID": 0
-  },
-  "y9": {
-    "card": "card_event_task_force_44",
-    "deck_code_id": "y9",
-    "ID": 0
-  },
-  "ya": {
-    "card": "card_event_hmas_warramunga",
-    "deck_code_id": "ya",
-    "ID": 0
-  },
-  "yb": {
-    "card": "card_event_guerilla_warfare_school",
-    "deck_code_id": "yb",
-    "ID": 0
-  },
-  "yc": {
-    "card": "card_event_anzac_spirit",
-    "deck_code_id": "yc",
-    "ID": 0
-  },
-  "yd": {
-    "card": "card_event_aans",
-    "deck_code_id": "yd",
-    "ID": 0
-  },
-  "ye": {
-    "card": "card_unit_wespe_desert_bal",
-    "deck_code_id": "ye",
-    "ID": 0
-  },
-  "yf": {
-    "card": "card_unit_type_3_chi_nu_bal",
-    "deck_code_id": "yf",
-    "ID": 0
-  },
-  "yg": {
-    "card": "card_unit_spitfire_mk_v_pol_bal",
-    "deck_code_id": "yg",
-    "ID": 0
-  },
-  "yh": {
-    "card": "card_unit_m3_grant_brit_bal",
-    "deck_code_id": "yh",
-    "ID": 0
-  },
-  "yi": {
-    "card": "card_unit_heinkel_he_219_bal",
-    "deck_code_id": "yi",
-    "ID": 0
-  },
-  "yj": {
-    "card": "card_unit_heinkel_he_111_waw_bal",
-    "deck_code_id": "yj",
-    "ID": 0
-  },
-  "yk": {
-    "card": "card_unit_17_pounder_bal",
-    "deck_code_id": "yk",
-    "ID": 0
-  },
-  "yl": {
-    "card": "card_unit_12th_infantry_regiment_bal",
-    "deck_code_id": "yl",
-    "ID": 0
-  },
-  "ym": {
-    "card": "card_unit_11th_infantry_regiment_bal",
-    "deck_code_id": "ym",
-    "ID": 0
-  },
-  "yn": {
-    "card": "card_event_winter_offensive_bal",
-    "deck_code_id": "yn",
-    "ID": 0
-  },
-  "yo": {
-    "card": "card_event_island_fighting_bal",
-    "deck_code_id": "yo",
-    "ID": 0
-  },
-  "yp": {
-    "card": "card_event_for_precision_bombing_bal",
-    "deck_code_id": "yp",
-    "ID": 0
-  },
-  "yq": {
-    "card": "card_event_cadet_nurse_corps_bal",
-    "deck_code_id": "yq",
-    "ID": 0
-  },
-  "yr": {
-    "card": "card_event_bpf_bal",
-    "deck_code_id": "yr",
-    "ID": 0
-  },
-  "ys": {
-    "card": "card_event_us_weather_bureau",
-    "deck_code_id": "ys",
-    "ID": 0
-  },
-  "yt": {
-    "card": "card_unit_duck_us",
-    "deck_code_id": "yt",
-    "ID": 0
-  },
-  "yu": {
-    "card": "card_unit_kingfisher_us",
-    "deck_code_id": "yu",
-    "ID": 0
-  },
-  "yv": {
-    "card": "card_event_naval_battle",
-    "deck_code_id": "yv",
-    "ID": 0
-  },
-  "yw": {
-    "card": "card_event_quinine",
-    "deck_code_id": "yw",
-    "ID": 0
-  },
-  "yx": {
-    "card": "card_event_surprise_engagement",
-    "deck_code_id": "yx",
-    "ID": 0
-  },
-  "yy": {
-    "card": "card_unit_10th_armored_infantry",
-    "deck_code_id": "yy",
-    "ID": 0
-  },
-  "yz": {
-    "card": "card_unit_162nd_regiment",
-    "deck_code_id": "yz",
-    "ID": 0
-  },
-  "yA": {
-    "card": "card_unit_318th_regiment",
-    "deck_code_id": "yA",
-    "ID": 0
-  },
-  "yB": {
-    "card": "card_unit_6th_marine_regiment",
-    "deck_code_id": "yB",
-    "ID": 0
-  },
-  "yC": {
-    "card": "card_unit_steel_panthers",
-    "deck_code_id": "yC",
-    "ID": 0
-  },
-  "yD": {
-    "card": "card_unit_wolfhounds",
-    "deck_code_id": "yD",
-    "ID": 0
-  },
-  "yE": {
-    "card": "card_unit_universal_carrier",
-    "deck_code_id": "yE",
-    "ID": 0
-  },
-  "yF": {
-    "card": "card_unit_stirling_mk_iii",
-    "deck_code_id": "yF",
-    "ID": 0
-  },
-  "yG": {
-    "card": "card_unit_royal_sussex_regiment",
-    "deck_code_id": "yG",
-    "ID": 0
-  },
-  "yH": {
-    "card": "card_unit_no_46_commando",
-    "deck_code_id": "yH",
-    "ID": 0
-  },
-  "yI": {
-    "card": "card_unit_monmouthshire_regiment",
-    "deck_code_id": "yI",
-    "ID": 0
-  },
-  "yJ": {
-    "card": "card_unit_meteor",
-    "deck_code_id": "yJ",
-    "ID": 0
-  },
-  "yK": {
-    "card": "card_unit_highland_light_infantry",
-    "deck_code_id": "yK",
-    "ID": 0
-  },
-  "yL": {
-    "card": "card_unit_46th_indian_brigade",
-    "deck_code_id": "yL",
-    "ID": 0
-  },
-  "yM": {
-    "card": "card_event_seac",
-    "deck_code_id": "yM",
-    "ID": 0
-  },
-  "yN": {
-    "card": "card_event_planned_attack",
-    "deck_code_id": "yN",
-    "ID": 0
-  },
-  "yO": {
-    "card": "card_event_colossus",
-    "deck_code_id": "yO",
-    "ID": 0
-  },
-  "yP": {
-    "card": "card_event_area_bombardment",
-    "deck_code_id": "yP",
-    "ID": 0
-  },
-  "yQ": {
-    "card": "card_unit_uusimaa_regiment",
-    "deck_code_id": "yQ",
-    "ID": 0
-  },
-  "yR": {
-    "card": "card_event_salpa_line",
-    "deck_code_id": "yR",
-    "ID": 0
-  },
-  "yS": {
-    "card": "card_unit_2e_zouaves",
-    "deck_code_id": "yS",
-    "ID": 0
-  },
-  "yT": {
-    "card": "card_event_provence_landing",
-    "deck_code_id": "yT",
-    "ID": 0
-  },
-  "yU": {
-    "card": "card_event_do_or_die",
-    "deck_code_id": "yU",
-    "ID": 0
-  },
-  "yV": {
-    "card": "card_event_form_battle_line",
-    "deck_code_id": "yV",
-    "ID": 0
-  },
-  "yW": {
-    "card": "card_event_irregular_recruits",
-    "deck_code_id": "yW",
-    "ID": 0
-  },
-  "yX": {
-    "card": "card_event_soviet_military_research",
-    "deck_code_id": "yX",
-    "ID": 0
-  },
-  "yY": {
-    "card": "card_unit_1034th_regiment",
-    "deck_code_id": "yY",
-    "ID": 0
-  },
-  "yZ": {
-    "card": "card_unit_1081th_smolensk",
-    "deck_code_id": "yZ",
-    "ID": 0
-  },
-  "z0": {
-    "card": "card_unit_216th_guards",
-    "deck_code_id": "z0",
-    "ID": 0
-  },
-  "z1": {
-    "card": "card_unit_511th_regiment",
-    "deck_code_id": "z1",
-    "ID": 0
-  },
-  "z2": {
-    "card": "card_unit_641st_rifles",
-    "deck_code_id": "z2",
-    "ID": 0
-  },
-  "z3": {
-    "card": "card_unit_669th_rifle_regiment",
-    "deck_code_id": "z3",
-    "ID": 0
-  },
-  "z4": {
-    "card": "card_unit_866th_rifles",
-    "deck_code_id": "z4",
-    "ID": 0
-  },
-  "z5": {
-    "card": "card_unit_909th_roslavl",
-    "deck_code_id": "z5",
-    "ID": 0
-  },
-  "z6": {
-    "card": "card_unit_windhund_division",
-    "deck_code_id": "z6",
-    "ID": 0
-  },
-  "z7": {
-    "card": "card_unit_katzmann",
-    "deck_code_id": "z7",
-    "ID": 0
-  },
-  "z8": {
-    "card": "card_unit_heinkel_he_59",
-    "deck_code_id": "z8",
-    "ID": 0
-  },
-  "z9": {
-    "card": "card_unit_fw_190_ta_152",
-    "deck_code_id": "z9",
-    "ID": 0
-  },
-  "za": {
-    "card": "card_unit_3_panzergrenadier",
-    "deck_code_id": "za",
-    "ID": 0
-  },
-  "zb": {
-    "card": "card_unit_182_landwehr",
-    "deck_code_id": "zb",
-    "ID": 0
-  },
-  "zc": {
-    "card": "card_unit_102_grenadier",
-    "deck_code_id": "zc",
-    "ID": 0
-  },
-  "zd": {
-    "card": "card_unit_blue_legion",
-    "deck_code_id": "zd",
-    "ID": 0
-  },
-  "ze": {
-    "card": "card_event_sustained_pressure",
-    "deck_code_id": "ze",
-    "ID": 0
-  },
-  "zf": {
-    "card": "card_event_german_counterattack",
-    "deck_code_id": "zf",
-    "ID": 0
-  },
-  "zg": {
-    "card": "card_event_detailed_recon",
-    "deck_code_id": "zg",
-    "ID": 0
-  },
-  "zh": {
-    "card": "card_event_claim_objective",
-    "deck_code_id": "zh",
-    "ID": 0
-  },
-  "zi": {
-    "card": "card_event_anders_army",
-    "deck_code_id": "zi",
-    "ID": 0
-  },
-  "zj": {
-    "card": "card_unit_6th_infantry_brigade",
-    "deck_code_id": "zj",
-    "ID": 0
-  },
-  "zk": {
-    "card": "card_unit_93rd_messina",
-    "deck_code_id": "zk",
-    "ID": 0
-  },
-  "zl": {
-    "card": "card_event_regia_marina",
-    "deck_code_id": "zl",
-    "ID": 0
-  },
-  "zm": {
-    "card": "card_event_cruiser_scouts",
-    "deck_code_id": "zm",
-    "ID": 0
-  },
-  "zn": {
-    "card": "card_event_imperial_research",
-    "deck_code_id": "zn",
-    "ID": 0
-  },
-  "zo": {
-    "card": "card_event_out_of_the_sun",
-    "deck_code_id": "zo",
-    "ID": 0
-  },
-  "zp": {
-    "card": "card_event_shinyo_motorboats",
-    "deck_code_id": "zp",
-    "ID": 0
-  },
-  "zq": {
-    "card": "card_event_special_attack",
-    "deck_code_id": "zq",
-    "ID": 0
-  },
-  "zr": {
-    "card": "card_unit_102nd_infantry_regiment",
-    "deck_code_id": "zr",
-    "ID": 0
-  },
-  "zs": {
-    "card": "card_unit_238th_regiment",
-    "deck_code_id": "zs",
-    "ID": 0
-  },
-  "zt": {
-    "card": "card_unit_38th_independent",
-    "deck_code_id": "zt",
-    "ID": 0
-  },
-  "zu": {
-    "card": "card_unit_78th_yongsan",
-    "deck_code_id": "zu",
-    "ID": 0
-  },
-  "zv": {
-    "card": "card_unit_kawanishi_h8k",
-    "deck_code_id": "zv",
-    "ID": 0
-  },
-  "zw": {
-    "card": "card_unit_murase_battalion",
-    "deck_code_id": "zw",
-    "ID": 0
-  },
-  "zx": {
-    "card": "card_unit_raaf_walrus",
-    "deck_code_id": "zx",
-    "ID": 0
-  },
-  "zy": {
-    "card": "card_unit_mosquito_bal",
-    "deck_code_id": "zy",
-    "ID": 0
-  },
-  "zz": {
-    "card": "card_unit_king_tiger_ii_bal",
-    "deck_code_id": "zz",
-    "ID": 0
-  },
-  "zA": {
-    "card": "card_unit_1er_regiment_etranger_bal",
-    "deck_code_id": "zA",
-    "ID": 0
-  },
-  "zB": {
-    "card": "card_unit_the_biscuit_boys",
-    "deck_code_id": "zB",
-    "ID": 0
-  },
-  "zC": {
-    "card": "card_unit_3rd_morskoi_pekhoty",
-    "deck_code_id": "zC",
-    "ID": 0
-  },
-  "zD": {
-    "card": "card_brawl_test1",
-    "deck_code_id": "zD",
-    "ID": 0
-  },
-  "zE": {
-    "card": "card_sideeffect_holder_left",
-    "deck_code_id": "zE",
-    "ID": 0
-  },
-  "zF": {
-    "card": "card_sideeffect_holder_right",
-    "deck_code_id": "zF",
-    "ID": 0
-  },
-  "zG": {
-    "card": "card_unit_the_silent_seventh_vet",
-    "deck_code_id": "zG",
-    "ID": 0
-  },
-  "zH": {
-    "card": "card_unit_raaf_walrus_vet",
-    "deck_code_id": "zH",
-    "ID": 0
-  },
-  "zI": {
-    "card": "card_unit_6th_brigade_nz_vet",
-    "deck_code_id": "zI",
-    "ID": 0
-  },
-  "zJ": {
-    "card": "card_unit_16th_infantry_brigade_vet",
-    "deck_code_id": "zJ",
-    "ID": 0
-  },
-  "zK": {
-    "card": "card_unit_hampshire_regiment_bal",
-    "deck_code_id": "zK",
-    "ID": 0
-  },
-  "zL": {
-    "card": "card_unit_92_infantry_regiment_bal",
-    "deck_code_id": "zL",
-    "ID": 0
-  },
-  "zM": {
-    "card": "card_unit_740th_rifle_regiment_bal",
-    "deck_code_id": "zM",
-    "ID": 0
-  },
-  "zN": {
-    "card": "card_unit_4tp_bal",
-    "deck_code_id": "zN",
-    "ID": 0
-  },
-  "zO": {
-    "card": "card_unit_41st_infantry_regiment_bal",
-    "deck_code_id": "zO",
-    "ID": 0
-  },
-  "zP": {
-    "card": "card_unit_361_light_regiment_bal",
-    "deck_code_id": "zP",
-    "ID": 0
-  },
-  "zQ": {
-    "card": "card_unit_151st_infantry_regiment_bal",
-    "deck_code_id": "zQ",
-    "ID": 0
-  },
-  "zR": {
-    "card": "card_event_retribution1",
-    "deck_code_id": "zR",
-    "ID": 0
-  },
-  "zS": {
-    "card": "card_event_retribution10",
-    "deck_code_id": "zS",
-    "ID": 0
-  },
-  "zT": {
-    "card": "card_event_retribution12",
-    "deck_code_id": "zT",
-    "ID": 0
-  },
-  "zU": {
-    "card": "card_event_retribution13",
-    "deck_code_id": "zU",
-    "ID": 0
-  },
-  "zV": {
-    "card": "card_event_retribution2",
-    "deck_code_id": "zV",
-    "ID": 0
-  },
-  "zW": {
-    "card": "card_event_retribution3",
-    "deck_code_id": "zW",
-    "ID": 0
-  },
-  "zX": {
-    "card": "card_event_retribution4",
-    "deck_code_id": "zX",
-    "ID": 0
-  },
-  "zY": {
-    "card": "card_event_retribution5",
-    "deck_code_id": "zY",
-    "ID": 0
-  },
-  "zZ": {
-    "card": "card_event_retribution6",
-    "deck_code_id": "zZ",
-    "ID": 0
-  },
-  "z": {
-    "card": "card_event_retribution7",
-    "deck_code_id": "z",
-    "ID": 0
-  },
-  "A0": {
-    "card": "card_event_retribution8",
-    "deck_code_id": "A0",
-    "ID": 0
-  },
-  "A1": {
-    "card": "card_event_retribution9",
-    "deck_code_id": "A1",
-    "ID": 0
-  },
-  "A2": {
-    "card": "card_event_the_end_is_near_skirm",
-    "deck_code_id": "A2",
-    "ID": 0
-  },
-  "A3": {
-    "card": "card_event_strike_at_the_heart_skirm",
-    "deck_code_id": "A3",
-    "ID": 0
-  },
-  "A4": {
-    "card": "card_event_soul_of_old_japan_skirm",
-    "deck_code_id": "A4",
-    "ID": 0
-  },
-  "A5": {
-    "card": "card_event_red_skies_skirm",
-    "deck_code_id": "A5",
-    "ID": 0
-  },
-  "A6": {
-    "card": "card_event_lost_cause_skirm",
-    "deck_code_id": "A6",
-    "ID": 0
-  },
-  "A7": {
-    "card": "card_event_heroism_skirm",
-    "deck_code_id": "A7",
-    "ID": 0
-  },
-  "A8": {
-    "card": "card_event_heroes_of_the_soviet_union_skirm",
-    "deck_code_id": "A8",
-    "ID": 0
-  },
-  "A9": {
-    "card": "card_event_fortunes_of_war_skirm",
-    "deck_code_id": "A9",
-    "ID": 0
-  },
-  "Aa": {
-    "card": "card_event_foreign_support_skirm",
-    "deck_code_id": "Aa",
-    "ID": 0
-  },
-  "Ab": {
-    "card": "card_event_firestorm_skirm",
-    "deck_code_id": "Ab",
-    "ID": 0
-  },
-  "Ac": {
-    "card": "card_event_espionage_skirm",
-    "deck_code_id": "Ac",
-    "ID": 0
-  },
-  "Ad": {
-    "card": "card_event_burning_fields_skirm",
-    "deck_code_id": "Ad",
-    "ID": 0
-  },
-  "Ae": {
-    "card": "card_brawl_history_card",
-    "deck_code_id": "Ae",
-    "ID": 0
-  },
-  "Af": {
-    "card": "card_unit_179th_tomahawks_vet",
-    "deck_code_id": "Af",
-    "ID": 0
-  },
-  "Ag": {
-    "card": "card_unit_22nd_marines_vet",
-    "deck_code_id": "Ag",
-    "ID": 0
-  },
-  "Ah": {
-    "card": "card_unit_327th_pathfinders_vet",
-    "deck_code_id": "Ah",
-    "ID": 0
-  },
-  "Ai": {
-    "card": "card_unit_47th_infantry_regiment_vet",
-    "deck_code_id": "Ai",
-    "ID": 0
-  },
-  "Aj": {
-    "card": "card_unit_6th_infantry_regiment_usa_vet",
-    "deck_code_id": "Aj",
-    "ID": 0
-  },
-  "Ak": {
-    "card": "card_unit_brewster_f2a",
-    "deck_code_id": "Ak",
-    "ID": 0
-  },
-  "Al": {
-    "card": "card_unit_b_24_d",
-    "deck_code_id": "Al",
-    "ID": 0
-  },
-  "Am": {
-    "card": "card_unit_b_24_j",
-    "deck_code_id": "Am",
-    "ID": 0
-  },
-  "An": {
-    "card": "card_unit_cyclone_division_vet",
-    "deck_code_id": "An",
-    "ID": 0
-  },
-  "Ao": {
-    "card": "card_unit_wolfhounds_vet",
-    "deck_code_id": "Ao",
-    "ID": 0
-  },
-  "Ap": {
-    "card": "card_location_arnhem_unlock1",
-    "deck_code_id": "Ap",
-    "ID": 0
-  },
-  "Aq": {
-    "card": "card_location_arnhem_unlock2",
-    "deck_code_id": "Aq",
-    "ID": 0
-  },
-  "Ar": {
-    "card": "card_location_arnhem_unlock3",
-    "deck_code_id": "Ar",
-    "ID": 0
-  },
-  "As": {
-    "card": "card_location_arnhem_unlock4",
-    "deck_code_id": "As",
-    "ID": 0
-  },
-  "At": {
-    "card": "card_location_arnhem_unlock5",
-    "deck_code_id": "At",
-    "ID": 0
-  },
-  "Au": {
-    "card": "card_location_arnhem_unlock6",
-    "deck_code_id": "Au",
-    "ID": 0
-  },
-  "Av": {
-    "card": "card_location_arnhem_unlock7",
-    "deck_code_id": "Av",
-    "ID": 0
-  },
-  "Aw": {
-    "card": "card_location_arnhem_usa_base_unlock1",
-    "deck_code_id": "Aw",
-    "ID": 0
-  },
-  "Ax": {
-    "card": "card_location_arnhem_usa_base_unlock2",
-    "deck_code_id": "Ax",
-    "ID": 0
-  },
-  "Ay": {
-    "card": "card_location_arnhem_usa_base_unlock3",
-    "deck_code_id": "Ay",
-    "ID": 0
-  },
-  "Az": {
-    "card": "card_location_arnhem_usa_base_unlock4",
-    "deck_code_id": "Az",
-    "ID": 0
-  },
-  "AA": {
-    "card": "card_location_arnhem_usa_base_unlock5",
-    "deck_code_id": "AA",
-    "ID": 0
-  },
-  "AB": {
-    "card": "card_location_arnhem_usa_base_unlock6",
-    "deck_code_id": "AB",
-    "ID": 0
-  },
-  "AC": {
-    "card": "card_location_arnhem_usa_base_unlock7",
-    "deck_code_id": "AC",
-    "ID": 0
-  },
-  "AD": {
-    "card": "card_location_cherbourg_unlock1",
-    "deck_code_id": "AD",
-    "ID": 0
-  },
-  "AE": {
-    "card": "card_location_cherbourg_unlock2",
-    "deck_code_id": "AE",
-    "ID": 0
-  },
-  "AF": {
-    "card": "card_location_cherbourg_unlock3",
-    "deck_code_id": "AF",
-    "ID": 0
-  },
-  "AG": {
-    "card": "card_location_cherbourg_unlock4",
-    "deck_code_id": "AG",
-    "ID": 0
-  },
-  "AH": {
-    "card": "card_location_cherbourg_unlock5",
-    "deck_code_id": "AH",
-    "ID": 0
-  },
-  "AI": {
-    "card": "card_location_cherbourg_unlock6",
-    "deck_code_id": "AI",
-    "ID": 0
-  },
-  "AJ": {
-    "card": "card_location_cherbourg_unlock7",
-    "deck_code_id": "AJ",
-    "ID": 0
-  },
-  "AK": {
-    "card": "card_location_cherbourg_usa_base_unlock1",
-    "deck_code_id": "AK",
-    "ID": 0
-  },
-  "AL": {
-    "card": "card_location_cherbourg_usa_base_unlock2",
-    "deck_code_id": "AL",
-    "ID": 0
-  },
-  "AM": {
-    "card": "card_location_cherbourg_usa_base_unlock3",
-    "deck_code_id": "AM",
-    "ID": 0
-  },
-  "AN": {
-    "card": "card_location_cherbourg_usa_base_unlock4",
-    "deck_code_id": "AN",
-    "ID": 0
-  },
-  "AO": {
-    "card": "card_location_cherbourg_usa_base_unlock5",
-    "deck_code_id": "AO",
-    "ID": 0
-  },
-  "AP": {
-    "card": "card_location_cherbourg_usa_base_unlock6",
-    "deck_code_id": "AP",
-    "ID": 0
-  },
-  "AQ": {
-    "card": "card_location_cherbourg_usa_base_unlock7",
-    "deck_code_id": "AQ",
-    "ID": 0
-  },
-  "AR": {
-    "card": "card_location_bastogne_waw_event",
-    "deck_code_id": "AR",
-    "ID": 0
-  },
-  "AS": {
-    "card": "card_unit_garrison",
-    "deck_code_id": "AS",
-    "ID": 0
-  },
-  "AT": {
-    "card": "card_event_retribution",
-    "deck_code_id": "AT",
-    "ID": 0
-  },
-  "AU": {
-    "card": "card_location_danzig_unlock7",
-    "deck_code_id": "AU",
-    "ID": 0
-  },
-  "AV": {
-    "card": "card_location_danzig_unlock6",
-    "deck_code_id": "AV",
-    "ID": 0
-  },
-  "AW": {
-    "card": "card_location_danzig_unlock5",
-    "deck_code_id": "AW",
-    "ID": 0
-  },
-  "AX": {
-    "card": "card_location_danzig_unlock4",
-    "deck_code_id": "AX",
-    "ID": 0
-  },
-  "AY": {
-    "card": "card_location_danzig_unlock3",
-    "deck_code_id": "AY",
-    "ID": 0
-  },
-  "AZ": {
-    "card": "card_location_danzig_unlock2",
-    "deck_code_id": "AZ",
-    "ID": 0
-  },
-  "A": {
-    "card": "card_location_danzig_unlock1",
-    "deck_code_id": "A",
-    "ID": 0
-  },
-  "B0": {
-    "card": "card_location_alexandria_unlock7",
-    "deck_code_id": "B0",
-    "ID": 0
-  },
-  "B1": {
-    "card": "card_location_alexandria_unlock6",
-    "deck_code_id": "B1",
-    "ID": 0
-  },
-  "B2": {
-    "card": "card_location_alexandria_unlock5",
-    "deck_code_id": "B2",
-    "ID": 0
-  },
-  "B3": {
-    "card": "card_location_alexandria_unlock4",
-    "deck_code_id": "B3",
-    "ID": 0
-  },
-  "B4": {
-    "card": "card_location_alexandria_unlock3",
-    "deck_code_id": "B4",
-    "ID": 0
-  },
-  "B5": {
-    "card": "card_location_alexandria_unlock2",
-    "deck_code_id": "B5",
-    "ID": 0
-  },
-  "B6": {
-    "card": "card_location_alexandria_unlock1",
-    "deck_code_id": "B6",
-    "ID": 0
-  },
-  "B7": {
-    "card": "card_unit_mosquito_fighter",
-    "deck_code_id": "B7",
-    "ID": 0
-  },
-  "B8": {
-    "card": "card_unit_matilda_mk_iv_vet",
-    "deck_code_id": "B8",
-    "ID": 0
-  },
-  "B9": {
-    "card": "card_unit_hurricane_mk_ii_c_trop_vet",
-    "deck_code_id": "B9",
-    "ID": 0
-  },
-  "Ba": {
-    "card": "card_unit_22nd_guards_brigade_vet",
-    "deck_code_id": "Ba",
-    "ID": 0
-  },
-  "Bb": {
-    "card": "card_event_materials_eg",
-    "deck_code_id": "Bb",
-    "ID": 0
-  },
-  "Bc": {
-    "card": "card_event_armaments_eg",
-    "deck_code_id": "Bc",
-    "ID": 0
-  },
-  "Bd": {
-    "card": "card_unit_sissi",
-    "deck_code_id": "Bd",
-    "ID": 0
-  },
-  "Be": {
-    "card": "card_event_resistance_new",
-    "deck_code_id": "Be",
-    "ID": 0
-  },
-  "Bf": {
-    "card": "card_event_from_the_people_tut",
-    "deck_code_id": "Bf",
-    "ID": 0
-  },
-  "Bg": {
-    "card": "card_unit_12th_guards_mechanised_vet",
-    "deck_code_id": "Bg",
-    "ID": 0
-  },
-  "Bh": {
-    "card": "card_unit_14th_guards_rifles_vet",
-    "deck_code_id": "Bh",
-    "ID": 0
-  },
-  "Bi": {
-    "card": "card_unit_190th_guard_rifles_vet",
-    "deck_code_id": "Bi",
-    "ID": 0
-  },
-  "Bj": {
-    "card": "card_unit_252nd_RIFLES_vet",
-    "deck_code_id": "Bj",
-    "ID": 0
-  },
-  "Bk": {
-    "card": "card_unit_266th_guards_rifles_vet",
-    "deck_code_id": "Bk",
-    "ID": 0
-  },
-  "Bl": {
-    "card": "card_unit_269th_rifles_vet",
-    "deck_code_id": "Bl",
-    "ID": 0
-  },
-  "Bm": {
-    "card": "card_unit_392nd_rifles_vet",
-    "deck_code_id": "Bm",
-    "ID": 0
-  },
-  "Bn": {
-    "card": "card_unit_414th_rifles",
-    "deck_code_id": "Bn",
-    "ID": 0
-  },
-  "Bo": {
-    "card": "card_unit_bt_7_1937_vet",
-    "deck_code_id": "Bo",
-    "ID": 0
-  },
-  "Bp": {
-    "card": "card_event_advanced_soviet_research",
-    "deck_code_id": "Bp",
-    "ID": 0
-  },
-  "Bq": {
-    "card": "card_event_aerosani",
-    "deck_code_id": "Bq",
-    "ID": 0
-  },
-  "Br": {
-    "card": "card_event_expanded_soviet_research",
-    "deck_code_id": "Br",
-    "ID": 0
-  },
-  "Bs": {
-    "card": "card_event_sloped_armor",
-    "deck_code_id": "Bs",
-    "ID": 0
-  },
-  "Bt": {
-    "card": "card_event_stalin_organ",
-    "deck_code_id": "Bt",
-    "ID": 0
-  },
-  "Bu": {
-    "card": "card_event_standard_ammo",
-    "deck_code_id": "Bu",
-    "ID": 0
-  },
-  "Bv": {
-    "card": "card_unit_216th_guards_vet",
-    "deck_code_id": "Bv",
-    "ID": 0
-  },
-  "Bw": {
-    "card": "card_unit_511th_regiment_vet",
-    "deck_code_id": "Bw",
-    "ID": 0
-  },
-  "Bx": {
-    "card": "card_unit_641st_rifles_vet",
-    "deck_code_id": "Bx",
-    "ID": 0
-  },
-  "By": {
-    "card": "card_unit_tupolev_tu_2",
-    "deck_code_id": "By",
-    "ID": 0
-  },
-  "Bz": {
-    "card": "card_location_ai_soviet_unlock1",
-    "deck_code_id": "Bz",
-    "ID": 0
-  },
-  "BA": {
-    "card": "card_location_ai_soviet_unlock2",
-    "deck_code_id": "BA",
-    "ID": 0
-  },
-  "BB": {
-    "card": "card_location_ai_soviet_unlock3",
-    "deck_code_id": "BB",
-    "ID": 0
-  },
-  "BC": {
-    "card": "card_location_ai_soviet_unlock4",
-    "deck_code_id": "BC",
-    "ID": 0
-  },
-  "BD": {
-    "card": "card_location_ai_soviet_unlock5",
-    "deck_code_id": "BD",
-    "ID": 0
-  },
-  "BE": {
-    "card": "card_location_ai_soviet_unlock6",
-    "deck_code_id": "BE",
-    "ID": 0
-  },
-  "BF": {
-    "card": "card_location_ai_soviet_unlock7",
-    "deck_code_id": "BF",
-    "ID": 0
-  },
-  "BG": {
-    "card": "card_location_stalingrad_unlock1",
-    "deck_code_id": "BG",
-    "ID": 0
-  },
-  "BH": {
-    "card": "card_location_stalingrad_unlock2",
-    "deck_code_id": "BH",
-    "ID": 0
-  },
-  "BI": {
-    "card": "card_location_stalingrad_unlock3",
-    "deck_code_id": "BI",
-    "ID": 0
-  },
-  "BJ": {
-    "card": "card_location_stalingrad_unlock4",
-    "deck_code_id": "BJ",
-    "ID": 0
-  },
-  "BK": {
-    "card": "card_location_stalingrad_unlock5",
-    "deck_code_id": "BK",
-    "ID": 0
-  },
-  "BL": {
-    "card": "card_location_stalingrad_unlock6",
-    "deck_code_id": "BL",
-    "ID": 0
-  },
-  "BM": {
-    "card": "card_location_stalingrad_unlock7",
-    "deck_code_id": "BM",
-    "ID": 0
-  },
-  "BN": {
-    "card": "card_event_tank_frieda",
-    "deck_code_id": "BN",
-    "ID": 0
-  },
-  "BO": {
-    "card": "card_event_fighter_frieda",
-    "deck_code_id": "BO",
-    "ID": 0
-  },
-  "BP": {
-    "card": "card_event_contest_doctrine",
-    "deck_code_id": "BP",
-    "ID": 0
-  },
-  "BQ": {
-    "card": "card_location_ardennes_waw_event",
-    "deck_code_id": "BQ",
-    "ID": 0
-  },
-  "BR": {
-    "card": "card_location_berlin_unlock7_tut",
-    "deck_code_id": "BR",
-    "ID": 0
-  },
-  "BS": {
-    "card": "card_location_berlin_unlock7",
-    "deck_code_id": "BS",
-    "ID": 0
-  },
-  "BT": {
-    "card": "card_location_berlin_unlock6_tut",
-    "deck_code_id": "BT",
-    "ID": 0
-  },
-  "BU": {
-    "card": "card_location_berlin_unlock6",
-    "deck_code_id": "BU",
-    "ID": 0
-  },
-  "BV": {
-    "card": "card_location_berlin_unlock5_tut",
-    "deck_code_id": "BV",
-    "ID": 0
-  },
-  "BW": {
-    "card": "card_location_berlin_unlock5",
-    "deck_code_id": "BW",
-    "ID": 0
-  },
-  "BX": {
-    "card": "card_location_berlin_unlock4_tut",
-    "deck_code_id": "BX",
-    "ID": 0
-  },
-  "BY": {
-    "card": "card_location_berlin_unlock4",
-    "deck_code_id": "BY",
-    "ID": 0
-  },
-  "BZ": {
-    "card": "card_location_berlin_unlock3_tut",
-    "deck_code_id": "BZ",
-    "ID": 0
-  },
-  "B": {
-    "card": "card_location_berlin_unlock3",
-    "deck_code_id": "B",
-    "ID": 0
-  },
-  "C0": {
-    "card": "card_location_berlin_unlock2_tut",
-    "deck_code_id": "C0",
-    "ID": 0
-  },
-  "C1": {
-    "card": "card_location_berlin_unlock2",
-    "deck_code_id": "C1",
-    "ID": 0
-  },
-  "C2": {
-    "card": "card_location_berlin_unlock1_tut",
-    "deck_code_id": "C2",
-    "ID": 0
-  },
-  "C3": {
-    "card": "card_location_berlin_unlock1",
-    "deck_code_id": "C3",
-    "ID": 0
-  },
-  "C4": {
-    "card": "card_location_ai_german_unlock7_tut",
-    "deck_code_id": "C4",
-    "ID": 0
-  },
-  "C5": {
-    "card": "card_location_ai_german_unlock7",
-    "deck_code_id": "C5",
-    "ID": 0
-  },
-  "C6": {
-    "card": "card_location_ai_german_unlock6_tut",
-    "deck_code_id": "C6",
-    "ID": 0
-  },
-  "C7": {
-    "card": "card_location_ai_german_unlock6",
-    "deck_code_id": "C7",
-    "ID": 0
-  },
-  "C8": {
-    "card": "card_location_ai_german_unlock5_tut",
-    "deck_code_id": "C8",
-    "ID": 0
-  },
-  "C9": {
-    "card": "card_location_ai_german_unlock5",
-    "deck_code_id": "C9",
-    "ID": 0
-  },
-  "Ca": {
-    "card": "card_location_ai_german_unlock4_tut",
-    "deck_code_id": "Ca",
-    "ID": 0
-  },
-  "Cb": {
-    "card": "card_location_ai_german_unlock4",
-    "deck_code_id": "Cb",
-    "ID": 0
-  },
-  "Cc": {
-    "card": "card_location_ai_german_unlock3_tut",
-    "deck_code_id": "Cc",
-    "ID": 0
-  },
-  "Cd": {
-    "card": "card_location_ai_german_unlock3",
-    "deck_code_id": "Cd",
-    "ID": 0
-  },
-  "Ce": {
-    "card": "card_location_ai_german_unlock2_tut",
-    "deck_code_id": "Ce",
-    "ID": 0
-  },
-  "Cf": {
-    "card": "card_location_ai_german_unlock2",
-    "deck_code_id": "Cf",
-    "ID": 0
-  },
-  "Cg": {
-    "card": "card_location_ai_german_unlock1_tut",
-    "deck_code_id": "Cg",
-    "ID": 0
-  },
-  "Ch": {
-    "card": "card_location_ai_german_unlock1",
-    "deck_code_id": "Ch",
-    "ID": 0
-  },
-  "Ci": {
-    "card": "card_unit_fw_190_ta_152_vet",
-    "deck_code_id": "Ci",
-    "ID": 0
-  },
-  "Cj": {
-    "card": "card_unit_102_grenadier_vet",
-    "deck_code_id": "Cj",
-    "ID": 0
-  },
-  "Ck": {
-    "card": "card_unit_stuka_brothers_vet",
-    "deck_code_id": "Ck",
-    "ID": 0
-  },
-  "Cl": {
-    "card": "card_unit_panzer_i_brothers_vet",
-    "deck_code_id": "Cl",
-    "ID": 0
-  },
-  "Cm": {
-    "card": "card_unit_panzer_iv_h_vet",
-    "deck_code_id": "Cm",
-    "ID": 0
-  },
-  "Cn": {
-    "card": "card_unit_panzer_iii_j_late_vet",
-    "deck_code_id": "Cn",
-    "ID": 0
-  },
-  "Co": {
-    "card": "card_unit_ace_of_spades_vet",
-    "deck_code_id": "Co",
-    "ID": 0
-  },
-  "Cp": {
-    "card": "card_unit_7_schutzen_vet",
-    "deck_code_id": "Cp",
-    "ID": 0
-  },
-  "Cq": {
-    "card": "card_unit_64_panzergrenadier_vet",
-    "deck_code_id": "Cq",
-    "ID": 0
-  },
-  "Cr": {
-    "card": "card_unit_50_infantry_regiment_vet",
-    "deck_code_id": "Cr",
-    "ID": 0
-  },
-  "Cs": {
-    "card": "card_unit_35_grenadier_vet",
-    "deck_code_id": "Cs",
-    "ID": 0
-  },
-  "Ct": {
-    "card": "card_unit_119_grenadier_vet",
-    "deck_code_id": "Ct",
-    "ID": 0
-  },
-  "Cu": {
-    "card": "card_unit_routed_troops",
-    "deck_code_id": "Cu",
-    "ID": 0
-  },
-  "Cv": {
-    "card": "card_event_blast",
-    "deck_code_id": "Cv",
-    "ID": 0
-  },
-  "Cw": {
-    "card": "card_unit_18th_bersaglieri",
-    "deck_code_id": "Cw",
-    "ID": 0
-  },
-  "Cx": {
-    "card": "card_event_rain1_mist",
-    "deck_code_id": "Cx",
-    "ID": 0
-  },
-  "Cy": {
-    "card": "card_event_rain2_deluge",
-    "deck_code_id": "Cy",
-    "ID": 0
-  },
-  "Cz": {
-    "card": "card_event_rain3_torrential_rain",
-    "deck_code_id": "Cz",
-    "ID": 0
-  },
-  "CA": {
-    "card": "card_event_rain4_monsoon_rain",
-    "deck_code_id": "CA",
-    "ID": 0
-  },
-  "CB": {
-    "card": "card_event_storm1_gale",
-    "deck_code_id": "CB",
-    "ID": 0
-  },
-  "CC": {
-    "card": "card_event_storm2_thunderstorm",
-    "deck_code_id": "CC",
-    "ID": 0
-  },
-  "CD": {
-    "card": "card_event_storm3_tropical_storm",
-    "deck_code_id": "CD",
-    "ID": 0
-  },
-  "CE": {
-    "card": "card_event_storm4_cyclone",
-    "deck_code_id": "CE",
-    "ID": 0
-  },
-  "CF": {
-    "card": "card_event_sunny1_blue_sky",
-    "deck_code_id": "CF",
-    "ID": 0
-  },
-  "CG": {
-    "card": "card_event_sunny2_heatwave",
-    "deck_code_id": "CG",
-    "ID": 0
-  },
-  "CH": {
-    "card": "card_event_sunny3_jungle_fever",
-    "deck_code_id": "CH",
-    "ID": 0
-  },
-  "CI": {
-    "card": "card_event_sunny4_scorching_sun",
-    "deck_code_id": "CI",
-    "ID": 0
-  },
-  "CJ": {
-    "card": "card_event_plan",
-    "deck_code_id": "CJ",
-    "ID": 0
-  },
-  "CK": {
-    "card": "card_event_production",
-    "deck_code_id": "CK",
-    "ID": 0
-  },
-  "CL": {
-    "card": "card_unit_cedar_division_vet",
-    "deck_code_id": "CL",
-    "ID": 0
-  },
-  "CM": {
-    "card": "card_unit_ki_45_dragon_slayer_vet",
-    "deck_code_id": "CM",
-    "ID": 0
-  },
-  "CN": {
-    "card": "card_event_7075_aluminium",
-    "deck_code_id": "CN",
-    "ID": 0
-  },
-  "CO": {
-    "card": "card_event_advanced_imperial_rnd",
-    "deck_code_id": "CO",
-    "ID": 0
-  },
-  "CP": {
-    "card": "card_event_balloon_bombs",
-    "deck_code_id": "CP",
-    "ID": 0
-  },
-  "CQ": {
-    "card": "card_event_expanded_imperial_rnd",
-    "deck_code_id": "CQ",
-    "ID": 0
-  },
-  "CR": {
-    "card": "card_event_imperial_weapon_no_2",
-    "deck_code_id": "CR",
-    "ID": 0
-  },
-  "CS": {
-    "card": "card_event_long_lance",
-    "deck_code_id": "CS",
-    "ID": 0
-  },
-  "CT": {
-    "card": "card_event_engage_close",
-    "deck_code_id": "CT",
-    "ID": 0
-  },
-  "CU": {
-    "card": "card_location_ai_japan_unlock1",
-    "deck_code_id": "CU",
-    "ID": 0
-  },
-  "CV": {
-    "card": "card_location_ai_japan_unlock2",
-    "deck_code_id": "CV",
-    "ID": 0
-  },
-  "CW": {
-    "card": "card_location_ai_japan_unlock3",
-    "deck_code_id": "CW",
-    "ID": 0
-  },
-  "CX": {
-    "card": "card_location_ai_japan_unlock4",
-    "deck_code_id": "CX",
-    "ID": 0
-  },
-  "CY": {
-    "card": "card_location_ai_japan_unlock5",
-    "deck_code_id": "CY",
-    "ID": 0
-  },
-  "CZ": {
-    "card": "card_location_ai_japan_unlock6",
-    "deck_code_id": "CZ",
-    "ID": 0
-  },
-  "C": {
-    "card": "card_location_ai_japan_unlock7",
-    "deck_code_id": "C",
-    "ID": 0
-  },
-  "D0": {
-    "card": "card_location_truk_unlock1",
-    "deck_code_id": "D0",
-    "ID": 0
-  },
-  "D1": {
-    "card": "card_location_truk_unlock2",
-    "deck_code_id": "D1",
-    "ID": 0
-  },
-  "D2": {
-    "card": "card_location_truk_unlock3",
-    "deck_code_id": "D2",
-    "ID": 0
-  },
-  "D3": {
-    "card": "card_location_truk_unlock4",
-    "deck_code_id": "D3",
-    "ID": 0
-  },
-  "D4": {
-    "card": "card_location_truk_unlock5",
-    "deck_code_id": "D4",
-    "ID": 0
-  },
-  "D5": {
-    "card": "card_location_truk_unlock6",
-    "deck_code_id": "D5",
-    "ID": 0
-  },
-  "D6": {
-    "card": "card_location_truk_unlock7",
-    "deck_code_id": "D6",
-    "ID": 0
-  },
-  "D7": {
-    "card": "card_unit_manchester_ia_bal",
-    "deck_code_id": "D7",
-    "ID": 0
-  },
-  "D8": {
-    "card": "card_unit_t_80_bal",
-    "deck_code_id": "D8",
-    "ID": 0
-  },
-  "D9": {
-    "card": "card_unit_b_29_super_fortress_bal",
-    "deck_code_id": "D9",
-    "ID": 0
-  },
-  "Da": {
-    "card": "card_event_home_defense_bal",
-    "deck_code_id": "Da",
-    "ID": 0
-  },
-  "Db": {
-    "card": "card_event_storm2_thunderstorm2",
-    "deck_code_id": "Db",
-    "ID": 0
-  },
-  "Dc": {
-    "card": "card_event_storm2_thunderstorm3",
-    "deck_code_id": "Dc",
-    "ID": 0
-  },
-  "Dd": {
-    "card": "card_event_storm3_tropical_storm2",
-    "deck_code_id": "Dd",
-    "ID": 0
-  },
-  "De": {
-    "card": "card_event_storm3_tropical_storm3",
-    "deck_code_id": "De",
-    "ID": 0
-  },
-  "Df": {
-    "card": "card_event_storm4_cyclone3",
-    "deck_code_id": "Df",
-    "ID": 0
-  },
-  "Dg": {
-    "card": "card_event_storm4_cyclone2",
-    "deck_code_id": "Dg",
-    "ID": 0
-  },
-  "Dh": {
-    "card": "card_event_rain2_deluge2",
-    "deck_code_id": "Dh",
-    "ID": 0
-  },
-  "Di": {
-    "card": "card_event_rain2_deluge3",
-    "deck_code_id": "Di",
-    "ID": 0
-  },
-  "Dj": {
-    "card": "card_event_rain3_torrential_rain2",
-    "deck_code_id": "Dj",
-    "ID": 0
-  },
-  "Dk": {
-    "card": "card_event_rain3_torrential_rain3",
-    "deck_code_id": "Dk",
-    "ID": 0
-  },
-  "Dl": {
-    "card": "card_event_rain4_monsoon_rain2",
-    "deck_code_id": "Dl",
-    "ID": 0
-  },
-  "Dm": {
-    "card": "card_event_rain4_monsoon_rain3",
-    "deck_code_id": "Dm",
-    "ID": 0
-  },
-  "Dn": {
-    "card": "card_event_sunny2_heatwave2",
-    "deck_code_id": "Dn",
-    "ID": 0
-  },
-  "Do": {
-    "card": "card_event_sunny2_heatwave3",
-    "deck_code_id": "Do",
-    "ID": 0
-  },
-  "Dp": {
-    "card": "card_event_sunny3_jungle_fever2",
-    "deck_code_id": "Dp",
-    "ID": 0
-  },
-  "Dq": {
-    "card": "card_event_sunny3_jungle_fever3",
-    "deck_code_id": "Dq",
-    "ID": 0
-  },
-  "Dr": {
-    "card": "card_event_sunny4_scorching_sun2",
-    "deck_code_id": "Dr",
-    "ID": 0
-  },
-  "Ds": {
-    "card": "card_event_sunny4_scorching_sun3",
-    "deck_code_id": "Ds",
-    "ID": 0
-  },
-  "Dt": {
-    "card": "card_unit_61st_kirkenes_bal",
-    "deck_code_id": "Dt",
-    "ID": 0
-  },
-  "Du": {
-    "card": "card_unit_ilyushin_10_bal",
-    "deck_code_id": "Du",
-    "ID": 0
-  },
-  "Dv": {
-    "card": "card_event_overcast_bal",
-    "deck_code_id": "Dv",
-    "ID": 0
-  },
-  "Dw": {
-    "card": "card_unit_79th_infantry_regiment",
-    "deck_code_id": "Dw",
-    "ID": 0
-  },
-  "Dx": {
-    "card": "card_unit_10th_armored_infantry_vet",
-    "deck_code_id": "Dx",
-    "ID": 0
-  },
-  "Dy": {
-    "card": "card_unit_ruffians",
-    "deck_code_id": "Dy",
-    "ID": 0
-  },
-  "Dz": {
-    "card": "card_unit_182_landwehr_vet",
-    "deck_code_id": "Dz",
-    "ID": 0
-  },
-  "DA": {
-    "card": "card_unit_tropic_lightning_vet",
-    "deck_code_id": "DA",
-    "ID": 0
-  },
-  "DB": {
-    "card": "card_unit_fifth_ohio",
-    "deck_code_id": "DB",
-    "ID": 0
-  },
-  "DC": {
-    "card": "card_unit_tropic_lightning",
-    "deck_code_id": "DC",
-    "ID": 0
-  },
-  "DD": {
-    "card": "card_unit_the_tigers",
-    "deck_code_id": "DD",
-    "ID": 0
-  },
-  "DE": {
-    "card": "card_location_fortress_darwin_neutral",
-    "deck_code_id": "DE",
-    "ID": 0
-  },
   "01": {
     "card": "card_unit_155_c_model_1917",
     "deck_code_id": "01",
@@ -12289,9 +10259,2089 @@
     "deck_code_id": "xa",
     "ID": 2056
   },
-  "DS": {
-    "card": "card_event_the_rock_of_gibraltar",
-    "deck_code_id": "DS",
+  "xb": {
+    "card": "card_event_surging_power",
+    "deck_code_id": "xb",
+    "ID": 0
+  },
+  "xc": {
+    "card": "card_unit_1st_defense_battalion",
+    "deck_code_id": "xc",
+    "ID": 0
+  },
+  "xd": {
+    "card": "card_unit_2nd_infantry_regiment_usa",
+    "deck_code_id": "xd",
+    "ID": 0
+  },
+  "xe": {
+    "card": "card_unit_the_bleeders",
+    "deck_code_id": "xe",
+    "ID": 0
+  },
+  "xf": {
+    "card": "card_unit_defiant_mk_i",
+    "deck_code_id": "xf",
+    "ID": 0
+  },
+  "xg": {
+    "card": "card_unit_britain_25_pounder_home",
+    "deck_code_id": "xg",
+    "ID": 0
+  },
+  "xh": {
+    "card": "card_event_keep_calm",
+    "deck_code_id": "xh",
+    "ID": 0
+  },
+  "xi": {
+    "card": "card_unit_white_guard",
+    "deck_code_id": "xi",
+    "ID": 0
+  },
+  "xj": {
+    "card": "card_event_maginot_line",
+    "deck_code_id": "xj",
+    "ID": 0
+  },
+  "xk": {
+    "card": "card_event_the_peoples_army",
+    "deck_code_id": "xk",
+    "ID": 0
+  },
+  "xl": {
+    "card": "card_unit_132nd_omsk",
+    "deck_code_id": "xl",
+    "ID": 0
+  },
+  "xm": {
+    "card": "card_unit_55th_rifles",
+    "deck_code_id": "xm",
+    "ID": 0
+  },
+  "xn": {
+    "card": "card_unit_tupolev_tb_3",
+    "deck_code_id": "xn",
+    "ID": 0
+  },
+  "xo": {
+    "card": "card_unit_panzer_i_a",
+    "deck_code_id": "xo",
+    "ID": 0
+  },
+  "xp": {
+    "card": "card_unit_30_infantry_regiment",
+    "deck_code_id": "xp",
+    "ID": 0
+  },
+  "xq": {
+    "card": "card_unit_18_infantry_regiment",
+    "deck_code_id": "xq",
+    "ID": 0
+  },
+  "xr": {
+    "card": "card_event_minor_nation_conquest",
+    "deck_code_id": "xr",
+    "ID": 0
+  },
+  "xs": {
+    "card": "card_unit_italian_air_home",
+    "deck_code_id": "xs",
+    "ID": 0
+  },
+  "xt": {
+    "card": "card_unit_12th_ulan",
+    "deck_code_id": "xt",
+    "ID": 0
+  },
+  "xu": {
+    "card": "card_event_swift_victory",
+    "deck_code_id": "xu",
+    "ID": 0
+  },
+  "xv": {
+    "card": "card_unit_73rd_infantry_regiment",
+    "deck_code_id": "xv",
+    "ID": 0
+  },
+  "xw": {
+    "card": "card_unit_8th_infantry_regiment",
+    "deck_code_id": "xw",
+    "ID": 0
+  },
+  "xx": {
+    "card": "card_unit_kawasaki_ki_10",
+    "deck_code_id": "xx",
+    "ID": 0
+  },
+  "xy": {
+    "card": "card_unit_36_kradschutzen",
+    "deck_code_id": "xy",
+    "ID": 0
+  },
+  "xz": {
+    "card": "card_unit_oita_regiment",
+    "deck_code_id": "xz",
+    "ID": 0
+  },
+  "xA": {
+    "card": "card_unit_15th_engineers",
+    "deck_code_id": "xA",
+    "ID": 0
+  },
+  "xB": {
+    "card": "card_event_your_courage",
+    "deck_code_id": "xB",
+    "ID": 0
+  },
+  "xC": {
+    "card": "card_unit_pb2y_coronado_bal",
+    "deck_code_id": "xC",
+    "ID": 0
+  },
+  "xD": {
+    "card": "card_unit_mosquito_bomber_bal",
+    "deck_code_id": "xD",
+    "ID": 0
+  },
+  "xE": {
+    "card": "card_unit_ki_61_i_tei_bal",
+    "deck_code_id": "xE",
+    "ID": 0
+  },
+  "xF": {
+    "card": "card_unit_fw_190_f8_bal",
+    "deck_code_id": "xF",
+    "ID": 0
+  },
+  "xG": {
+    "card": "card_unit_flammpanzer_bal",
+    "deck_code_id": "xG",
+    "ID": 0
+  },
+  "xH": {
+    "card": "card_unit_cyclone_division_bal",
+    "deck_code_id": "xH",
+    "ID": 0
+  },
+  "xI": {
+    "card": "card_unit_char_b1_bis_bal",
+    "deck_code_id": "xI",
+    "ID": 0
+  },
+  "xJ": {
+    "card": "card_unit_99th_kholm_bal",
+    "deck_code_id": "xJ",
+    "ID": 0
+  },
+  "xK": {
+    "card": "card_unit_152mm_howitzer_gun_bal",
+    "deck_code_id": "xK",
+    "ID": 0
+  },
+  "xL": {
+    "card": "card_unit_117th_zhytomyr_bal",
+    "deck_code_id": "xL",
+    "ID": 0
+  },
+  "xM": {
+    "card": "card_event_kriegsmarine_bal",
+    "deck_code_id": "xM",
+    "ID": 0
+  },
+  "xN": {
+    "card": "card_event_jungle_warfare_bal",
+    "deck_code_id": "xN",
+    "ID": 0
+  },
+  "xO": {
+    "card": "card_event_crossfire_bal",
+    "deck_code_id": "xO",
+    "ID": 0
+  },
+  "xP": {
+    "card": "card_event_banzai_charge_bal",
+    "deck_code_id": "xP",
+    "ID": 0
+  },
+  "xQ": {
+    "card": "card_unit_french_75_bal",
+    "deck_code_id": "xQ",
+    "ID": 0
+  },
+  "xR": {
+    "card": "card_unit_114th_infantry_regiment_bal",
+    "deck_code_id": "xR",
+    "ID": 0
+  },
+  "xS": {
+    "card": "card_unit_caproni_ca_133",
+    "deck_code_id": "xS",
+    "ID": 0
+  },
+  "xT": {
+    "card": "card_location_concrete_bunker_neutral",
+    "deck_code_id": "xT",
+    "ID": 0
+  },
+  "xU": {
+    "card": "card_unit_the_silent_seventh",
+    "deck_code_id": "xU",
+    "ID": 0
+  },
+  "xV": {
+    "card": "card_unit_maori_battalion",
+    "deck_code_id": "xV",
+    "ID": 0
+  },
+  "xW": {
+    "card": "card_unit_flaming_matilda_anzac",
+    "deck_code_id": "xW",
+    "ID": 0
+  },
+  "xX": {
+    "card": "card_unit_dingo_armored_car",
+    "deck_code_id": "xX",
+    "ID": 0
+  },
+  "xY": {
+    "card": "card_unit_coastwatchers",
+    "deck_code_id": "xY",
+    "ID": 0
+  },
+  "xZ": {
+    "card": "card_unit_anzac_special_fighter",
+    "deck_code_id": "xZ",
+    "ID": 0
+  },
+  "y0": {
+    "card": "card_unit_anzac_hurricane_ii_c_trop",
+    "deck_code_id": "y0",
+    "ID": 0
+  },
+  "y1": {
+    "card": "card_unit_6th_brigade_nz",
+    "deck_code_id": "y1",
+    "ID": 0
+  },
+  "y2": {
+    "card": "card_unit_2_2nd_pioneers",
+    "deck_code_id": "y2",
+    "ID": 0
+  },
+  "y3": {
+    "card": "card_unit_27th_mg_battalion",
+    "deck_code_id": "y3",
+    "ID": 0
+  },
+  "y4": {
+    "card": "card_unit_17th_infantry_brigade",
+    "deck_code_id": "y4",
+    "ID": 0
+  },
+  "y5": {
+    "card": "card_unit_16th_infantry_brigade",
+    "deck_code_id": "y5",
+    "ID": 0
+  },
+  "y6": {
+    "card": "card_unit_14th_brigade_nz",
+    "deck_code_id": "y6",
+    "ID": 0
+  },
+  "y7": {
+    "card": "card_event_z_special_unit",
+    "deck_code_id": "y7",
+    "ID": 0
+  },
+  "y8": {
+    "card": "card_event_the_double_sunrise",
+    "deck_code_id": "y8",
+    "ID": 0
+  },
+  "y9": {
+    "card": "card_event_task_force_44",
+    "deck_code_id": "y9",
+    "ID": 0
+  },
+  "ya": {
+    "card": "card_event_hmas_warramunga",
+    "deck_code_id": "ya",
+    "ID": 0
+  },
+  "yb": {
+    "card": "card_event_guerilla_warfare_school",
+    "deck_code_id": "yb",
+    "ID": 0
+  },
+  "yc": {
+    "card": "card_event_anzac_spirit",
+    "deck_code_id": "yc",
+    "ID": 0
+  },
+  "yd": {
+    "card": "card_event_aans",
+    "deck_code_id": "yd",
+    "ID": 0
+  },
+  "ye": {
+    "card": "card_unit_wespe_desert_bal",
+    "deck_code_id": "ye",
+    "ID": 0
+  },
+  "yf": {
+    "card": "card_unit_type_3_chi_nu_bal",
+    "deck_code_id": "yf",
+    "ID": 0
+  },
+  "yg": {
+    "card": "card_unit_spitfire_mk_v_pol_bal",
+    "deck_code_id": "yg",
+    "ID": 0
+  },
+  "yh": {
+    "card": "card_unit_m3_grant_brit_bal",
+    "deck_code_id": "yh",
+    "ID": 0
+  },
+  "yi": {
+    "card": "card_unit_heinkel_he_219_bal",
+    "deck_code_id": "yi",
+    "ID": 0
+  },
+  "yj": {
+    "card": "card_unit_heinkel_he_111_waw_bal",
+    "deck_code_id": "yj",
+    "ID": 0
+  },
+  "yk": {
+    "card": "card_unit_17_pounder_bal",
+    "deck_code_id": "yk",
+    "ID": 0
+  },
+  "yl": {
+    "card": "card_unit_12th_infantry_regiment_bal",
+    "deck_code_id": "yl",
+    "ID": 0
+  },
+  "ym": {
+    "card": "card_unit_11th_infantry_regiment_bal",
+    "deck_code_id": "ym",
+    "ID": 0
+  },
+  "yn": {
+    "card": "card_event_winter_offensive_bal",
+    "deck_code_id": "yn",
+    "ID": 0
+  },
+  "yo": {
+    "card": "card_event_island_fighting_bal",
+    "deck_code_id": "yo",
+    "ID": 0
+  },
+  "yp": {
+    "card": "card_event_for_precision_bombing_bal",
+    "deck_code_id": "yp",
+    "ID": 0
+  },
+  "yq": {
+    "card": "card_event_cadet_nurse_corps_bal",
+    "deck_code_id": "yq",
+    "ID": 0
+  },
+  "yr": {
+    "card": "card_event_bpf_bal",
+    "deck_code_id": "yr",
+    "ID": 0
+  },
+  "ys": {
+    "card": "card_event_us_weather_bureau",
+    "deck_code_id": "ys",
+    "ID": 0
+  },
+  "yt": {
+    "card": "card_unit_duck_us",
+    "deck_code_id": "yt",
+    "ID": 0
+  },
+  "yu": {
+    "card": "card_unit_kingfisher_us",
+    "deck_code_id": "yu",
+    "ID": 0
+  },
+  "yv": {
+    "card": "card_event_naval_battle",
+    "deck_code_id": "yv",
+    "ID": 0
+  },
+  "yw": {
+    "card": "card_event_quinine",
+    "deck_code_id": "yw",
+    "ID": 0
+  },
+  "yx": {
+    "card": "card_event_surprise_engagement",
+    "deck_code_id": "yx",
+    "ID": 0
+  },
+  "yy": {
+    "card": "card_unit_10th_armored_infantry",
+    "deck_code_id": "yy",
+    "ID": 0
+  },
+  "yz": {
+    "card": "card_unit_162nd_regiment",
+    "deck_code_id": "yz",
+    "ID": 0
+  },
+  "yA": {
+    "card": "card_unit_318th_regiment",
+    "deck_code_id": "yA",
+    "ID": 0
+  },
+  "yB": {
+    "card": "card_unit_6th_marine_regiment",
+    "deck_code_id": "yB",
+    "ID": 0
+  },
+  "yC": {
+    "card": "card_unit_steel_panthers",
+    "deck_code_id": "yC",
+    "ID": 0
+  },
+  "yD": {
+    "card": "card_unit_wolfhounds",
+    "deck_code_id": "yD",
+    "ID": 0
+  },
+  "yE": {
+    "card": "card_unit_universal_carrier",
+    "deck_code_id": "yE",
+    "ID": 0
+  },
+  "yF": {
+    "card": "card_unit_stirling_mk_iii",
+    "deck_code_id": "yF",
+    "ID": 0
+  },
+  "yG": {
+    "card": "card_unit_royal_sussex_regiment",
+    "deck_code_id": "yG",
+    "ID": 0
+  },
+  "yH": {
+    "card": "card_unit_no_46_commando",
+    "deck_code_id": "yH",
+    "ID": 0
+  },
+  "yI": {
+    "card": "card_unit_monmouthshire_regiment",
+    "deck_code_id": "yI",
+    "ID": 0
+  },
+  "yJ": {
+    "card": "card_unit_meteor",
+    "deck_code_id": "yJ",
+    "ID": 0
+  },
+  "yK": {
+    "card": "card_unit_highland_light_infantry",
+    "deck_code_id": "yK",
+    "ID": 0
+  },
+  "yL": {
+    "card": "card_unit_46th_indian_brigade",
+    "deck_code_id": "yL",
+    "ID": 0
+  },
+  "yM": {
+    "card": "card_event_seac",
+    "deck_code_id": "yM",
+    "ID": 0
+  },
+  "yN": {
+    "card": "card_event_planned_attack",
+    "deck_code_id": "yN",
+    "ID": 0
+  },
+  "yO": {
+    "card": "card_event_colossus",
+    "deck_code_id": "yO",
+    "ID": 0
+  },
+  "yP": {
+    "card": "card_event_area_bombardment",
+    "deck_code_id": "yP",
+    "ID": 0
+  },
+  "yQ": {
+    "card": "card_unit_uusimaa_regiment",
+    "deck_code_id": "yQ",
+    "ID": 0
+  },
+  "yR": {
+    "card": "card_event_salpa_line",
+    "deck_code_id": "yR",
+    "ID": 0
+  },
+  "yS": {
+    "card": "card_unit_2e_zouaves",
+    "deck_code_id": "yS",
+    "ID": 0
+  },
+  "yT": {
+    "card": "card_event_provence_landing",
+    "deck_code_id": "yT",
+    "ID": 0
+  },
+  "yU": {
+    "card": "card_event_do_or_die",
+    "deck_code_id": "yU",
+    "ID": 0
+  },
+  "yV": {
+    "card": "card_event_form_battle_line",
+    "deck_code_id": "yV",
+    "ID": 0
+  },
+  "yW": {
+    "card": "card_event_irregular_recruits",
+    "deck_code_id": "yW",
+    "ID": 0
+  },
+  "yX": {
+    "card": "card_event_soviet_military_research",
+    "deck_code_id": "yX",
+    "ID": 0
+  },
+  "yY": {
+    "card": "card_unit_1034th_regiment",
+    "deck_code_id": "yY",
+    "ID": 0
+  },
+  "yZ": {
+    "card": "card_unit_1081th_smolensk",
+    "deck_code_id": "yZ",
+    "ID": 0
+  },
+  "z0": {
+    "card": "card_unit_216th_guards",
+    "deck_code_id": "z0",
+    "ID": 0
+  },
+  "z1": {
+    "card": "card_unit_511th_regiment",
+    "deck_code_id": "z1",
+    "ID": 0
+  },
+  "z2": {
+    "card": "card_unit_641st_rifles",
+    "deck_code_id": "z2",
+    "ID": 0
+  },
+  "z3": {
+    "card": "card_unit_669th_rifle_regiment",
+    "deck_code_id": "z3",
+    "ID": 0
+  },
+  "z4": {
+    "card": "card_unit_866th_rifles",
+    "deck_code_id": "z4",
+    "ID": 0
+  },
+  "z5": {
+    "card": "card_unit_909th_roslavl",
+    "deck_code_id": "z5",
+    "ID": 0
+  },
+  "z6": {
+    "card": "card_unit_windhund_division",
+    "deck_code_id": "z6",
+    "ID": 0
+  },
+  "z7": {
+    "card": "card_unit_katzmann",
+    "deck_code_id": "z7",
+    "ID": 0
+  },
+  "z8": {
+    "card": "card_unit_heinkel_he_59",
+    "deck_code_id": "z8",
+    "ID": 0
+  },
+  "z9": {
+    "card": "card_unit_fw_190_ta_152",
+    "deck_code_id": "z9",
+    "ID": 0
+  },
+  "za": {
+    "card": "card_unit_3_panzergrenadier",
+    "deck_code_id": "za",
+    "ID": 0
+  },
+  "zb": {
+    "card": "card_unit_182_landwehr",
+    "deck_code_id": "zb",
+    "ID": 0
+  },
+  "zc": {
+    "card": "card_unit_102_grenadier",
+    "deck_code_id": "zc",
+    "ID": 0
+  },
+  "zd": {
+    "card": "card_unit_blue_legion",
+    "deck_code_id": "zd",
+    "ID": 0
+  },
+  "ze": {
+    "card": "card_event_sustained_pressure",
+    "deck_code_id": "ze",
+    "ID": 0
+  },
+  "zf": {
+    "card": "card_event_german_counterattack",
+    "deck_code_id": "zf",
+    "ID": 0
+  },
+  "zg": {
+    "card": "card_event_detailed_recon",
+    "deck_code_id": "zg",
+    "ID": 0
+  },
+  "zh": {
+    "card": "card_event_claim_objective",
+    "deck_code_id": "zh",
+    "ID": 0
+  },
+  "zi": {
+    "card": "card_event_anders_army",
+    "deck_code_id": "zi",
+    "ID": 0
+  },
+  "zj": {
+    "card": "card_unit_6th_infantry_brigade",
+    "deck_code_id": "zj",
+    "ID": 0
+  },
+  "zk": {
+    "card": "card_unit_93rd_messina",
+    "deck_code_id": "zk",
+    "ID": 0
+  },
+  "zl": {
+    "card": "card_event_regia_marina",
+    "deck_code_id": "zl",
+    "ID": 0
+  },
+  "zm": {
+    "card": "card_event_cruiser_scouts",
+    "deck_code_id": "zm",
+    "ID": 0
+  },
+  "zn": {
+    "card": "card_event_imperial_research",
+    "deck_code_id": "zn",
+    "ID": 0
+  },
+  "zo": {
+    "card": "card_event_out_of_the_sun",
+    "deck_code_id": "zo",
+    "ID": 0
+  },
+  "zp": {
+    "card": "card_event_shinyo_motorboats",
+    "deck_code_id": "zp",
+    "ID": 0
+  },
+  "zq": {
+    "card": "card_event_special_attack",
+    "deck_code_id": "zq",
+    "ID": 0
+  },
+  "zr": {
+    "card": "card_unit_102nd_infantry_regiment",
+    "deck_code_id": "zr",
+    "ID": 0
+  },
+  "zs": {
+    "card": "card_unit_238th_regiment",
+    "deck_code_id": "zs",
+    "ID": 0
+  },
+  "zt": {
+    "card": "card_unit_38th_independent",
+    "deck_code_id": "zt",
+    "ID": 0
+  },
+  "zu": {
+    "card": "card_unit_78th_yongsan",
+    "deck_code_id": "zu",
+    "ID": 0
+  },
+  "zv": {
+    "card": "card_unit_kawanishi_h8k",
+    "deck_code_id": "zv",
+    "ID": 0
+  },
+  "zw": {
+    "card": "card_unit_murase_battalion",
+    "deck_code_id": "zw",
+    "ID": 0
+  },
+  "zx": {
+    "card": "card_unit_raaf_walrus",
+    "deck_code_id": "zx",
+    "ID": 0
+  },
+  "zy": {
+    "card": "card_unit_mosquito_bal",
+    "deck_code_id": "zy",
+    "ID": 0
+  },
+  "zz": {
+    "card": "card_unit_king_tiger_ii_bal",
+    "deck_code_id": "zz",
+    "ID": 0
+  },
+  "zA": {
+    "card": "card_unit_1er_regiment_etranger_bal",
+    "deck_code_id": "zA",
+    "ID": 0
+  },
+  "zB": {
+    "card": "card_unit_the_biscuit_boys",
+    "deck_code_id": "zB",
+    "ID": 0
+  },
+  "zC": {
+    "card": "card_unit_3rd_morskoi_pekhoty",
+    "deck_code_id": "zC",
+    "ID": 0
+  },
+  "zD": {
+    "card": "card_brawl_test1",
+    "deck_code_id": "zD",
+    "ID": 0
+  },
+  "zE": {
+    "card": "card_sideeffect_holder_left",
+    "deck_code_id": "zE",
+    "ID": 0
+  },
+  "zF": {
+    "card": "card_sideeffect_holder_right",
+    "deck_code_id": "zF",
+    "ID": 0
+  },
+  "zG": {
+    "card": "card_unit_the_silent_seventh_vet",
+    "deck_code_id": "zG",
+    "ID": 0
+  },
+  "zH": {
+    "card": "card_unit_raaf_walrus_vet",
+    "deck_code_id": "zH",
+    "ID": 0
+  },
+  "zI": {
+    "card": "card_unit_6th_brigade_nz_vet",
+    "deck_code_id": "zI",
+    "ID": 0
+  },
+  "zJ": {
+    "card": "card_unit_16th_infantry_brigade_vet",
+    "deck_code_id": "zJ",
+    "ID": 0
+  },
+  "zK": {
+    "card": "card_unit_hampshire_regiment_bal",
+    "deck_code_id": "zK",
+    "ID": 0
+  },
+  "zL": {
+    "card": "card_unit_92_infantry_regiment_bal",
+    "deck_code_id": "zL",
+    "ID": 0
+  },
+  "zM": {
+    "card": "card_unit_740th_rifle_regiment_bal",
+    "deck_code_id": "zM",
+    "ID": 0
+  },
+  "zN": {
+    "card": "card_unit_4tp_bal",
+    "deck_code_id": "zN",
+    "ID": 0
+  },
+  "zO": {
+    "card": "card_unit_41st_infantry_regiment_bal",
+    "deck_code_id": "zO",
+    "ID": 0
+  },
+  "zP": {
+    "card": "card_unit_361_light_regiment_bal",
+    "deck_code_id": "zP",
+    "ID": 0
+  },
+  "zQ": {
+    "card": "card_unit_151st_infantry_regiment_bal",
+    "deck_code_id": "zQ",
+    "ID": 0
+  },
+  "zR": {
+    "card": "card_event_retribution1",
+    "deck_code_id": "zR",
+    "ID": 0
+  },
+  "zS": {
+    "card": "card_event_retribution10",
+    "deck_code_id": "zS",
+    "ID": 0
+  },
+  "zT": {
+    "card": "card_event_retribution12",
+    "deck_code_id": "zT",
+    "ID": 0
+  },
+  "zU": {
+    "card": "card_event_retribution13",
+    "deck_code_id": "zU",
+    "ID": 0
+  },
+  "zV": {
+    "card": "card_event_retribution2",
+    "deck_code_id": "zV",
+    "ID": 0
+  },
+  "zW": {
+    "card": "card_event_retribution3",
+    "deck_code_id": "zW",
+    "ID": 0
+  },
+  "zX": {
+    "card": "card_event_retribution4",
+    "deck_code_id": "zX",
+    "ID": 0
+  },
+  "zY": {
+    "card": "card_event_retribution5",
+    "deck_code_id": "zY",
+    "ID": 0
+  },
+  "zZ": {
+    "card": "card_event_retribution6",
+    "deck_code_id": "zZ",
+    "ID": 0
+  },
+  "z": {
+    "card": "card_event_retribution7",
+    "deck_code_id": "z",
+    "ID": 0
+  },
+  "A0": {
+    "card": "card_event_retribution8",
+    "deck_code_id": "A0",
+    "ID": 0
+  },
+  "A1": {
+    "card": "card_event_retribution9",
+    "deck_code_id": "A1",
+    "ID": 0
+  },
+  "A2": {
+    "card": "card_event_the_end_is_near_skirm",
+    "deck_code_id": "A2",
+    "ID": 0
+  },
+  "A3": {
+    "card": "card_event_strike_at_the_heart_skirm",
+    "deck_code_id": "A3",
+    "ID": 0
+  },
+  "A4": {
+    "card": "card_event_soul_of_old_japan_skirm",
+    "deck_code_id": "A4",
+    "ID": 0
+  },
+  "A5": {
+    "card": "card_event_red_skies_skirm",
+    "deck_code_id": "A5",
+    "ID": 0
+  },
+  "A6": {
+    "card": "card_event_lost_cause_skirm",
+    "deck_code_id": "A6",
+    "ID": 0
+  },
+  "A7": {
+    "card": "card_event_heroism_skirm",
+    "deck_code_id": "A7",
+    "ID": 0
+  },
+  "A8": {
+    "card": "card_event_heroes_of_the_soviet_union_skirm",
+    "deck_code_id": "A8",
+    "ID": 0
+  },
+  "A9": {
+    "card": "card_event_fortunes_of_war_skirm",
+    "deck_code_id": "A9",
+    "ID": 0
+  },
+  "Aa": {
+    "card": "card_event_foreign_support_skirm",
+    "deck_code_id": "Aa",
+    "ID": 0
+  },
+  "Ab": {
+    "card": "card_event_firestorm_skirm",
+    "deck_code_id": "Ab",
+    "ID": 0
+  },
+  "Ac": {
+    "card": "card_event_espionage_skirm",
+    "deck_code_id": "Ac",
+    "ID": 0
+  },
+  "Ad": {
+    "card": "card_event_burning_fields_skirm",
+    "deck_code_id": "Ad",
+    "ID": 0
+  },
+  "Ae": {
+    "card": "card_brawl_history_card",
+    "deck_code_id": "Ae",
+    "ID": 0
+  },
+  "Af": {
+    "card": "card_unit_179th_tomahawks_vet",
+    "deck_code_id": "Af",
+    "ID": 0
+  },
+  "Ag": {
+    "card": "card_unit_22nd_marines_vet",
+    "deck_code_id": "Ag",
+    "ID": 0
+  },
+  "Ah": {
+    "card": "card_unit_327th_pathfinders_vet",
+    "deck_code_id": "Ah",
+    "ID": 0
+  },
+  "Ai": {
+    "card": "card_unit_47th_infantry_regiment_vet",
+    "deck_code_id": "Ai",
+    "ID": 0
+  },
+  "Aj": {
+    "card": "card_unit_6th_infantry_regiment_usa_vet",
+    "deck_code_id": "Aj",
+    "ID": 0
+  },
+  "Ak": {
+    "card": "card_unit_brewster_f2a",
+    "deck_code_id": "Ak",
+    "ID": 0
+  },
+  "Al": {
+    "card": "card_unit_b_24_d",
+    "deck_code_id": "Al",
+    "ID": 0
+  },
+  "Am": {
+    "card": "card_unit_b_24_j",
+    "deck_code_id": "Am",
+    "ID": 0
+  },
+  "An": {
+    "card": "card_unit_cyclone_division_vet",
+    "deck_code_id": "An",
+    "ID": 0
+  },
+  "Ao": {
+    "card": "card_unit_wolfhounds_vet",
+    "deck_code_id": "Ao",
+    "ID": 0
+  },
+  "Ap": {
+    "card": "card_location_arnhem_unlock1",
+    "deck_code_id": "Ap",
+    "ID": 0
+  },
+  "Aq": {
+    "card": "card_location_arnhem_unlock2",
+    "deck_code_id": "Aq",
+    "ID": 0
+  },
+  "Ar": {
+    "card": "card_location_arnhem_unlock3",
+    "deck_code_id": "Ar",
+    "ID": 0
+  },
+  "As": {
+    "card": "card_location_arnhem_unlock4",
+    "deck_code_id": "As",
+    "ID": 0
+  },
+  "At": {
+    "card": "card_location_arnhem_unlock5",
+    "deck_code_id": "At",
+    "ID": 0
+  },
+  "Au": {
+    "card": "card_location_arnhem_unlock6",
+    "deck_code_id": "Au",
+    "ID": 0
+  },
+  "Av": {
+    "card": "card_location_arnhem_unlock7",
+    "deck_code_id": "Av",
+    "ID": 0
+  },
+  "Aw": {
+    "card": "card_location_arnhem_usa_base_unlock1",
+    "deck_code_id": "Aw",
+    "ID": 0
+  },
+  "Ax": {
+    "card": "card_location_arnhem_usa_base_unlock2",
+    "deck_code_id": "Ax",
+    "ID": 0
+  },
+  "Ay": {
+    "card": "card_location_arnhem_usa_base_unlock3",
+    "deck_code_id": "Ay",
+    "ID": 0
+  },
+  "Az": {
+    "card": "card_location_arnhem_usa_base_unlock4",
+    "deck_code_id": "Az",
+    "ID": 0
+  },
+  "AA": {
+    "card": "card_location_arnhem_usa_base_unlock5",
+    "deck_code_id": "AA",
+    "ID": 0
+  },
+  "AB": {
+    "card": "card_location_arnhem_usa_base_unlock6",
+    "deck_code_id": "AB",
+    "ID": 0
+  },
+  "AC": {
+    "card": "card_location_arnhem_usa_base_unlock7",
+    "deck_code_id": "AC",
+    "ID": 0
+  },
+  "AD": {
+    "card": "card_location_cherbourg_unlock1",
+    "deck_code_id": "AD",
+    "ID": 0
+  },
+  "AE": {
+    "card": "card_location_cherbourg_unlock2",
+    "deck_code_id": "AE",
+    "ID": 0
+  },
+  "AF": {
+    "card": "card_location_cherbourg_unlock3",
+    "deck_code_id": "AF",
+    "ID": 0
+  },
+  "AG": {
+    "card": "card_location_cherbourg_unlock4",
+    "deck_code_id": "AG",
+    "ID": 0
+  },
+  "AH": {
+    "card": "card_location_cherbourg_unlock5",
+    "deck_code_id": "AH",
+    "ID": 0
+  },
+  "AI": {
+    "card": "card_location_cherbourg_unlock6",
+    "deck_code_id": "AI",
+    "ID": 0
+  },
+  "AJ": {
+    "card": "card_location_cherbourg_unlock7",
+    "deck_code_id": "AJ",
+    "ID": 0
+  },
+  "AK": {
+    "card": "card_location_cherbourg_usa_base_unlock1",
+    "deck_code_id": "AK",
+    "ID": 0
+  },
+  "AL": {
+    "card": "card_location_cherbourg_usa_base_unlock2",
+    "deck_code_id": "AL",
+    "ID": 0
+  },
+  "AM": {
+    "card": "card_location_cherbourg_usa_base_unlock3",
+    "deck_code_id": "AM",
+    "ID": 0
+  },
+  "AN": {
+    "card": "card_location_cherbourg_usa_base_unlock4",
+    "deck_code_id": "AN",
+    "ID": 0
+  },
+  "AO": {
+    "card": "card_location_cherbourg_usa_base_unlock5",
+    "deck_code_id": "AO",
+    "ID": 0
+  },
+  "AP": {
+    "card": "card_location_cherbourg_usa_base_unlock6",
+    "deck_code_id": "AP",
+    "ID": 0
+  },
+  "AQ": {
+    "card": "card_location_cherbourg_usa_base_unlock7",
+    "deck_code_id": "AQ",
+    "ID": 0
+  },
+  "AR": {
+    "card": "card_location_bastogne_waw_event",
+    "deck_code_id": "AR",
+    "ID": 0
+  },
+  "AS": {
+    "card": "card_unit_garrison",
+    "deck_code_id": "AS",
+    "ID": 0
+  },
+  "AT": {
+    "card": "card_event_retribution",
+    "deck_code_id": "AT",
+    "ID": 0
+  },
+  "AU": {
+    "card": "card_location_danzig_unlock7",
+    "deck_code_id": "AU",
+    "ID": 0
+  },
+  "AV": {
+    "card": "card_location_danzig_unlock6",
+    "deck_code_id": "AV",
+    "ID": 0
+  },
+  "AW": {
+    "card": "card_location_danzig_unlock5",
+    "deck_code_id": "AW",
+    "ID": 0
+  },
+  "AX": {
+    "card": "card_location_danzig_unlock4",
+    "deck_code_id": "AX",
+    "ID": 0
+  },
+  "AY": {
+    "card": "card_location_danzig_unlock3",
+    "deck_code_id": "AY",
+    "ID": 0
+  },
+  "AZ": {
+    "card": "card_location_danzig_unlock2",
+    "deck_code_id": "AZ",
+    "ID": 0
+  },
+  "A": {
+    "card": "card_location_danzig_unlock1",
+    "deck_code_id": "A",
+    "ID": 0
+  },
+  "B0": {
+    "card": "card_location_alexandria_unlock7",
+    "deck_code_id": "B0",
+    "ID": 0
+  },
+  "B1": {
+    "card": "card_location_alexandria_unlock6",
+    "deck_code_id": "B1",
+    "ID": 0
+  },
+  "B2": {
+    "card": "card_location_alexandria_unlock5",
+    "deck_code_id": "B2",
+    "ID": 0
+  },
+  "B3": {
+    "card": "card_location_alexandria_unlock4",
+    "deck_code_id": "B3",
+    "ID": 0
+  },
+  "B4": {
+    "card": "card_location_alexandria_unlock3",
+    "deck_code_id": "B4",
+    "ID": 0
+  },
+  "B5": {
+    "card": "card_location_alexandria_unlock2",
+    "deck_code_id": "B5",
+    "ID": 0
+  },
+  "B6": {
+    "card": "card_location_alexandria_unlock1",
+    "deck_code_id": "B6",
+    "ID": 0
+  },
+  "B7": {
+    "card": "card_unit_mosquito_fighter",
+    "deck_code_id": "B7",
+    "ID": 0
+  },
+  "B8": {
+    "card": "card_unit_matilda_mk_iv_vet",
+    "deck_code_id": "B8",
+    "ID": 0
+  },
+  "B9": {
+    "card": "card_unit_hurricane_mk_ii_c_trop_vet",
+    "deck_code_id": "B9",
+    "ID": 0
+  },
+  "Ba": {
+    "card": "card_unit_22nd_guards_brigade_vet",
+    "deck_code_id": "Ba",
+    "ID": 0
+  },
+  "Bb": {
+    "card": "card_event_materials_eg",
+    "deck_code_id": "Bb",
+    "ID": 0
+  },
+  "Bc": {
+    "card": "card_event_armaments_eg",
+    "deck_code_id": "Bc",
+    "ID": 0
+  },
+  "Bd": {
+    "card": "card_unit_sissi",
+    "deck_code_id": "Bd",
+    "ID": 0
+  },
+  "Be": {
+    "card": "card_event_resistance_new",
+    "deck_code_id": "Be",
+    "ID": 0
+  },
+  "Bf": {
+    "card": "card_event_from_the_people_tut",
+    "deck_code_id": "Bf",
+    "ID": 0
+  },
+  "Bg": {
+    "card": "card_unit_12th_guards_mechanised_vet",
+    "deck_code_id": "Bg",
+    "ID": 0
+  },
+  "Bh": {
+    "card": "card_unit_14th_guards_rifles_vet",
+    "deck_code_id": "Bh",
+    "ID": 0
+  },
+  "Bi": {
+    "card": "card_unit_190th_guard_rifles_vet",
+    "deck_code_id": "Bi",
+    "ID": 0
+  },
+  "Bj": {
+    "card": "card_unit_252nd_RIFLES_vet",
+    "deck_code_id": "Bj",
+    "ID": 0
+  },
+  "Bk": {
+    "card": "card_unit_266th_guards_rifles_vet",
+    "deck_code_id": "Bk",
+    "ID": 0
+  },
+  "Bl": {
+    "card": "card_unit_269th_rifles_vet",
+    "deck_code_id": "Bl",
+    "ID": 0
+  },
+  "Bm": {
+    "card": "card_unit_392nd_rifles_vet",
+    "deck_code_id": "Bm",
+    "ID": 0
+  },
+  "Bn": {
+    "card": "card_unit_414th_rifles",
+    "deck_code_id": "Bn",
+    "ID": 0
+  },
+  "Bo": {
+    "card": "card_unit_bt_7_1937_vet",
+    "deck_code_id": "Bo",
+    "ID": 0
+  },
+  "Bp": {
+    "card": "card_event_advanced_soviet_research",
+    "deck_code_id": "Bp",
+    "ID": 0
+  },
+  "Bq": {
+    "card": "card_event_aerosani",
+    "deck_code_id": "Bq",
+    "ID": 0
+  },
+  "Br": {
+    "card": "card_event_expanded_soviet_research",
+    "deck_code_id": "Br",
+    "ID": 0
+  },
+  "Bs": {
+    "card": "card_event_sloped_armor",
+    "deck_code_id": "Bs",
+    "ID": 0
+  },
+  "Bt": {
+    "card": "card_event_stalin_organ",
+    "deck_code_id": "Bt",
+    "ID": 0
+  },
+  "Bu": {
+    "card": "card_event_standard_ammo",
+    "deck_code_id": "Bu",
+    "ID": 0
+  },
+  "Bv": {
+    "card": "card_unit_216th_guards_vet",
+    "deck_code_id": "Bv",
+    "ID": 0
+  },
+  "Bw": {
+    "card": "card_unit_511th_regiment_vet",
+    "deck_code_id": "Bw",
+    "ID": 0
+  },
+  "Bx": {
+    "card": "card_unit_641st_rifles_vet",
+    "deck_code_id": "Bx",
+    "ID": 0
+  },
+  "By": {
+    "card": "card_unit_tupolev_tu_2",
+    "deck_code_id": "By",
+    "ID": 0
+  },
+  "Bz": {
+    "card": "card_location_ai_soviet_unlock1",
+    "deck_code_id": "Bz",
+    "ID": 0
+  },
+  "BA": {
+    "card": "card_location_ai_soviet_unlock2",
+    "deck_code_id": "BA",
+    "ID": 0
+  },
+  "BB": {
+    "card": "card_location_ai_soviet_unlock3",
+    "deck_code_id": "BB",
+    "ID": 0
+  },
+  "BC": {
+    "card": "card_location_ai_soviet_unlock4",
+    "deck_code_id": "BC",
+    "ID": 0
+  },
+  "BD": {
+    "card": "card_location_ai_soviet_unlock5",
+    "deck_code_id": "BD",
+    "ID": 0
+  },
+  "BE": {
+    "card": "card_location_ai_soviet_unlock6",
+    "deck_code_id": "BE",
+    "ID": 0
+  },
+  "BF": {
+    "card": "card_location_ai_soviet_unlock7",
+    "deck_code_id": "BF",
+    "ID": 0
+  },
+  "BG": {
+    "card": "card_location_stalingrad_unlock1",
+    "deck_code_id": "BG",
+    "ID": 0
+  },
+  "BH": {
+    "card": "card_location_stalingrad_unlock2",
+    "deck_code_id": "BH",
+    "ID": 0
+  },
+  "BI": {
+    "card": "card_location_stalingrad_unlock3",
+    "deck_code_id": "BI",
+    "ID": 0
+  },
+  "BJ": {
+    "card": "card_location_stalingrad_unlock4",
+    "deck_code_id": "BJ",
+    "ID": 0
+  },
+  "BK": {
+    "card": "card_location_stalingrad_unlock5",
+    "deck_code_id": "BK",
+    "ID": 0
+  },
+  "BL": {
+    "card": "card_location_stalingrad_unlock6",
+    "deck_code_id": "BL",
+    "ID": 0
+  },
+  "BM": {
+    "card": "card_location_stalingrad_unlock7",
+    "deck_code_id": "BM",
+    "ID": 0
+  },
+  "BN": {
+    "card": "card_event_tank_frieda",
+    "deck_code_id": "BN",
+    "ID": 0
+  },
+  "BO": {
+    "card": "card_event_fighter_frieda",
+    "deck_code_id": "BO",
+    "ID": 0
+  },
+  "BP": {
+    "card": "card_event_contest_doctrine",
+    "deck_code_id": "BP",
+    "ID": 0
+  },
+  "BQ": {
+    "card": "card_location_ardennes_waw_event",
+    "deck_code_id": "BQ",
+    "ID": 0
+  },
+  "BR": {
+    "card": "card_location_berlin_unlock7_tut",
+    "deck_code_id": "BR",
+    "ID": 0
+  },
+  "BS": {
+    "card": "card_location_berlin_unlock7",
+    "deck_code_id": "BS",
+    "ID": 0
+  },
+  "BT": {
+    "card": "card_location_berlin_unlock6_tut",
+    "deck_code_id": "BT",
+    "ID": 0
+  },
+  "BU": {
+    "card": "card_location_berlin_unlock6",
+    "deck_code_id": "BU",
+    "ID": 0
+  },
+  "BV": {
+    "card": "card_location_berlin_unlock5_tut",
+    "deck_code_id": "BV",
+    "ID": 0
+  },
+  "BW": {
+    "card": "card_location_berlin_unlock5",
+    "deck_code_id": "BW",
+    "ID": 0
+  },
+  "BX": {
+    "card": "card_location_berlin_unlock4_tut",
+    "deck_code_id": "BX",
+    "ID": 0
+  },
+  "BY": {
+    "card": "card_location_berlin_unlock4",
+    "deck_code_id": "BY",
+    "ID": 0
+  },
+  "BZ": {
+    "card": "card_location_berlin_unlock3_tut",
+    "deck_code_id": "BZ",
+    "ID": 0
+  },
+  "B": {
+    "card": "card_location_berlin_unlock3",
+    "deck_code_id": "B",
+    "ID": 0
+  },
+  "C0": {
+    "card": "card_location_berlin_unlock2_tut",
+    "deck_code_id": "C0",
+    "ID": 0
+  },
+  "C1": {
+    "card": "card_location_berlin_unlock2",
+    "deck_code_id": "C1",
+    "ID": 0
+  },
+  "C2": {
+    "card": "card_location_berlin_unlock1_tut",
+    "deck_code_id": "C2",
+    "ID": 0
+  },
+  "C3": {
+    "card": "card_location_berlin_unlock1",
+    "deck_code_id": "C3",
+    "ID": 0
+  },
+  "C4": {
+    "card": "card_location_ai_german_unlock7_tut",
+    "deck_code_id": "C4",
+    "ID": 0
+  },
+  "C5": {
+    "card": "card_location_ai_german_unlock7",
+    "deck_code_id": "C5",
+    "ID": 0
+  },
+  "C6": {
+    "card": "card_location_ai_german_unlock6_tut",
+    "deck_code_id": "C6",
+    "ID": 0
+  },
+  "C7": {
+    "card": "card_location_ai_german_unlock6",
+    "deck_code_id": "C7",
+    "ID": 0
+  },
+  "C8": {
+    "card": "card_location_ai_german_unlock5_tut",
+    "deck_code_id": "C8",
+    "ID": 0
+  },
+  "C9": {
+    "card": "card_location_ai_german_unlock5",
+    "deck_code_id": "C9",
+    "ID": 0
+  },
+  "Ca": {
+    "card": "card_location_ai_german_unlock4_tut",
+    "deck_code_id": "Ca",
+    "ID": 0
+  },
+  "Cb": {
+    "card": "card_location_ai_german_unlock4",
+    "deck_code_id": "Cb",
+    "ID": 0
+  },
+  "Cc": {
+    "card": "card_location_ai_german_unlock3_tut",
+    "deck_code_id": "Cc",
+    "ID": 0
+  },
+  "Cd": {
+    "card": "card_location_ai_german_unlock3",
+    "deck_code_id": "Cd",
+    "ID": 0
+  },
+  "Ce": {
+    "card": "card_location_ai_german_unlock2_tut",
+    "deck_code_id": "Ce",
+    "ID": 0
+  },
+  "Cf": {
+    "card": "card_location_ai_german_unlock2",
+    "deck_code_id": "Cf",
+    "ID": 0
+  },
+  "Cg": {
+    "card": "card_location_ai_german_unlock1_tut",
+    "deck_code_id": "Cg",
+    "ID": 0
+  },
+  "Ch": {
+    "card": "card_location_ai_german_unlock1",
+    "deck_code_id": "Ch",
+    "ID": 0
+  },
+  "Ci": {
+    "card": "card_unit_fw_190_ta_152_vet",
+    "deck_code_id": "Ci",
+    "ID": 0
+  },
+  "Cj": {
+    "card": "card_unit_102_grenadier_vet",
+    "deck_code_id": "Cj",
+    "ID": 0
+  },
+  "Ck": {
+    "card": "card_unit_stuka_brothers_vet",
+    "deck_code_id": "Ck",
+    "ID": 0
+  },
+  "Cl": {
+    "card": "card_unit_panzer_i_brothers_vet",
+    "deck_code_id": "Cl",
+    "ID": 0
+  },
+  "Cm": {
+    "card": "card_unit_panzer_iv_h_vet",
+    "deck_code_id": "Cm",
+    "ID": 0
+  },
+  "Cn": {
+    "card": "card_unit_panzer_iii_j_late_vet",
+    "deck_code_id": "Cn",
+    "ID": 0
+  },
+  "Co": {
+    "card": "card_unit_ace_of_spades_vet",
+    "deck_code_id": "Co",
+    "ID": 0
+  },
+  "Cp": {
+    "card": "card_unit_7_schutzen_vet",
+    "deck_code_id": "Cp",
+    "ID": 0
+  },
+  "Cq": {
+    "card": "card_unit_64_panzergrenadier_vet",
+    "deck_code_id": "Cq",
+    "ID": 0
+  },
+  "Cr": {
+    "card": "card_unit_50_infantry_regiment_vet",
+    "deck_code_id": "Cr",
+    "ID": 0
+  },
+  "Cs": {
+    "card": "card_unit_35_grenadier_vet",
+    "deck_code_id": "Cs",
+    "ID": 0
+  },
+  "Ct": {
+    "card": "card_unit_119_grenadier_vet",
+    "deck_code_id": "Ct",
+    "ID": 0
+  },
+  "Cu": {
+    "card": "card_unit_routed_troops",
+    "deck_code_id": "Cu",
+    "ID": 0
+  },
+  "Cv": {
+    "card": "card_event_blast",
+    "deck_code_id": "Cv",
+    "ID": 0
+  },
+  "Cw": {
+    "card": "card_unit_18th_bersaglieri",
+    "deck_code_id": "Cw",
+    "ID": 0
+  },
+  "Cx": {
+    "card": "card_event_rain1_mist",
+    "deck_code_id": "Cx",
+    "ID": 0
+  },
+  "Cy": {
+    "card": "card_event_rain2_deluge",
+    "deck_code_id": "Cy",
+    "ID": 0
+  },
+  "Cz": {
+    "card": "card_event_rain3_torrential_rain",
+    "deck_code_id": "Cz",
+    "ID": 0
+  },
+  "CA": {
+    "card": "card_event_rain4_monsoon_rain",
+    "deck_code_id": "CA",
+    "ID": 0
+  },
+  "CB": {
+    "card": "card_event_storm1_gale",
+    "deck_code_id": "CB",
+    "ID": 0
+  },
+  "CC": {
+    "card": "card_event_storm2_thunderstorm",
+    "deck_code_id": "CC",
+    "ID": 0
+  },
+  "CD": {
+    "card": "card_event_storm3_tropical_storm",
+    "deck_code_id": "CD",
+    "ID": 0
+  },
+  "CE": {
+    "card": "card_event_storm4_cyclone",
+    "deck_code_id": "CE",
+    "ID": 0
+  },
+  "CF": {
+    "card": "card_event_sunny1_blue_sky",
+    "deck_code_id": "CF",
+    "ID": 0
+  },
+  "CG": {
+    "card": "card_event_sunny2_heatwave",
+    "deck_code_id": "CG",
+    "ID": 0
+  },
+  "CH": {
+    "card": "card_event_sunny3_jungle_fever",
+    "deck_code_id": "CH",
+    "ID": 0
+  },
+  "CI": {
+    "card": "card_event_sunny4_scorching_sun",
+    "deck_code_id": "CI",
+    "ID": 0
+  },
+  "CJ": {
+    "card": "card_event_plan",
+    "deck_code_id": "CJ",
+    "ID": 0
+  },
+  "CK": {
+    "card": "card_event_production",
+    "deck_code_id": "CK",
+    "ID": 0
+  },
+  "CL": {
+    "card": "card_unit_cedar_division_vet",
+    "deck_code_id": "CL",
+    "ID": 0
+  },
+  "CM": {
+    "card": "card_unit_ki_45_dragon_slayer_vet",
+    "deck_code_id": "CM",
+    "ID": 0
+  },
+  "CN": {
+    "card": "card_event_7075_aluminium",
+    "deck_code_id": "CN",
+    "ID": 0
+  },
+  "CO": {
+    "card": "card_event_advanced_imperial_rnd",
+    "deck_code_id": "CO",
+    "ID": 0
+  },
+  "CP": {
+    "card": "card_event_balloon_bombs",
+    "deck_code_id": "CP",
+    "ID": 0
+  },
+  "CQ": {
+    "card": "card_event_expanded_imperial_rnd",
+    "deck_code_id": "CQ",
+    "ID": 0
+  },
+  "CR": {
+    "card": "card_event_imperial_weapon_no_2",
+    "deck_code_id": "CR",
+    "ID": 0
+  },
+  "CS": {
+    "card": "card_event_long_lance",
+    "deck_code_id": "CS",
+    "ID": 0
+  },
+  "CT": {
+    "card": "card_event_engage_close",
+    "deck_code_id": "CT",
+    "ID": 0
+  },
+  "CU": {
+    "card": "card_location_ai_japan_unlock1",
+    "deck_code_id": "CU",
+    "ID": 0
+  },
+  "CV": {
+    "card": "card_location_ai_japan_unlock2",
+    "deck_code_id": "CV",
+    "ID": 0
+  },
+  "CW": {
+    "card": "card_location_ai_japan_unlock3",
+    "deck_code_id": "CW",
+    "ID": 0
+  },
+  "CX": {
+    "card": "card_location_ai_japan_unlock4",
+    "deck_code_id": "CX",
+    "ID": 0
+  },
+  "CY": {
+    "card": "card_location_ai_japan_unlock5",
+    "deck_code_id": "CY",
+    "ID": 0
+  },
+  "CZ": {
+    "card": "card_location_ai_japan_unlock6",
+    "deck_code_id": "CZ",
+    "ID": 0
+  },
+  "C": {
+    "card": "card_location_ai_japan_unlock7",
+    "deck_code_id": "C",
+    "ID": 0
+  },
+  "D0": {
+    "card": "card_location_truk_unlock1",
+    "deck_code_id": "D0",
+    "ID": 0
+  },
+  "D1": {
+    "card": "card_location_truk_unlock2",
+    "deck_code_id": "D1",
+    "ID": 0
+  },
+  "D2": {
+    "card": "card_location_truk_unlock3",
+    "deck_code_id": "D2",
+    "ID": 0
+  },
+  "D3": {
+    "card": "card_location_truk_unlock4",
+    "deck_code_id": "D3",
+    "ID": 0
+  },
+  "D4": {
+    "card": "card_location_truk_unlock5",
+    "deck_code_id": "D4",
+    "ID": 0
+  },
+  "D5": {
+    "card": "card_location_truk_unlock6",
+    "deck_code_id": "D5",
+    "ID": 0
+  },
+  "D6": {
+    "card": "card_location_truk_unlock7",
+    "deck_code_id": "D6",
+    "ID": 0
+  },
+  "D7": {
+    "card": "card_unit_manchester_ia_bal",
+    "deck_code_id": "D7",
+    "ID": 0
+  },
+  "D8": {
+    "card": "card_unit_t_80_bal",
+    "deck_code_id": "D8",
+    "ID": 0
+  },
+  "D9": {
+    "card": "card_unit_b_29_super_fortress_bal",
+    "deck_code_id": "D9",
+    "ID": 0
+  },
+  "Da": {
+    "card": "card_event_home_defense_bal",
+    "deck_code_id": "Da",
+    "ID": 0
+  },
+  "Db": {
+    "card": "card_event_storm2_thunderstorm2",
+    "deck_code_id": "Db",
+    "ID": 0
+  },
+  "Dc": {
+    "card": "card_event_storm2_thunderstorm3",
+    "deck_code_id": "Dc",
+    "ID": 0
+  },
+  "Dd": {
+    "card": "card_event_storm3_tropical_storm2",
+    "deck_code_id": "Dd",
+    "ID": 0
+  },
+  "De": {
+    "card": "card_event_storm3_tropical_storm3",
+    "deck_code_id": "De",
+    "ID": 0
+  },
+  "Df": {
+    "card": "card_event_storm4_cyclone3",
+    "deck_code_id": "Df",
+    "ID": 0
+  },
+  "Dg": {
+    "card": "card_event_storm4_cyclone2",
+    "deck_code_id": "Dg",
+    "ID": 0
+  },
+  "Dh": {
+    "card": "card_event_rain2_deluge2",
+    "deck_code_id": "Dh",
+    "ID": 0
+  },
+  "Di": {
+    "card": "card_event_rain2_deluge3",
+    "deck_code_id": "Di",
+    "ID": 0
+  },
+  "Dj": {
+    "card": "card_event_rain3_torrential_rain2",
+    "deck_code_id": "Dj",
+    "ID": 0
+  },
+  "Dk": {
+    "card": "card_event_rain3_torrential_rain3",
+    "deck_code_id": "Dk",
+    "ID": 0
+  },
+  "Dl": {
+    "card": "card_event_rain4_monsoon_rain2",
+    "deck_code_id": "Dl",
+    "ID": 0
+  },
+  "Dm": {
+    "card": "card_event_rain4_monsoon_rain3",
+    "deck_code_id": "Dm",
+    "ID": 0
+  },
+  "Dn": {
+    "card": "card_event_sunny2_heatwave2",
+    "deck_code_id": "Dn",
+    "ID": 0
+  },
+  "Do": {
+    "card": "card_event_sunny2_heatwave3",
+    "deck_code_id": "Do",
+    "ID": 0
+  },
+  "Dp": {
+    "card": "card_event_sunny3_jungle_fever2",
+    "deck_code_id": "Dp",
+    "ID": 0
+  },
+  "Dq": {
+    "card": "card_event_sunny3_jungle_fever3",
+    "deck_code_id": "Dq",
+    "ID": 0
+  },
+  "Dr": {
+    "card": "card_event_sunny4_scorching_sun2",
+    "deck_code_id": "Dr",
+    "ID": 0
+  },
+  "Ds": {
+    "card": "card_event_sunny4_scorching_sun3",
+    "deck_code_id": "Ds",
+    "ID": 0
+  },
+  "Dt": {
+    "card": "card_unit_61st_kirkenes_bal",
+    "deck_code_id": "Dt",
+    "ID": 0
+  },
+  "Du": {
+    "card": "card_unit_ilyushin_10_bal",
+    "deck_code_id": "Du",
+    "ID": 0
+  },
+  "Dv": {
+    "card": "card_event_overcast_bal",
+    "deck_code_id": "Dv",
+    "ID": 0
+  },
+  "Dw": {
+    "card": "card_unit_79th_infantry_regiment",
+    "deck_code_id": "Dw",
+    "ID": 0
+  },
+  "Dx": {
+    "card": "card_unit_10th_armored_infantry_vet",
+    "deck_code_id": "Dx",
+    "ID": 0
+  },
+  "Dy": {
+    "card": "card_unit_ruffians",
+    "deck_code_id": "Dy",
+    "ID": 0
+  },
+  "Dz": {
+    "card": "card_unit_182_landwehr_vet",
+    "deck_code_id": "Dz",
+    "ID": 0
+  },
+  "DA": {
+    "card": "card_unit_tropic_lightning_vet",
+    "deck_code_id": "DA",
+    "ID": 0
+  },
+  "DB": {
+    "card": "card_unit_fifth_ohio",
+    "deck_code_id": "DB",
+    "ID": 0
+  },
+  "DC": {
+    "card": "card_unit_tropic_lightning",
+    "deck_code_id": "DC",
+    "ID": 0
+  },
+  "DD": {
+    "card": "card_unit_the_tigers",
+    "deck_code_id": "DD",
+    "ID": 0
+  },
+  "DE": {
+    "card": "card_location_fortress_darwin_neutral",
+    "deck_code_id": "DE",
+    "ID": 0
+  },
+  "DF": {
+    "card": "card_unit_7th_brigade_anzac_vet",
+    "deck_code_id": "DF",
+    "ID": 0
+  },
+  "DG": {
+    "card": "card_unit_7th_brigade_anzac",
+    "deck_code_id": "DG",
+    "ID": 0
+  },
+  "DH": {
+    "card": "card_unit_4th_brigade_nz",
+    "deck_code_id": "DH",
+    "ID": 0
+  },
+  "DI": {
+    "card": "card_unit_3_7_inch_mountain_howitzer",
+    "deck_code_id": "DI",
+    "ID": 0
+  },
+  "DJ": {
+    "card": "card_event_repel_the_attack",
+    "deck_code_id": "DJ",
+    "ID": 0
+  },
+  "DK": {
+    "card": "card_event_forward_base_anzac",
+    "deck_code_id": "DK",
+    "ID": 0
+  },
+  "DL": {
+    "card": "card_event_corps_command",
+    "deck_code_id": "DL",
+    "ID": 0
+  },
+  "DM": {
+    "card": "card_event_parachute_assault",
+    "deck_code_id": "DM",
+    "ID": 0
+  },
+  "DN": {
+    "card": "card_event_usaaf",
+    "deck_code_id": "DN",
+    "ID": 0
+  },
+  "DO": {
+    "card": "card_unit_1st_infantry_regiment_us",
+    "deck_code_id": "DO",
+    "ID": 0
+  },
+  "DP": {
+    "card": "card_unit_casu",
+    "deck_code_id": "DP",
     "ID": 0
   },
   "DQ": {
@@ -12299,64 +12349,29 @@
     "deck_code_id": "DQ",
     "ID": 0
   },
-  "DT": {
-    "card": "card_event_pams",
-    "deck_code_id": "DT",
-    "ID": 0
-  },
   "DR": {
     "card": "card_unit_2nd_west_africa",
     "deck_code_id": "DR",
     "ID": 0
   },
-  "E1": {
-    "card": "card_unit_panther_a_zimm",
-    "deck_code_id": "E1",
+  "DS": {
+    "card": "card_event_the_rock_of_gibraltar",
+    "deck_code_id": "DS",
     "ID": 0
   },
-  "E3": {
-    "card": "card_unit_14_panzergrenadier",
-    "deck_code_id": "E3",
+  "DT": {
+    "card": "card_event_pams",
+    "deck_code_id": "DT",
     "ID": 0
   },
-  "E2": {
-    "card": "card_unit_14_panzergrenadier_vet",
-    "deck_code_id": "E2",
+  "DU": {
+    "card": "card_event_ski_troops",
+    "deck_code_id": "DU",
     "ID": 0
   },
-  "E4": {
-    "card": "card_event_tank_wedge",
-    "deck_code_id": "E4",
-    "ID": 0
-  },
-  "E8": {
-    "card": "card_event_last_ditch_force",
-    "deck_code_id": "E8",
-    "ID": 0
-  },
-  "Ea": {
-    "card": "card_unit_j2m_raiden",
-    "deck_code_id": "Ea",
-    "ID": 0
-  },
-  "E7": {
-    "card": "card_event_ferocious_assault",
-    "deck_code_id": "E7",
-    "ID": 0
-  },
-  "E9": {
-    "card": "card_unit_1st_recon",
-    "deck_code_id": "E9",
-    "ID": 0
-  },
-  "DZ": {
-    "card": "card_unit_75th_rifle_regiment",
-    "deck_code_id": "DZ",
-    "ID": 0
-  },
-  "E0": {
-    "card": "card_unit_stz_5_katyusha",
-    "deck_code_id": "E0",
+  "DV": {
+    "card": "card_event_rally_caledonia",
+    "deck_code_id": "DV",
     "ID": 0
   },
   "DW": {
@@ -12374,69 +12389,34 @@
     "deck_code_id": "DY",
     "ID": 0
   },
-  "DN": {
-    "card": "card_event_usaaf",
-    "deck_code_id": "DN",
+  "DZ": {
+    "card": "card_unit_75th_rifle_regiment",
+    "deck_code_id": "DZ",
     "ID": 0
   },
-  "Eb": {
-    "card": "card_unit_116th_infantry_regiment",
-    "deck_code_id": "Eb",
+  "E0": {
+    "card": "card_unit_stz_5_katyusha",
+    "deck_code_id": "E0",
     "ID": 0
   },
-  "DO": {
-    "card": "card_unit_1st_infantry_regiment_us",
-    "deck_code_id": "DO",
+  "E1": {
+    "card": "card_unit_panther_a_zimm",
+    "deck_code_id": "E1",
     "ID": 0
   },
-  "DM": {
-    "card": "card_event_parachute_assault",
-    "deck_code_id": "DM",
+  "E2": {
+    "card": "card_unit_14_panzergrenadier_vet",
+    "deck_code_id": "E2",
     "ID": 0
   },
-  "DH": {
-    "card": "card_unit_4th_brigade_nz",
-    "deck_code_id": "DH",
+  "E3": {
+    "card": "card_unit_14_panzergrenadier",
+    "deck_code_id": "E3",
     "ID": 0
   },
-  "DJ": {
-    "card": "card_event_repel_the_attack",
-    "deck_code_id": "DJ",
-    "ID": 0
-  },
-  "DF": {
-    "card": "card_unit_7th_brigade_anzac_vet",
-    "deck_code_id": "DF",
-    "ID": 0
-  },
-  "DG": {
-    "card": "card_unit_7th_brigade_anzac",
-    "deck_code_id": "DG",
-    "ID": 0
-  },
-  "DL": {
-    "card": "card_event_corps_command",
-    "deck_code_id": "DL",
-    "ID": 0
-  },
-  "DI": {
-    "card": "card_unit_3_7_inch_mountain_howitzer",
-    "deck_code_id": "DI",
-    "ID": 0
-  },
-  "DK": {
-    "card": "card_event_forward_base_anzac",
-    "deck_code_id": "DK",
-    "ID": 0
-  },
-  "DV": {
-    "card": "card_event_rally_caledonia",
-    "deck_code_id": "DV",
-    "ID": 0
-  },
-  "E6": {
-    "card": "card_unit_4th_alpini_regiment",
-    "deck_code_id": "E6",
+  "E4": {
+    "card": "card_event_tank_wedge",
+    "deck_code_id": "E4",
     "ID": 0
   },
   "E5": {
@@ -12444,9 +12424,34 @@
     "deck_code_id": "E5",
     "ID": 0
   },
-  "DU": {
-    "card": "card_event_ski_troops",
-    "deck_code_id": "DU",
+  "E6": {
+    "card": "card_unit_4th_alpini_regiment",
+    "deck_code_id": "E6",
+    "ID": 0
+  },
+  "E7": {
+    "card": "card_event_ferocious_assault",
+    "deck_code_id": "E7",
+    "ID": 0
+  },
+  "E8": {
+    "card": "card_event_last_ditch_force",
+    "deck_code_id": "E8",
+    "ID": 0
+  },
+  "E9": {
+    "card": "card_unit_1st_recon",
+    "deck_code_id": "E9",
+    "ID": 0
+  },
+  "Ea": {
+    "card": "card_unit_j2m_raiden",
+    "deck_code_id": "Ea",
+    "ID": 0
+  },
+  "Eb": {
+    "card": "card_unit_116th_infantry_regiment",
+    "deck_code_id": "Eb",
     "ID": 0
   },
   "Ec": {
@@ -12454,629 +12459,629 @@
     "deck_code_id": "Ec",
     "ID": 0
   },
+  "Ed": {
+    "card": "card_event_whispering_death",
+    "deck_code_id": "Ed",
+    "ID": 0
+  },
+  "Ee": {
+    "card": "card_unit_beaufighter_mk_21_anz",
+    "deck_code_id": "Ee",
+    "ID": 0
+  },
+  "Ef": {
+    "card": "card_unit_the_adelaide_rifles",
+    "deck_code_id": "Ef",
+    "ID": 0
+  },
+  "Eg": {
+    "card": "card_unit_usaaf_spitfire_v",
+    "deck_code_id": "Eg",
+    "ID": 0
+  },
+  "Eh": {
+    "card": "card_unit_thunderbird_inv",
+    "deck_code_id": "Eh",
+    "ID": 0
+  },
+  "Ei": {
+    "card": "card_unit_the_lost_battalion",
+    "deck_code_id": "Ei",
+    "ID": 0
+  },
+  "Ej": {
+    "card": "card_unit_sampaio_regiment",
+    "deck_code_id": "Ej",
+    "ID": 0
+  },
   "Ek": {
-    "card": "card_event_critical_damage_old",
+    "card": "card_unit_rock_of_the_marne",
     "deck_code_id": "Ek",
     "ID": 0
   },
   "El": {
-    "card": "card_event_reich_research_old",
+    "card": "card_unit_merril_marauder",
     "deck_code_id": "El",
     "ID": 0
   },
   "Em": {
-    "card": "card_event_expanded_reich_research_old",
+    "card": "card_unit_m3a1_satan",
     "deck_code_id": "Em",
     "ID": 0
   },
   "En": {
-    "card": "card_event_advanced_reich_research_old",
+    "card": "card_unit_casu_inv",
     "deck_code_id": "En",
     "ID": 0
   },
   "Eo": {
-    "card": "card_event_type_xxi_boat_old",
+    "card": "card_unit_16th_infantry_regiment",
     "deck_code_id": "Eo",
     "ID": 0
   },
   "Ep": {
-    "card": "card_event_uranium_club_old",
+    "card": "card_event_napalm_inv",
     "deck_code_id": "Ep",
     "ID": 0
   },
   "Eq": {
-    "card": "card_event_u_16_old",
+    "card": "card_event_flying_tigers_inv",
     "deck_code_id": "Eq",
     "ID": 0
   },
   "Er": {
-    "card": "card_event_u_16_old2",
+    "card": "card_event_counter_battery",
     "deck_code_id": "Er",
     "ID": 0
   },
   "Es": {
-    "card": "card_event_one_roof_old",
+    "card": "card_event_code_talkers",
     "deck_code_id": "Es",
     "ID": 0
   },
   "Et": {
-    "card": "card_event_mare_nostrum_old",
+    "card": "card_event_brotherhood_of_the_fbi",
     "deck_code_id": "Et",
     "ID": 0
   },
   "Eu": {
-    "card": "card_event_suppression_fire_old",
+    "card": "card_event_aztec_eagles",
     "deck_code_id": "Eu",
     "ID": 0
   },
   "Ev": {
-    "card": "card_event_wolfpack_old",
+    "card": "card_event_alamo_scouts",
     "deck_code_id": "Ev",
     "ID": 0
   },
   "Ew": {
-    "card": "card_event_enemy_infiltration",
+    "card": "card_event_dawn_and_dusk",
     "deck_code_id": "Ew",
     "ID": 0
   },
   "Ex": {
-    "card": "card_event_five_nations_elite",
+    "card": "card_event_defend_the_pass",
     "deck_code_id": "Ex",
     "ID": 0
   },
   "Ey": {
-    "card": "card_event_workers_unite_old",
+    "card": "card_event_disastrous_victory",
     "deck_code_id": "Ey",
     "ID": 0
   },
   "Ez": {
-    "card": "card_event_embargo_old",
+    "card": "card_event_intervention",
     "deck_code_id": "Ez",
     "ID": 0
   },
   "EA": {
-    "card": "card_event_mobilization_old",
+    "card": "card_event_metaxas_line",
     "deck_code_id": "EA",
     "ID": 0
   },
   "EB": {
-    "card": "card_event_dunkirk_evacuation",
+    "card": "card_event_shadow_scheme",
     "deck_code_id": "EB",
     "ID": 0
   },
   "EC": {
-    "card": "card_event_desperate_gamble",
+    "card": "card_event_war_guarantees",
     "deck_code_id": "EC",
     "ID": 0
   },
   "ED": {
-    "card": "card_event_endless_war",
+    "card": "card_event_y_service",
     "deck_code_id": "ED",
     "ID": 0
   },
   "EE": {
-    "card": "card_event_scorched_tactic",
+    "card": "card_unit_1st_transvaal",
     "deck_code_id": "EE",
     "ID": 0
   },
   "EF": {
-    "card": "card_event_dead_silence",
+    "card": "card_unit_6th_gurkha_rifles",
     "deck_code_id": "EF",
     "ID": 0
   },
   "EG": {
-    "card": "card_unit_80th_infantry_regiment",
+    "card": "card_unit_essex_regiment",
     "deck_code_id": "EG",
     "ID": 0
   },
   "EH": {
-    "card": "card_unit_alpine_elite",
+    "card": "card_unit_princess_pat",
     "deck_code_id": "EH",
     "ID": 0
   },
   "EI": {
-    "card": "card_event_king_rook",
+    "card": "card_unit_saucy_sixth",
     "deck_code_id": "EI",
     "ID": 0
   },
   "EJ": {
-    "card": "card_event_stronger",
+    "card": "card_unit_spitfire_inv",
     "deck_code_id": "EJ",
     "ID": 0
   },
   "EK": {
-    "card": "card_unit_16th",
+    "card": "card_unit_t17e1_staghound",
     "deck_code_id": "EK",
     "ID": 0
   },
   "EL": {
-    "card": "card_event_u2336",
+    "card": "card_unit_the_steelbacks",
     "deck_code_id": "EL",
     "ID": 0
   },
   "EM": {
-    "card": "card_event_arming_resistance_old",
+    "card": "card_event_go_time",
     "deck_code_id": "EM",
     "ID": 0
   },
   "EN": {
-    "card": "card_event_honor_and_loyalty_old",
+    "card": "card_unit_blenheim_mk_iv_fin",
     "deck_code_id": "EN",
     "ID": 0
   },
   "EO": {
-    "card": "card_event_liberation_old",
+    "card": "card_unit_infantry_regiment_23",
     "deck_code_id": "EO",
     "ID": 0
   },
   "EP": {
-    "card": "card_event_test_resistance2_old",
+    "card": "card_event_defense_council",
     "deck_code_id": "EP",
     "ID": 0
   },
   "EQ": {
-    "card": "card_unit_free_french_legion",
+    "card": "card_unit_13e_dble",
     "deck_code_id": "EQ",
     "ID": 0
   },
   "ER": {
-    "card": "card_unit_french_expedition_old",
+    "card": "card_unit_1er_regiment_de_spahis",
     "deck_code_id": "ER",
     "ID": 0
   },
   "ES": {
-    "card": "card_event_reichsbank_old",
+    "card": "card_unit_tuvan_people_army",
     "deck_code_id": "ES",
     "ID": 0
   },
   "ET": {
-    "card": "card_event_rush_production_old",
+    "card": "card_unit_panfilov_division",
     "deck_code_id": "ET",
     "ID": 0
   },
   "EU": {
-    "card": "card_unit_15_cm_autokanone_old",
+    "card": "card_unit_ob_2_armored_train",
     "deck_code_id": "EU",
     "ID": 0
   },
   "EV": {
-    "card": "card_event_pact_of_steel_old",
+    "card": "card_unit_52nd_rifle_regiment",
     "deck_code_id": "EV",
     "ID": 0
   },
   "EW": {
-    "card": "card_event_ancient_empire_old",
+    "card": "card_unit_51st_voroshilov",
     "deck_code_id": "EW",
     "ID": 0
   },
   "EX": {
-    "card": "card_event_great_expanse_old",
+    "card": "card_unit_211th_basargino_inv",
     "deck_code_id": "EX",
     "ID": 0
   },
   "EY": {
-    "card": "card_event_imperial_strength_old",
+    "card": "card_unit_172nd_rifle_regiment",
     "deck_code_id": "EY",
     "ID": 0
   },
   "EZ": {
-    "card": "card_event_night_witches_old",
+    "card": "card_unit_163rd_rifles",
     "deck_code_id": "EZ",
     "ID": 0
   },
   "F0": {
-    "card": "card_event_patriotic_war_old",
+    "card": "card_event_strike_at_the_rear",
     "deck_code_id": "F0",
     "ID": 0
   },
   "F1": {
-    "card": "card_event_taffy_3",
+    "card": "card_event_reactivation",
     "deck_code_id": "F1",
     "ID": 0
   },
   "F2": {
-    "card": "card_event_united_we_stand_old",
+    "card": "card_event_raging_battle",
     "deck_code_id": "F2",
     "ID": 0
   },
   "F3": {
-    "card": "card_event_yank_the_army_weekly_old",
+    "card": "card_event_planned_offensive_sov",
     "deck_code_id": "F3",
     "ID": 0
   },
   "F4": {
-    "card": "card_unit_2nd_california_old",
+    "card": "card_event_patriotic_appeal",
     "deck_code_id": "F4",
     "ID": 0
   },
   "F5": {
-    "card": "card_event_taffy_3_dev1",
+    "card": "card_event_move_or_destroy",
     "deck_code_id": "F5",
     "ID": 0
   },
   "F6": {
-    "card": "card_event_taffy_3_dev2",
+    "card": "card_event_chance_encounter",
     "deck_code_id": "F6",
     "ID": 0
   },
   "F7": {
-    "card": "card_event_taffy_3_dev3",
+    "card": "card_unit_debrecen_division",
     "deck_code_id": "F7",
     "ID": 0
   },
   "F8": {
-    "card": "card_event_uss_johnston",
+    "card": "card_event_brandenburgers",
     "deck_code_id": "F8",
     "ID": 0
   },
   "F9": {
-    "card": "card_event_uss_hoel",
+    "card": "card_event_command_and_conquer",
     "deck_code_id": "F9",
     "ID": 0
   },
   "Fa": {
-    "card": "card_event_uss_samuel_b_roberts",
+    "card": "card_event_humble",
     "deck_code_id": "Fa",
     "ID": 0
   },
   "Fb": {
-    "card": "card_unit_115th",
+    "card": "card_event_invasion",
     "deck_code_id": "Fb",
     "ID": 0
   },
   "Fc": {
-    "card": "card_unit_115th_vet",
+    "card": "card_event_set_up_to_fall",
     "deck_code_id": "Fc",
     "ID": 0
   },
   "Fd": {
-    "card": "card_unit_type_98_reconnaissance_seaplane_e11a",
+    "card": "card_event_tactical_maneuvers_ger",
     "deck_code_id": "Fd",
     "ID": 0
   },
   "Fe": {
-    "card": "card_unit_g4m2",
+    "card": "card_event_the_pact_expands",
     "deck_code_id": "Fe",
     "ID": 0
   },
   "Ff": {
-    "card": "card_event_usa_freedom_song",
+    "card": "card_unit_115_panzergrenadier",
     "deck_code_id": "Ff",
     "ID": 0
   },
   "Fg": {
-    "card": "card_event_air_combat",
+    "card": "card_unit_125_infantry_regiment",
     "deck_code_id": "Fg",
     "ID": 0
   },
   "Fh": {
-    "card": "card_event_air_combat_decsiption",
+    "card": "card_unit_159_infantry_regiment",
     "deck_code_id": "Fh",
     "ID": 0
   },
   "Fi": {
-    "card": "card_unit_80th",
+    "card": "card_unit_580_infantry_regiment",
     "deck_code_id": "Fi",
     "ID": 0
   },
+  "Fj": {
+    "card": "card_unit_90_grenadier",
+    "deck_code_id": "Fj",
+    "ID": 0
+  },
   "Fk": {
-    "card": "card_event_bouncing_bomb",
+    "card": "card_unit_croatian_legion",
     "deck_code_id": "Fk",
     "ID": 0
   },
   "Fl": {
-    "card": "card_event_ambition",
+    "card": "card_unit_oldenburg_regiment",
     "deck_code_id": "Fl",
     "ID": 0
   },
   "Fm": {
-    "card": "card_unit_char_b1_bis_old",
+    "card": "card_unit_panzer_token",
     "deck_code_id": "Fm",
     "ID": 0
   },
   "Fn": {
-    "card": "card_event_blockade_old",
+    "card": "card_unit_sd_kfz_231_8",
     "deck_code_id": "Fn",
     "ID": 0
   },
   "Fo": {
-    "card": "card_event_observer_corps_old",
+    "card": "card_unit_tatra_division",
     "deck_code_id": "Fo",
     "ID": 0
   },
   "Fp": {
-    "card": "card_unit_heinkel_he_219_old",
+    "card": "card_unit_7th_infantry_regiment",
     "deck_code_id": "Fp",
     "ID": 0
   },
   "Fq": {
-    "card": "card_unit_b_26_marauder_old",
+    "card": "card_unit_10th_wolyn_battalion",
     "deck_code_id": "Fq",
     "ID": 0
   },
+  "Fr": {
+    "card": "card_event_westerplatte",
+    "deck_code_id": "Fr",
+    "ID": 0
+  },
   "Fs": {
-    "card": "card_unit_34th_infantry_regiment_old",
+    "card": "card_event_red_sea_flotilla",
     "deck_code_id": "Fs",
     "ID": 0
   },
   "Ft": {
-    "card": "card_unit_obice_da_75_13_old",
+    "card": "card_unit_184th_nembo",
     "deck_code_id": "Ft",
     "ID": 0
   },
   "Fu": {
-    "card": "card_unit_5_panzergrenadier_old",
+    "card": "card_unit_l3_35",
     "deck_code_id": "Fu",
     "ID": 0
   },
   "Fv": {
-    "card": "card_unit_c47_skytrain_old",
+    "card": "card_unit_neutral_guard",
     "deck_code_id": "Fv",
     "ID": 0
   },
   "Fw": {
-    "card": "card_unit_1er_regiment_etranger_old",
+    "card": "card_unit_neutral_force",
     "deck_code_id": "Fw",
     "ID": 0
   },
   "Fx": {
-    "card": "card_event_reconnaissance_old",
+    "card": "card_unit_neutral_battalion",
     "deck_code_id": "Fx",
     "ID": 0
   },
   "Fy": {
-    "card": "card_event_scouting_party_old",
+    "card": "card_unit_ki_48_lily",
     "deck_code_id": "Fy",
     "ID": 0
   },
   "Fz": {
-    "card": "card_event_close_air_support_old",
+    "card": "card_unit_ichiki_detachment",
     "deck_code_id": "Fz",
     "ID": 0
   },
   "FA": {
-    "card": "card_event_sortie_old",
+    "card": "card_unit_hamada_regiment",
     "deck_code_id": "FA",
     "ID": 0
   },
   "FB": {
-    "card": "card_event_island_fighting_old",
+    "card": "card_unit_giretsu",
     "deck_code_id": "FB",
     "ID": 0
   },
   "FC": {
-    "card": "card_unit_jet_protoype_a_old",
+    "card": "card_unit_demons_of_tanba",
     "deck_code_id": "FC",
     "ID": 0
   },
   "FD": {
-    "card": "card_event_rapid_engagement_old",
+    "card": "card_unit_asahikawa_regiment",
     "deck_code_id": "FD",
     "ID": 0
   },
   "FE": {
-    "card": "card_unit_47th_infantry_regiment_old",
+    "card": "card_unit_36th_regiment",
     "deck_code_id": "FE",
     "ID": 0
   },
   "FF": {
-    "card": "card_unit_b_26_bretagne_old",
+    "card": "card_unit_223rd_regiment",
     "deck_code_id": "FF",
     "ID": 0
   },
   "FG": {
-    "card": "card_event_first_responders_old",
+    "card": "card_event_victory_monument",
     "deck_code_id": "FG",
     "ID": 0
   },
   "FH": {
-    "card": "card_event_hammer_home_old",
+    "card": "card_event_road_to_rangoon",
     "deck_code_id": "FH",
     "ID": 0
   },
   "FI": {
-    "card": "card_unit_bloch_mb_150_old",
+    "card": "card_event_raiding_group",
     "deck_code_id": "FI",
     "ID": 0
   },
   "FJ": {
-    "card": "card_event_yamato_old",
+    "card": "card_event_battleship_row",
     "deck_code_id": "FJ",
     "ID": 0
   },
   "FK": {
-    "card": "card_unit_oxford_old",
+    "card": "card_unit_23rd_infantry_brigade",
     "deck_code_id": "FK",
     "ID": 0
   },
   "FL": {
-    "card": "card_unit_henschel_he_129_old",
+    "card": "card_event_final_attack",
     "deck_code_id": "FL",
     "ID": 0
   },
   "FM": {
-    "card": "card_event_monastyr_old",
+    "card": "card_event_air_raid",
     "deck_code_id": "FM",
     "ID": 0
   },
   "FN": {
-    "card": "card_event_kangaroo_transport_old",
+    "card": "card_event_abcd_encirclement",
     "deck_code_id": "FN",
     "ID": 0
   },
   "FO": {
-    "card": "card_event_shifting_doctrine_old",
+    "card": "card_unit_sd_kfz_232_6_rad",
     "deck_code_id": "FO",
     "ID": 0
   },
   "FP": {
-    "card": "card_unit_4th_guards_rifles_old",
+    "card": "card_unit_125_border_defense",
     "deck_code_id": "FP",
     "ID": 0
   },
   "FQ": {
-    "card": "card_event_second_front_old",
+    "card": "card_unit_7th_ascari",
     "deck_code_id": "FQ",
     "ID": 0
   },
-  "Fr": {
-    "card": "card_event_supply_chain_old",
-    "deck_code_id": "Fr",
-    "ID": 0
-  },
   "FR": {
-    "card": "card_event_offense_defense_reversal",
+    "card": "card_event_line_of_fire_inv",
     "deck_code_id": "FR",
     "ID": 0
   },
   "FS": {
-    "card": "card_unit_j5n_tenrai",
+    "card": "card_unit_154th_regiment",
     "deck_code_id": "FS",
     "ID": 0
   },
   "FT": {
-    "card": "card_event_artillery_factory",
+    "card": "card_unit_okayama_regiment_inv",
     "deck_code_id": "FT",
     "ID": 0
   },
   "FU": {
-    "card": "card_event_august_storm",
+    "card": "card_unit_1st_canadian_parachute",
     "deck_code_id": "FU",
     "ID": 0
   },
   "FV": {
-    "card": "card_event_communism_spreads_across_the_world",
+    "card": "card_unit_1er_spahis_marocains",
     "deck_code_id": "FV",
     "ID": 0
   },
   "FW": {
-    "card": "card_event_fearless_sacrifice",
+    "card": "card_unit_polish_m3_stuart",
     "deck_code_id": "FW",
     "ID": 0
   },
-  "Gj": {
-    "card": "card_event_fight_attack",
-    "deck_code_id": "Gj",
-    "ID": 0
-  },
-  "Gk": {
-    "card": "card_event_god_of_war",
-    "deck_code_id": "Gk",
-    "ID": 0
-  },
-  "Gl": {
-    "card": "card_event_hero_sevastopool",
-    "deck_code_id": "Gl",
-    "ID": 0
-  },
-  "Gm": {
-    "card": "card_location_sevastopol",
-    "deck_code_id": "Gm",
-    "ID": 0
-  },
   "FX": {
-    "card": "card_event_industry_choose1_artillery",
+    "card": "card_unit_28th_infantry_detachment",
     "deck_code_id": "FX",
     "ID": 0
   },
   "FY": {
-    "card": "card_event_industry_choose1_fighter",
+    "card": "card_unit_niigata_regiment",
     "deck_code_id": "FY",
     "ID": 0
   },
   "FZ": {
-    "card": "card_event_industry_choose1_tank",
+    "card": "card_event_repel_the_attack_bal",
     "deck_code_id": "FZ",
     "ID": 0
   },
   "G0": {
-    "card": "card_unit_industry_artillery",
+    "card": "card_unit_spitfire_v_bal",
     "deck_code_id": "G0",
     "ID": 0
   },
   "G1": {
-    "card": "card_unit_industry_fighter",
+    "card": "card_unit_sb2c_helldiver_bal",
     "deck_code_id": "G1",
     "ID": 0
   },
   "G2": {
-    "card": "card_unit_industry_tank",
+    "card": "card_unit_queens_own_bal",
     "deck_code_id": "G2",
     "ID": 0
   },
   "G3": {
-    "card": "card_event_industry_choose2_light",
+    "card": "card_unit_royal_sussex_regiment_bal",
     "deck_code_id": "G3",
     "ID": 0
   },
   "G4": {
-    "card": "card_event_industry_choose2_middle",
+    "card": "card_event_rally_caledonia_bal",
     "deck_code_id": "G4",
     "ID": 0
   },
   "G5": {
-    "card": "card_event_industry_choose2_heavy",
+    "card": "card_unit_3rd_morskoi_pekhoty_bal",
     "deck_code_id": "G5",
     "ID": 0
   },
   "G6": {
-    "card": "card_event_industry_choose3_smokescreen_fury",
+    "card": "card_event_form_battle_line_bal",
     "deck_code_id": "G6",
     "ID": 0
   },
   "G7": {
-    "card": "card_event_industry_choose3_biltz_guard",
+    "card": "card_event_front_and_homeland_bal",
     "deck_code_id": "G7",
     "ID": 0
   },
   "G8": {
-    "card": "card_event_industry_choose3_ambush_heavytank",
+    "card": "card_unit_katyusha_bal",
     "deck_code_id": "G8",
     "ID": 0
   },
   "G9": {
-    "card": "card_event_iron_industry",
+    "card": "card_unit_30_infantry_regiment_bal",
     "deck_code_id": "G9",
     "ID": 0
   },
   "Ga": {
-    "card": "card_event_mfdf",
+    "card": "card_event_out_of_the_sun_bal",
     "deck_code_id": "Ga",
     "ID": 0
   },
   "Gb": {
-    "card": "card_unit_mfdf_teach",
+    "card": "card_location_crete_neutral",
     "deck_code_id": "Gb",
     "ID": 0
   },
   "Gc": {
-    "card": "card_unit_t34_100",
+    "card": "card_location_reykjavik_neutral",
     "deck_code_id": "Gc",
     "ID": 0
   },
   "Gd": {
-    "card": "card_unit_bm_8",
+    "card": "card_unit_seafire_xv",
     "deck_code_id": "Gd",
-    "ID": 0
-  },
-  "Ge": {
-    "card": "card_unit_br17_1939_type_210mm_cannon",
-    "deck_code_id": "Ge",
-    "ID": 0
-  },
-  "Gf": {
-    "card": "card_unit_76_mm_regimental_gun_m1943",
-    "deck_code_id": "Gf",
-    "ID": 0
-  },
-  "Gg": {
-    "card": "card_unit_32nd_infantry_regiment_als",
-    "deck_code_id": "Gg",
-    "ID": 0
-  },
-  "Gh": {
-    "card": "card_event_operation_bagration",
-    "deck_code_id": "Gh",
     "ID": 0
   },
   "Gn": {
@@ -13089,9 +13094,39 @@
     "deck_code_id": "Go",
     "ID": 0
   },
+  "us": {
+    "card": "card_event_blockade_old",
+    "deck_code_id": "us",
+    "ID": 0
+  },
+  "ut": {
+    "card": "card_event_bouncing_bomb",
+    "deck_code_id": "ut",
+    "ID": 0
+  },
+  "uu": {
+    "card": "card_event_close_air_support_old",
+    "deck_code_id": "uu",
+    "ID": 0
+  },
   "Gp": {
     "card": "card_event_command_paralysis",
     "deck_code_id": "Gp",
+    "ID": 0
+  },
+  "uv": {
+    "card": "card_event_critical_damage_old",
+    "deck_code_id": "uv",
+    "ID": 0
+  },
+  "Ge": {
+    "card": "card_event_dunkirk_evacuation",
+    "deck_code_id": "Ge",
+    "ID": 0
+  },
+  "Gf": {
+    "card": "card_event_first_responders_old",
+    "deck_code_id": "Gf",
     "ID": 0
   },
   "Gq": {
@@ -13112,6 +13147,16 @@
   "Gt": {
     "card": "card_event_intelligence_falsification",
     "deck_code_id": "Gt",
+    "ID": 0
+  },
+  "Gg": {
+    "card": "card_event_kangaroo_transport_old",
+    "deck_code_id": "Gg",
+    "ID": 0
+  },
+  "Gh": {
+    "card": "card_event_observer_corps_old",
+    "deck_code_id": "Gh",
     "ID": 0
   },
   "Gu": {
@@ -13164,6 +13209,11 @@
     "deck_code_id": "GD",
     "ID": 0
   },
+  "Gi": {
+    "card": "card_unit_oxford_old",
+    "deck_code_id": "Gi",
+    "ID": 0
+  },
   "GE": {
     "card": "card_unit_sas",
     "deck_code_id": "GE",
@@ -13199,199 +13249,1659 @@
     "deck_code_id": "GK",
     "ID": 0
   },
+  "Gj": {
+    "card": "card_event_arming_resistance_old",
+    "deck_code_id": "Gj",
+    "ID": 0
+  },
   "GL": {
     "card": "card_event_de_gaulle",
     "deck_code_id": "GL",
     "ID": 0
   },
+  "Gk": {
+    "card": "card_event_enemy_infiltration",
+    "deck_code_id": "Gk",
+    "ID": 0
+  },
+  "Gl": {
+    "card": "card_event_honor_and_loyalty_old",
+    "deck_code_id": "Gl",
+    "ID": 0
+  },
+  "Gm": {
+    "card": "card_event_liberation_old",
+    "deck_code_id": "Gm",
+    "ID": 0
+  },
   "GM": {
-    "card": "card_event_anti_fascist_forces",
+    "card": "card_event_sortie_old",
     "deck_code_id": "GM",
     "ID": 0
   },
   "GN": {
-    "card": "card_event_position_assault",
+    "card": "card_event_test_resistance2_old",
     "deck_code_id": "GN",
     "ID": 0
   },
   "GO": {
-    "card": "card_event_reuse",
+    "card": "card_unit_1er_regiment_etranger_old",
     "deck_code_id": "GO",
     "ID": 0
   },
   "GP": {
-    "card": "card_unit_sd_kfz_9",
+    "card": "card_unit_b_26_bretagne_old",
     "deck_code_id": "GP",
     "ID": 0
   },
   "GQ": {
-    "card": "card_event_all_rise_in_arms",
+    "card": "card_unit_bloch_mb_150_old",
     "deck_code_id": "GQ",
     "ID": 0
   },
   "GR": {
-    "card": "card_event_eagle_of_the_ancient_empire",
+    "card": "card_unit_char_b1_bis_old",
     "deck_code_id": "GR",
     "ID": 0
   },
   "GS": {
-    "card": "card_event_the_meaning_of_weapons",
+    "card": "card_unit_free_french_legion",
     "deck_code_id": "GS",
     "ID": 0
   },
   "GT": {
-    "card": "card_event_air_dominance_over_the_sea",
+    "card": "card_unit_french_expedition_old",
     "deck_code_id": "GT",
     "ID": 0
   },
   "GU": {
-    "card": "card_event_dare_to_die",
+    "card": "card_event_air_combat",
     "deck_code_id": "GU",
     "ID": 0
   },
   "GV": {
-    "card": "card_event_desperate_lone_advance",
+    "card": "card_event_anti_fascist_forces",
     "deck_code_id": "GV",
     "ID": 0
   },
   "GW": {
-    "card": "card_event_desperate_resistance",
+    "card": "card_event_desperate_gamble",
     "deck_code_id": "GW",
     "ID": 0
   },
   "GX": {
-    "card": "card_event_ichioku_gyokusai",
+    "card": "card_event_endless_war",
     "deck_code_id": "GX",
     "ID": 0
   },
   "GY": {
-    "card": "card_event_maintenance",
+    "card": "card_event_position_assault",
     "deck_code_id": "GY",
     "ID": 0
   },
   "GZ": {
-    "card": "card_event_massed_broadside",
+    "card": "card_event_rapid_engagement_old",
     "deck_code_id": "GZ",
     "ID": 0
   },
   "H0": {
-    "card": "card_event_mastery_of_advance_and_retreat",
+    "card": "card_event_reich_research_old",
     "deck_code_id": "H0",
     "ID": 0
   },
   "H1": {
-    "card": "card_event_raging_tide_behemoth",
+    "card": "card_event_reichsbank_old",
     "deck_code_id": "H1",
     "ID": 0
   },
   "H2": {
-    "card": "card_event_sacrificial_stone",
+    "card": "card_event_reuse",
     "deck_code_id": "H2",
     "ID": 0
   },
   "H3": {
-    "card": "card_event_wolfish_ambition",
+    "card": "card_event_rush_production_old",
     "deck_code_id": "H3",
     "ID": 0
   },
   "H4": {
-    "card": "card_unit_107th_infantry_regiment",
+    "card": "card_event_scorched_tactic",
     "deck_code_id": "H4",
     "ID": 0
   },
   "H5": {
-    "card": "card_unit_1st_independent_transport_regiment",
+    "card": "card_event_second_front_old",
     "deck_code_id": "H5",
     "ID": 0
   },
   "H6": {
-    "card": "card_unit_2nd_independent_mixed_brigade",
+    "card": "card_event_suppression_fire_old",
     "deck_code_id": "H6",
     "ID": 0
   },
   "H7": {
-    "card": "card_unit_55th_infantry_regiment",
+    "card": "card_event_u2336",
     "deck_code_id": "H7",
     "ID": 0
   },
   "H8": {
-    "card": "card_unit_80th_infantry_regiment_japan",
+    "card": "card_event_u_16_old",
     "deck_code_id": "H8",
     "ID": 0
   },
   "H9": {
-    "card": "card_unit_b7a_ryusei",
+    "card": "card_event_u_16_old2",
     "deck_code_id": "H9",
     "ID": 0
   },
   "Ha": {
-    "card": "card_unit_e16a_zuiun",
+    "card": "card_event_wolfpack_old",
     "deck_code_id": "Ha",
     "ID": 0
   },
   "Hb": {
-    "card": "card_event_broken_wings",
+    "card": "card_event_advanced_reich_research_old",
     "deck_code_id": "Hb",
     "ID": 0
   },
   "Hc": {
-    "card": "card_event_national_restoration",
+    "card": "card_event_air_combat_decsiption",
     "deck_code_id": "Hc",
     "ID": 0
   },
   "Hd": {
-    "card": "card_unit_pzl_p11c",
+    "card": "card_event_dead_silence",
     "deck_code_id": "Hd",
     "ID": 0
   },
   "He": {
-    "card": "card_event_fierce_battle",
+    "card": "card_event_expanded_reich_research_old",
     "deck_code_id": "He",
     "ID": 0
   },
   "Hf": {
-    "card": "card_event_kuban_bookshelf",
+    "card": "card_event_type_xxi_boat_old",
     "deck_code_id": "Hf",
     "ID": 0
   },
   "Hg": {
-    "card": "card_event_soul_returns_hometown",
+    "card": "card_event_uranium_club_old",
     "deck_code_id": "Hg",
     "ID": 0
   },
   "Hh": {
-    "card": "card_unit_676th_infantry_regiment",
+    "card": "card_unit_115th_vet",
     "deck_code_id": "Hh",
     "ID": 0
   },
   "Hi": {
-    "card": "card_event_beachhead_landing",
+    "card": "card_unit_115th",
     "deck_code_id": "Hi",
     "ID": 0
   },
   "Hj": {
-    "card": "card_event_Industrial_construction",
+    "card": "card_unit_15_cm_autokanone_old",
     "deck_code_id": "Hj",
     "ID": 0
   },
   "Hk": {
-    "card": "card_event_united_nations",
+    "card": "card_unit_5_panzergrenadier_old",
     "deck_code_id": "Hk",
     "ID": 0
   },
   "Hl": {
-    "card": "card_unit_100th_infantry_battalion",
+    "card": "card_unit_80th",
     "deck_code_id": "Hl",
     "ID": 0
   },
   "Hm": {
-    "card": "card_unit_14th_armored_infantry_regiment",
+    "card": "card_unit_80th_infantry_regiment",
     "deck_code_id": "Hm",
     "ID": 0
   },
-  "IE": {
-    "card": "card_unit_seaforth_highlanders_diy",
-    "deck_code_id": "Hm",
+  "Hn": {
+    "card": "card_unit_alpine_elite",
+    "deck_code_id": "Hn",
     "ID": 0
+  },
+  "Ho": {
+    "card": "card_unit_heinkel_he_219_old",
+    "deck_code_id": "Ho",
+    "ID": 0
+  },
+  "Hp": {
+    "card": "card_unit_henschel_he_129_old",
+    "deck_code_id": "Hp",
+    "ID": 0
+  },
+  "Hq": {
+    "card": "card_unit_jet_protoype_a_old",
+    "deck_code_id": "Hq",
+    "ID": 0
+  },
+  "Hr": {
+    "card": "card_unit_sd_kfz_9",
+    "deck_code_id": "Hr",
+    "ID": 0
+  },
+  "Hs": {
+    "card": "card_event_all_rise_in_arms",
+    "deck_code_id": "Hs",
+    "ID": 0
+  },
+  "Ht": {
+    "card": "card_event_eagle_of_the_ancient_empire",
+    "deck_code_id": "Ht",
+    "ID": 0
+  },
+  "Hu": {
+    "card": "card_event_mare_nostrum_old",
+    "deck_code_id": "Hu",
+    "ID": 0
+  },
+  "Hv": {
+    "card": "card_event_pact_of_steel_old",
+    "deck_code_id": "Hv",
+    "ID": 0
+  },
+  "Hw": {
+    "card": "card_event_the_meaning_of_weapons",
+    "deck_code_id": "Hw",
+    "ID": 0
+  },
+  "Hx": {
+    "card": "card_unit_obice_da_75_13_old",
+    "deck_code_id": "Hx",
+    "ID": 0
+  },
+  "Hy": {
+    "card": "card_event_air_dominance_over_the_sea",
+    "deck_code_id": "Hy",
+    "ID": 0
+  },
+  "Hz": {
+    "card": "card_event_ancient_empire_old",
+    "deck_code_id": "Hz",
+    "ID": 0
+  },
+  "HA": {
+    "card": "card_event_dare_to_die",
+    "deck_code_id": "HA",
+    "ID": 0
+  },
+  "HB": {
+    "card": "card_event_desperate_lone_advance",
+    "deck_code_id": "HB",
+    "ID": 0
+  },
+  "HC": {
+    "card": "card_event_desperate_resistance",
+    "deck_code_id": "HC",
+    "ID": 0
+  },
+  "HD": {
+    "card": "card_event_great_expanse_old",
+    "deck_code_id": "HD",
+    "ID": 0
+  },
+  "HE": {
+    "card": "card_event_ichioku_gyokusai",
+    "deck_code_id": "HE",
+    "ID": 0
+  },
+  "HF": {
+    "card": "card_event_imperial_strength_old",
+    "deck_code_id": "HF",
+    "ID": 0
+  },
+  "HG": {
+    "card": "card_event_island_fighting_old",
+    "deck_code_id": "HG",
+    "ID": 0
+  },
+  "HH": {
+    "card": "card_event_king_rook",
+    "deck_code_id": "HH",
+    "ID": 0
+  },
+  "HI": {
+    "card": "card_event_maintenance",
+    "deck_code_id": "HI",
+    "ID": 0
+  },
+  "HJ": {
+    "card": "card_event_massed_broadside",
+    "deck_code_id": "HJ",
+    "ID": 0
+  },
+  "HK": {
+    "card": "card_event_mastery_of_advance_and_retreat",
+    "deck_code_id": "HK",
+    "ID": 0
+  },
+  "HL": {
+    "card": "card_event_one_roof_old",
+    "deck_code_id": "HL",
+    "ID": 0
+  },
+  "HM": {
+    "card": "card_event_raging_tide_behemoth",
+    "deck_code_id": "HM",
+    "ID": 0
+  },
+  "HN": {
+    "card": "card_event_reconnaissance_old",
+    "deck_code_id": "HN",
+    "ID": 0
+  },
+  "HO": {
+    "card": "card_event_sacrificial_stone",
+    "deck_code_id": "HO",
+    "ID": 0
+  },
+  "HP": {
+    "card": "card_event_scouting_party_old",
+    "deck_code_id": "HP",
+    "ID": 0
+  },
+  "HQ": {
+    "card": "card_event_shifting_doctrine_old",
+    "deck_code_id": "HQ",
+    "ID": 0
+  },
+  "HR": {
+    "card": "card_event_wolfish_ambition",
+    "deck_code_id": "HR",
+    "ID": 0
+  },
+  "HS": {
+    "card": "card_event_yamato_old",
+    "deck_code_id": "HS",
+    "ID": 0
+  },
+  "HT": {
+    "card": "card_unit_107th_infantry_regiment",
+    "deck_code_id": "HT",
+    "ID": 0
+  },
+  "HU": {
+    "card": "card_unit_1st_independent_transport_regiment",
+    "deck_code_id": "HU",
+    "ID": 0
+  },
+  "HV": {
+    "card": "card_unit_2nd_independent_mixed_brigade",
+    "deck_code_id": "HV",
+    "ID": 0
+  },
+  "HW": {
+    "card": "card_unit_32nd_infantry_regiment_als",
+    "deck_code_id": "HW",
+    "ID": 0
+  },
+  "HX": {
+    "card": "card_unit_34th_infantry_regiment_old",
+    "deck_code_id": "HX",
+    "ID": 0
+  },
+  "HY": {
+    "card": "card_unit_55th_infantry_regiment",
+    "deck_code_id": "HY",
+    "ID": 0
+  },
+  "HZ": {
+    "card": "card_unit_80th_infantry_regiment_japan",
+    "deck_code_id": "HZ",
+    "ID": 0
+  },
+  "I0": {
+    "card": "card_unit_b7a_ryusei",
+    "deck_code_id": "I0",
+    "ID": 0
+  },
+  "I1": {
+    "card": "card_unit_e16a_zuiun",
+    "deck_code_id": "I1",
+    "ID": 0
+  },
+  "I2": {
+    "card": "card_unit_g4m2",
+    "deck_code_id": "I2",
+    "ID": 0
+  },
+  "I3": {
+    "card": "card_unit_j5n_tenrai",
+    "deck_code_id": "I3",
+    "ID": 0
+  },
+  "I4": {
+    "card": "card_unit_type_98_reconnaissance_seaplane_e11a",
+    "deck_code_id": "I4",
+    "ID": 0
+  },
+  "I5": {
+    "card": "card_event_five_nations_elite",
+    "deck_code_id": "I5",
+    "ID": 0
+  },
+  "I6": {
+    "card": "card_event_broken_wings",
+    "deck_code_id": "I6",
+    "ID": 0
+  },
+  "I7": {
+    "card": "card_event_hammer_home_old",
+    "deck_code_id": "I7",
+    "ID": 0
+  },
+  "I8": {
+    "card": "card_event_national_restoration",
+    "deck_code_id": "I8",
+    "ID": 0
+  },
+  "I9": {
+    "card": "card_unit_pzl_p11c",
+    "deck_code_id": "I9",
+    "ID": 0
+  },
+  "Ia": {
+    "card": "card_event_artillery_factory",
+    "deck_code_id": "Ia",
+    "ID": 0
+  },
+  "Ib": {
+    "card": "card_event_august_storm",
+    "deck_code_id": "Ib",
+    "ID": 0
+  },
+  "Ic": {
+    "card": "card_event_communism_spreads_across_the_world",
+    "deck_code_id": "Ic",
+    "ID": 0
+  },
+  "Id": {
+    "card": "card_event_fearless_sacrifice",
+    "deck_code_id": "Id",
+    "ID": 0
+  },
+  "Ie": {
+    "card": "card_event_fierce_battle",
+    "deck_code_id": "Ie",
+    "ID": 0
+  },
+  "If": {
+    "card": "card_event_fight_attack",
+    "deck_code_id": "If",
+    "ID": 0
+  },
+  "Ig": {
+    "card": "card_event_god_of_war",
+    "deck_code_id": "Ig",
+    "ID": 0
+  },
+  "Ih": {
+    "card": "card_event_hero_sevastopool",
+    "deck_code_id": "Ih",
+    "ID": 0
+  },
+  "Ii": {
+    "card": "card_event_iron_industry",
+    "deck_code_id": "Ii",
+    "ID": 0
+  },
+  "Ij": {
+    "card": "card_event_kuban_bookshelf",
+    "deck_code_id": "Ij",
+    "ID": 0
+  },
+  "Ik": {
+    "card": "card_event_mfdf",
+    "deck_code_id": "Ik",
+    "ID": 0
+  },
+  "Il": {
+    "card": "card_event_monastyr_old",
+    "deck_code_id": "Il",
+    "ID": 0
+  },
+  "Im": {
+    "card": "card_event_night_witches_old",
+    "deck_code_id": "Im",
+    "ID": 0
+  },
+  "In": {
+    "card": "card_event_offense_defense_reversal",
+    "deck_code_id": "In",
+    "ID": 0
+  },
+  "Io": {
+    "card": "card_event_patriotic_war_old",
+    "deck_code_id": "Io",
+    "ID": 0
+  },
+  "Ip": {
+    "card": "card_event_soul_returns_hometown",
+    "deck_code_id": "Ip",
+    "ID": 0
+  },
+  "Iq": {
+    "card": "card_event_stronger",
+    "deck_code_id": "Iq",
+    "ID": 0
+  },
+  "Ir": {
+    "card": "card_event_workers_unite_old",
+    "deck_code_id": "Ir",
+    "ID": 0
+  },
+  "Is": {
+    "card": "card_event_industry_choose1_artillery",
+    "deck_code_id": "Is",
+    "ID": 0
+  },
+  "It": {
+    "card": "card_event_industry_choose1_fighter",
+    "deck_code_id": "It",
+    "ID": 0
+  },
+  "Iu": {
+    "card": "card_event_industry_choose1_tank",
+    "deck_code_id": "Iu",
+    "ID": 0
+  },
+  "Iv": {
+    "card": "card_event_industry_choose2_heavy",
+    "deck_code_id": "Iv",
+    "ID": 0
+  },
+  "Iw": {
+    "card": "card_event_industry_choose2_light",
+    "deck_code_id": "Iw",
+    "ID": 0
+  },
+  "Ix": {
+    "card": "card_event_industry_choose2_middle",
+    "deck_code_id": "Ix",
+    "ID": 0
+  },
+  "Iy": {
+    "card": "card_event_industry_choose3_ambush_heavytank",
+    "deck_code_id": "Iy",
+    "ID": 0
+  },
+  "Iz": {
+    "card": "card_event_industry_choose3_biltz_guard",
+    "deck_code_id": "Iz",
+    "ID": 0
+  },
+  "IA": {
+    "card": "card_event_industry_choose3_smokescreen_fury",
+    "deck_code_id": "IA",
+    "ID": 0
+  },
+  "IB": {
+    "card": "card_location_sevastopol",
+    "deck_code_id": "IB",
+    "ID": 0
+  },
+  "IC": {
+    "card": "card_unit_76_mm_regimental_gun_m1943",
+    "deck_code_id": "IC",
+    "ID": 0
+  },
+  "ID": {
+    "card": "card_unit_industry_artillery",
+    "deck_code_id": "ID",
+    "ID": 0
+  },
+  "IE": {
+    "card": "card_unit_industry_fighter",
+    "deck_code_id": "IE",
+    "ID": 0
+  },
+  "IF": {
+    "card": "card_unit_industry_tank",
+    "deck_code_id": "IF",
+    "ID": 0
+  },
+  "IG": {
+    "card": "card_unit_mfdf_teach",
+    "deck_code_id": "IG",
+    "ID": 0
+  },
+  "IH": {
+    "card": "card_unit_4th_guards_rifles_old",
+    "deck_code_id": "IH",
+    "ID": 0
+  },
+  "II": {
+    "card": "card_unit_676th_infantry_regiment",
+    "deck_code_id": "II",
+    "ID": 0
+  },
+  "IJ": {
+    "card": "card_unit_bm_8",
+    "deck_code_id": "IJ",
+    "ID": 0
+  },
+  "IK": {
+    "card": "card_unit_t34_100",
+    "deck_code_id": "IK",
+    "ID": 0
+  },
+  "IL": {
+    "card": "card_event_ambition",
+    "deck_code_id": "IL",
+    "ID": 0
+  },
+  "IM": {
+    "card": "card_event_beachhead_landing",
+    "deck_code_id": "IM",
+    "ID": 0
+  },
+  "IN": {
+    "card": "card_event_embargo_old",
+    "deck_code_id": "IN",
+    "ID": 0
+  },
+  "IO": {
+    "card": "card_event_Industrial_construction",
+    "deck_code_id": "IO",
+    "ID": 0
+  },
+  "IP": {
+    "card": "card_event_mobilization_old",
+    "deck_code_id": "IP",
+    "ID": 0
+  },
+  "IQ": {
+    "card": "card_event_supply_chain_old",
+    "deck_code_id": "IQ",
+    "ID": 0
+  },
+  "IR": {
+    "card": "card_event_taffy_3",
+    "deck_code_id": "IR",
+    "ID": 0
+  },
+  "IS": {
+    "card": "card_event_united_nations",
+    "deck_code_id": "IS",
+    "ID": 0
+  },
+  "IT": {
+    "card": "card_event_united_we_stand_old",
+    "deck_code_id": "IT",
+    "ID": 0
+  },
+  "IU": {
+    "card": "card_event_usa_freedom_song",
+    "deck_code_id": "IU",
+    "ID": 0
+  },
+  "IV": {
+    "card": "card_event_yank_the_army_weekly_old",
+    "deck_code_id": "IV",
+    "ID": 0
+  },
+  "IW": {
+    "card": "card_event_taffy_3_dev1",
+    "deck_code_id": "IW",
+    "ID": 0
+  },
+  "IX": {
+    "card": "card_event_taffy_3_dev2",
+    "deck_code_id": "IX",
+    "ID": 0
+  },
+  "IY": {
+    "card": "card_event_taffy_3_dev3",
+    "deck_code_id": "IY",
+    "ID": 0
+  },
+  "IZ": {
+    "card": "card_event_uss_hoel",
+    "deck_code_id": "IZ",
+    "ID": 0
+  },
+  "J0": {
+    "card": "card_event_uss_johnston",
+    "deck_code_id": "J0",
+    "ID": 0
+  },
+  "J1": {
+    "card": "card_event_uss_samuel_b_roberts",
+    "deck_code_id": "J1",
+    "ID": 0
+  },
+  "J2": {
+    "card": "card_unit_100th_infantry_battalion",
+    "deck_code_id": "J2",
+    "ID": 0
+  },
+  "J3": {
+    "card": "card_unit_14th_armored_infantry_regiment",
+    "deck_code_id": "J3",
+    "ID": 0
+  },
+  "J4": {
+    "card": "card_unit_16th",
+    "deck_code_id": "J4",
+    "ID": 0
+  },
+  "J5": {
+    "card": "card_unit_2nd_california_old",
+    "deck_code_id": "J5",
+    "ID": 0
+  },
+  "J6": {
+    "card": "card_unit_47th_infantry_regiment_old",
+    "deck_code_id": "J6",
+    "ID": 0
+  },
+  "J7": {
+    "card": "card_unit_b_26_marauder_old",
+    "deck_code_id": "J7",
+    "ID": 0
+  },
+  "J8": {
+    "card": "card_unit_c47_skytrain_old",
+    "deck_code_id": "J8",
+    "ID": 0
+  },
+  "J9": {
+    "card": "card_unit_seaforth_highlanders_diy",
+    "deck_code_id": "J9",
+    "ID": 0
+  },
+  "Ja": {
+    "card": "card_unit_wards_ohka11",
+    "deck_code_id": "Ja",
+    "ID": 0
+  },
+  "Jb": {
+    "card": "card_event_wards_flying_meteor",
+    "deck_code_id": "Jb",
+    "ID": 0
+  },
+  "Jc": {
+    "card": "card_unit_wards_g4m2e",
+    "deck_code_id": "Jc",
+    "ID": 0
+  },
+  "Jd": {
+    "card": "card_event_wards_silverplate",
+    "deck_code_id": "Jd",
+    "ID": 0
+  },
+  "Je": {
+    "card": "card_event_wards_special_mission_13",
+    "deck_code_id": "Je",
+    "ID": 0
+  },
+  "Jf": {
+    "card": "card_event_wards_manhattan_project",
+    "deck_code_id": "Jf",
+    "ID": 0
+  },
+  "Jg": {
+    "card": "card_event_wards_campaign_guadalcanal4_marine_patrols",
+    "deck_code_id": "Jg",
+    "ID": 0
+  },
+  "Jh": {
+    "card": "card_event_wards_unity_is_strength_cam1",
+    "deck_code_id": "Jh",
+    "ID": 0
+  },
+  "Ji": {
+    "card": "card_event_wards_campaign_tunis1_blade_force_arrives",
+    "deck_code_id": "Ji",
+    "ID": 0
+  },
+  "Jj": {
+    "card": "card_event_wards_yudizeqiang",
+    "deck_code_id": "Jj",
+    "ID": 0
+  },
+  "Jk": {
+    "card": "card_unit_wards_722th_convert",
+    "deck_code_id": "Jk",
+    "ID": 0
+  },
+  "Jl": {
+    "card": "card_event_wards_usa_promo2",
+    "deck_code_id": "Jl",
+    "ID": 0
+  },
+  "Jm": {
+    "card": "card_unit_wards_naval_bombardment_cam1",
+    "deck_code_id": "Jm",
+    "ID": 0
+  },
+  "Jn": {
+    "card": "card_unit_wards_1005th_rifles_cam1",
+    "deck_code_id": "Jn",
+    "ID": 0
+  },
+  "Jo": {
+    "card": "card_event_wards_reserves_cam1",
+    "deck_code_id": "Jo",
+    "ID": 0
+  },
+  "Jp": {
+    "card": "card_event_wards_mimijianting",
+    "deck_code_id": "Jp",
+    "ID": 0
+  },
+  "Jq": {
+    "card": "card_event_wards_desert_push_cam1",
+    "deck_code_id": "Jq",
+    "ID": 0
+  },
+  "Jr": {
+    "card": "card_event_wards_campaign_frostbite",
+    "deck_code_id": "Jr",
+    "ID": 0
+  },
+  "Js": {
+    "card": "card_event_wards_soviet_promo3",
+    "deck_code_id": "Js",
+    "ID": 0
+  },
+  "Jt": {
+    "card": "card_event_wards_campaign_guadalcanal2_base_defense",
+    "deck_code_id": "Jt",
+    "ID": 0
+  },
+  "Ju": {
+    "card": "card_event_wards_campaign_tunis3_counterattack",
+    "deck_code_id": "Ju",
+    "ID": 0
+  },
+  "Jv": {
+    "card": "card_unit_wards_b29_silverplate",
+    "deck_code_id": "Jv",
+    "ID": 0
+  },
+  "Jw": {
+    "card": "card_unit_wards_b29_bockscar",
+    "deck_code_id": "Jw",
+    "ID": 0
+  },
+  "00": {
+    "card": "card_unit_guard_rifles_173rd_daybreak",
+    "deck_code_id": "00",
+    "ID": 2057
+  },
+  "Jx": {
+    "card": "card_unit_zis_3_daybreak",
+    "deck_code_id": "Jx",
+    "ID": 2058
+  },
+  "Jy": {
+    "card": "card_unit_infantry_138th_daybreak",
+    "deck_code_id": "Jy",
+    "ID": 2059
+  },
+  "Jz": {
+    "card": "card_unit_fallschirmjager_6th_daybreak",
+    "deck_code_id": "Jz",
+    "ID": 2060
+  },
+  "JA": {
+    "card": "card_unit_caribbean_regiment_daybreak",
+    "deck_code_id": "JA",
+    "ID": 2061
+  },
+  "JB": {
+    "card": "card_unit_fw_190_d_13_daybreak",
+    "deck_code_id": "JB",
+    "ID": 2062
+  },
+  "JC": {
+    "card": "card_event_step_by_step_daybreak",
+    "deck_code_id": "JC",
+    "ID": 2063
+  },
+  "JD": {
+    "card": "card_event_snow_reconnaissance_daybreak",
+    "deck_code_id": "JD",
+    "ID": 2064
+  },
+  "JE": {
+    "card": "card_event_against_all_odds_daybreak",
+    "deck_code_id": "JE",
+    "ID": 2065
+  },
+  "JF": {
+    "card": "card_unit_lowland_division_52nd_daybreak",
+    "deck_code_id": "JF",
+    "ID": 2066
+  },
+  "JG": {
+    "card": "card_unit_parachute_infantry_513th_daybreak",
+    "deck_code_id": "JG",
+    "ID": 2067
+  },
+  "JH": {
+    "card": "card_unit_assault_regiment_238th_daybreak",
+    "deck_code_id": "JH",
+    "ID": 2068
+  },
+  "JI": {
+    "card": "card_event_bide_your_time_daybreak",
+    "deck_code_id": "JI",
+    "ID": 2069
+  },
+  "JJ": {
+    "card": "card_event_space_development_program_daybreak",
+    "deck_code_id": "JJ",
+    "ID": 2070
+  },
+  "JK": {
+    "card": "card_unit_rifle_regiment_44th_daybreak",
+    "deck_code_id": "JK",
+    "ID": 2071
+  },
+  "JL": {
+    "card": "card_event_only_through_blood_daybreak",
+    "deck_code_id": "JL",
+    "ID": 2072
+  },
+  "JM": {
+    "card": "card_event_cordial_invitation_daybreak",
+    "deck_code_id": "JM",
+    "ID": 2073
+  },
+  "JN": {
+    "card": "card_event_turn_the_tide_daybreak",
+    "deck_code_id": "JN",
+    "ID": 2074
+  },
+  "JO": {
+    "card": "card_event_press_the_advantage_daybreak",
+    "deck_code_id": "JO",
+    "ID": 2075
+  },
+  "JP": {
+    "card": "card_unit_mistel_2_daybreak",
+    "deck_code_id": "JP",
+    "ID": 2076
+  },
+  "JQ": {
+    "card": "card_unit_flak_38_2cm_daybreak",
+    "deck_code_id": "JQ",
+    "ID": 2077
+  },
+  "JR": {
+    "card": "card_event_behind_enemy_lines_daybreak",
+    "deck_code_id": "JR",
+    "ID": 2078
+  },
+  "JS": {
+    "card": "card_unit_golden_talon_division_daybreak",
+    "deck_code_id": "JS",
+    "ID": 2079
+  },
+  "JT": {
+    "card": "card_event_heavens_favor_daybreak",
+    "deck_code_id": "JT",
+    "ID": 2080
+  },
+  "JU": {
+    "card": "card_unit_ranger_battalion_1st_daybreak",
+    "deck_code_id": "JU",
+    "ID": 2081
+  },
+  "JV": {
+    "card": "card_unit_tauchpanzer_iii_g_daybreak",
+    "deck_code_id": "JV",
+    "ID": 2082
+  },
+  "JX": {
+    "card": "card_unit_sherman_mk_ii_daybreak",
+    "deck_code_id": "JX",
+    "ID": 2084
+  },
+  "JY": {
+    "card": "card_event_carrier_task_force_daybreak",
+    "deck_code_id": "JY",
+    "ID": 2085
+  },
+  "JZ": {
+    "card": "card_event_beacon_of_liberty_daybreak",
+    "deck_code_id": "JZ",
+    "ID": 2086
+  },
+  "K0": {
+    "card": "card_unit_infantry_regiment_283rd_daybreak",
+    "deck_code_id": "K0",
+    "ID": 2087
+  },
+  "K2": {
+    "card": "card_event_fire_support_daybreak",
+    "deck_code_id": "K2",
+    "ID": 2089
+  },
+  "K3": {
+    "card": "card_event_reconnaissance_by_fire_daybreak",
+    "deck_code_id": "K3",
+    "ID": 2090
+  },
+  "K4": {
+    "card": "card_unit_infantry_regiment_674th_daybreak",
+    "deck_code_id": "K4",
+    "ID": 2091
+  },
+  "K5": {
+    "card": "card_event_incendiary_bombing_daybreak",
+    "deck_code_id": "K5",
+    "ID": 2092
+  },
+  "K6": {
+    "card": "card_event_turncoat_daybreak",
+    "deck_code_id": "K6",
+    "ID": 2093
+  },
+  "K7": {
+    "card": "card_unit_guard_rifles_5th_daybreak",
+    "deck_code_id": "K7",
+    "ID": 2094
+  },
+  "K8": {
+    "card": "card_unit_grossdeutschland_spw_daybreak",
+    "deck_code_id": "K8",
+    "ID": 2095
+  },
+  "K9": {
+    "card": "card_event_spirit_of_the_winged_hussars_daybreak",
+    "deck_code_id": "K9",
+    "ID": 2096
+  },
+  "Ka": {
+    "card": "card_unit_sdkfz_234_2_daybreak",
+    "deck_code_id": "Ka",
+    "ID": 2097
+  },
+  "Kb": {
+    "card": "card_unit_spitfire_mk_vb_daybreak",
+    "deck_code_id": "Kb",
+    "ID": 2098
+  },
+  "Kc": {
+    "card": "card_unit_m4a3_e8_daybreak",
+    "deck_code_id": "Kc",
+    "ID": 2099
+  },
+  "Kd": {
+    "card": "card_event_courage_patience_creativity_daybreak",
+    "deck_code_id": "Kd",
+    "ID": 2100
+  },
+  "Ke": {
+    "card": "card_event_unfinished_mission_daybreak",
+    "deck_code_id": "Ke",
+    "ID": 2101
+  },
+  "Kf": {
+    "card": "card_event_borrowed_blade_daybreak",
+    "deck_code_id": "Kf",
+    "ID": 2102
+  },
+  "Kg": {
+    "card": "card_event_snowstorm_daybreak",
+    "deck_code_id": "Kg",
+    "ID": 2103
+  },
+  "Kh": {
+    "card": "card_unit_medical_battalion_302nd_daybreak",
+    "deck_code_id": "Kh",
+    "ID": 2104
+  },
+  "Ki": {
+    "card": "card_event_winter_supplies_daybreak",
+    "deck_code_id": "Ki",
+    "ID": 2105
+  },
+  "Kj": {
+    "card": "card_event_seize_supplies_daybreak",
+    "deck_code_id": "Kj",
+    "ID": 2106
+  },
+  "Kk": {
+    "card": "card_event_reinforcements_daybreak",
+    "deck_code_id": "Kk",
+    "ID": 2107
+  },
+  "Kl": {
+    "card": "card_event_the_hunt_daybreak",
+    "deck_code_id": "Kl",
+    "ID": 2108
+  },
+  "Km": {
+    "card": "card_event_free_trade_daybreak",
+    "deck_code_id": "Km",
+    "ID": 2109
+  },
+  "Kn": {
+    "card": "card_event_mountain_march_daybreak",
+    "deck_code_id": "Kn",
+    "ID": 2110
+  },
+  "Ko": {
+    "card": "card_event_anticipate_the_enemy_daybreak",
+    "deck_code_id": "Ko",
+    "ID": 2111
+  },
+  "Kp": {
+    "card": "card_event_uss_nevada_daybreak",
+    "deck_code_id": "Kp",
+    "ID": 2112
+  },
+  "Kq": {
+    "card": "card_unit_panzergrenadier_6th_daybreak",
+    "deck_code_id": "Kq",
+    "ID": 2113
+  },
+  "Ks": {
+    "card": "card_event_crosshairs_daybreak",
+    "deck_code_id": "Ks",
+    "ID": 2115
+  },
+  "Kt": {
+    "card": "card_unit_battleaxe_division_daybreak",
+    "deck_code_id": "Kt",
+    "ID": 2116
+  },
+  "Ku": {
+    "card": "card_unit_infantry_regiment_21st_jp_daybreak",
+    "deck_code_id": "Ku",
+    "ID": 2117
+  },
+  "Kv": {
+    "card": "card_unit_walking_stuka_daybreak",
+    "deck_code_id": "Kv",
+    "ID": 2118
+  },
+  "Kw": {
+    "card": "card_unit_independent_transport_2nd_daybreak",
+    "deck_code_id": "Kw",
+    "ID": 2119
+  },
+  "Kx": {
+    "card": "card_event_lie_in_wait_daybreak",
+    "deck_code_id": "Kx",
+    "ID": 2120
+  },
+  "Ky": {
+    "card": "card_event_civil_guard_arsenal_daybreak",
+    "deck_code_id": "Ky",
+    "ID": 2121
+  },
+  "Kz": {
+    "card": "card_unit_panzer_iv_f2_desert_daybreak",
+    "deck_code_id": "Kz",
+    "ID": 2122
+  },
+  "KA": {
+    "card": "card_event_intelligence_leak_daybreak",
+    "deck_code_id": "KA",
+    "ID": 2123
+  },
+  "KB": {
+    "card": "card_event_the_eve_daybreak",
+    "deck_code_id": "KB",
+    "ID": 2124
+  },
+  "KC": {
+    "card": "card_unit_oder_volkssturm_daybreak",
+    "deck_code_id": "KC",
+    "ID": 2125
+  },
+  "KD": {
+    "card": "card_event_epoch_making_daybreak",
+    "deck_code_id": "KD",
+    "ID": 2126
+  },
+  "KE": {
+    "card": "card_event_disappear_without_a_trace_daybreak",
+    "deck_code_id": "KE",
+    "ID": 2127
+  },
+  "KF": {
+    "card": "card_event_ijn_nagato_daybreak",
+    "deck_code_id": "KF",
+    "ID": 2128
+  },
+  "KG": {
+    "card": "card_unit_pe_8_daybreak",
+    "deck_code_id": "KG",
+    "ID": 2129
+  },
+  "KH": {
+    "card": "card_event_motti_pocket_daybreak",
+    "deck_code_id": "KH",
+    "ID": 2130
+  },
+  "KI": {
+    "card": "card_event_national_crisis_daybreak",
+    "deck_code_id": "KI",
+    "ID": 2131
+  },
+  "KJ": {
+    "card": "card_event_rm_zara_daybreak",
+    "deck_code_id": "KJ",
+    "ID": 2132
+  },
+  "KK": {
+    "card": "card_event_hms_narcissus_daybreak",
+    "deck_code_id": "KK",
+    "ID": 2133
+  },
+  "KL": {
+    "card": "card_event_reclaim_the_homeland_daybreak",
+    "deck_code_id": "KL",
+    "ID": 2134
+  },
+  "KM": {
+    "card": "card_event_red_ball_express_daybreak",
+    "deck_code_id": "KM",
+    "ID": 2135
+  },
+  "KN": {
+    "card": "card_unit_m4a1_76w_daybreak",
+    "deck_code_id": "KN",
+    "ID": 2136
+  },
+  "KO": {
+    "card": "card_unit_edsons_raiders_daybreak",
+    "deck_code_id": "KO",
+    "ID": 2137
+  },
+  "KP": {
+    "card": "card_unit_douglas_tbd_1a_daybreak",
+    "deck_code_id": "KP",
+    "ID": 2138
+  },
+  "KQ": {
+    "card": "card_event_great_expectations_daybreak",
+    "deck_code_id": "KQ",
+    "ID": 2139
+  },
+  "KR": {
+    "card": "card_unit_marines_29th_daybreak",
+    "deck_code_id": "KR",
+    "ID": 2140
+  },
+  "KS": {
+    "card": "card_unit_chaffee_the_hunter_daybreak",
+    "deck_code_id": "KS",
+    "ID": 2141
+  },
+  "KT": {
+    "card": "card_event_deceive_the_heavens_daybreak",
+    "deck_code_id": "KT",
+    "ID": 2142
+  },
+  "KU": {
+    "card": "card_event_uss_gambier_bay_daybreak",
+    "deck_code_id": "KU",
+    "ID": 2143
+  },
+  "KV": {
+    "card": "card_event_far_from_home_daybreak",
+    "deck_code_id": "KV",
+    "ID": 2144
+  },
+  "KW": {
+    "card": "card_event_ijn_shokaku_class_daybreak",
+    "deck_code_id": "KW",
+    "ID": 2145
+  },
+  "KX": {
+    "card": "card_event_spring_cold_daybreak",
+    "deck_code_id": "KX",
+    "ID": 2146
+  },
+  "KY": {
+    "card": "card_event_fish_in_a_drying_rut_daybreak",
+    "deck_code_id": "KY",
+    "ID": 2147
+  },
+  "KZ": {
+    "card": "card_unit_t_34_85_pl_daybreak",
+    "deck_code_id": "KZ",
+    "ID": 2148
+  },
+  "L0": {
+    "card": "card_unit_infantry_regiment_69th_daybreak",
+    "deck_code_id": "L0",
+    "ID": 2149
+  },
+  "L1": {
+    "card": "card_unit_a6m7_zero_62_daybreak",
+    "deck_code_id": "L1",
+    "ID": 2150
+  },
+  "L2": {
+    "card": "card_unit_a6m3_zero_22_daybreak",
+    "deck_code_id": "L2",
+    "ID": 2151
+  },
+  "L3": {
+    "card": "card_unit_a6m5_zero_52_daybreak",
+    "deck_code_id": "L3",
+    "ID": 2152
+  },
+  "L4": {
+    "card": "card_unit_a6m2_k_zero_trainer_daybreak",
+    "deck_code_id": "L4",
+    "ID": 2153
+  },
+  "L5": {
+    "card": "card_unit_grenadier_division_1st_daybreak",
+    "deck_code_id": "L5",
+    "ID": 2154
+  },
+  "L6": {
+    "card": "card_unit_renault_r35_pl_daybreak",
+    "deck_code_id": "L6",
+    "ID": 2155
+  },
+  "L7": {
+    "card": "card_unit_independent_mountain_brigade_daybreak",
+    "deck_code_id": "L7",
+    "ID": 2156
+  },
+  "L8": {
+    "card": "card_event_wedding_to_the_sea_daybreak",
+    "deck_code_id": "L8",
+    "ID": 2157
+  },
+  "L9": {
+    "card": "card_unit_m3a3_pl_daybreak",
+    "deck_code_id": "L9",
+    "ID": 2158
+  },
+  "La": {
+    "card": "card_event_orp_batory_daybreak",
+    "deck_code_id": "La",
+    "ID": 2159
+  },
+  "Lb": {
+    "card": "card_unit_bersaglieri_3rd_daybreak",
+    "deck_code_id": "Lb",
+    "ID": 2160
+  },
+  "Lc": {
+    "card": "card_unit_infantry_division_5th_daybreak",
+    "deck_code_id": "Lc",
+    "ID": 2161
+  },
+  "Ld": {
+    "card": "card_unit_bersaglieri_1st_daybreak",
+    "deck_code_id": "Ld",
+    "ID": 2162
+  },
+  "Le": {
+    "card": "card_event_growing_wings_daybreak",
+    "deck_code_id": "Le",
+    "ID": 2163
+  },
+  "Lf": {
+    "card": "card_unit_polish_independent_parachute_brigade_1st_daybreak",
+    "deck_code_id": "Lf",
+    "ID": 2164
+  },
+  "Lg": {
+    "card": "card_unit_rifle_regiment_494th_daybreak",
+    "deck_code_id": "Lg",
+    "ID": 2165
+  },
+  "Li": {
+    "card": "card_unit_bofors_40mm_daybreak",
+    "deck_code_id": "Li",
+    "ID": 2167
+  },
+  "Lj": {
+    "card": "card_unit_p_38j_lightning_fr_daybreak",
+    "deck_code_id": "Lj",
+    "ID": 2168
+  },
+  "K1": {
+    "card": "card_event_frappe_old",
+    "deck_code_id": "K1",
+    "ID": 2169
+  },
+  "LM": {
+    "card": "card_unit_1st_airborne_old",
+    "deck_code_id": "LM",
+    "ID": 2181
+  },
+  "LN": {
+    "card": "card_unit_5th_parachute_brigade_old",
+    "deck_code_id": "LN",
+    "ID": 2182
+  },
+  "LH": {
+    "card": "card_unit_73e_regiment_infanterie_old",
+    "deck_code_id": "LH",
+    "ID": 2176
+  },
+  "LG": {
+    "card": "card_unit_48e_regiment_old",
+    "deck_code_id": "LG",
+    "ID": 2175
+  },
+  "LC": {
+    "card": "card_unit_1er_marins_commandos_old",
+    "deck_code_id": "LC",
+    "ID": 2171
+  },
+  "LD": {
+    "card": "card_unit_2e_brigade_old",
+    "deck_code_id": "LD",
+    "ID": 2172
+  },
+  "LF": {
+    "card": "card_unit_43e_regiment_motorise_old",
+    "deck_code_id": "LF",
+    "ID": 2174
+  },
+  "LI": {
+    "card": "card_unit_french_p_36_old",
+    "deck_code_id": "LI",
+    "ID": 2177
+  },
+  "LE": {
+    "card": "card_unit_2e_rima_old",
+    "deck_code_id": "LE",
+    "ID": 2173
+  },
+  "Lh": {
+    "card": "card_unit_spitfire_mk_ix_fr_daybreak",
+    "deck_code_id": "Lh",
+    "ID": 2166
+  },
+  "JW": {
+    "card": "card_unit_infantry_regiment_21st_fi_daybreak",
+    "deck_code_id": "JW",
+    "ID": 2083
+  },
+  "LO": {
+    "card": "card_event_reich_journey_daybreak",
+    "deck_code_id": "LO",
+    "ID": 2183
+  },
+  "LS": {
+    "card": "card_event_grand_facade_daybreak",
+    "deck_code_id": "LS",
+    "ID": 2187
+  },
+  "LT": {
+    "card": "card_event_last_reprieve_daybreak",
+    "deck_code_id": "LT",
+    "ID": 2188
+  },
+  "LP": {
+    "card": "card_event_stand_firm_daybreak",
+    "deck_code_id": "LP",
+    "ID": 2184
+  },
+  "LU": {
+    "card": "card_event_iron_leg_ace_daybreak",
+    "deck_code_id": "LU",
+    "ID": 2189
+  },
+  "LV": {
+    "card": "card_event_royal_navy_daybreak",
+    "deck_code_id": "LV",
+    "ID": 2190
+  },
+  "LQ": {
+    "card": "card_event_army_youth_recruitment_daybreak",
+    "deck_code_id": "LQ",
+    "ID": 2185
+  },
+  "LW": {
+    "card": "card_event_naval_pilot_recruitment_daybreak",
+    "deck_code_id": "LW",
+    "ID": 2191
+  },
+  "LX": {
+    "card": "card_event_naval_volunteers_daybreak",
+    "deck_code_id": "LX",
+    "ID": 2192
+  },
+  "LR": {
+    "card": "card_event_eradicate_evil_daybreak",
+    "deck_code_id": "LR",
+    "ID": 2186
+  },
+  "LY": {
+    "card": "card_event_support_production_daybreak",
+    "deck_code_id": "LY",
+    "ID": 2193
+  },
+  "LZ": {
+    "card": "card_event_sky_high_daybreak",
+    "deck_code_id": "LZ",
+    "ID": 2194
+  },
+  "Zr": {
+    "card": "card_event_intelligence_first_daybreak",
+    "deck_code_id": "Zr",
+    "ID": 2217
+  },
+  "YY": {
+    "card": "card_event_thach_weave_daybreak",
+    "deck_code_id": "YY",
+    "ID": 2246
+  },
+  "M2": {
+    "card": "card_unit_fallschirmjager_6th_daybreak_vet",
+    "deck_code_id": "M2",
+    "ID": 2197
+  },
+  "Y5": {
+    "card": "card_unit_infantry_138th_daybreak_vet",
+    "deck_code_id": "Y5",
+    "ID": 2301
+  },
+  "Y4": {
+    "card": "card_unit_infantry_138th_vet_daybreak",
+    "deck_code_id": "Y4",
+    "ID": 2302
+  },
+  "XX": {
+    "card": "card_unit_jedburgh_team_daybreak",
+    "deck_code_id": "XX",
+    "ID": 2309
+  },
+  "XN": {
+    "card": "card_unit_mistel_warhead_daybreak",
+    "deck_code_id": "XN",
+    "ID": 2319
+  },
+  "M7": {
+    "card": "card_unit_oder_volkssturm_daybreak_vet",
+    "deck_code_id": "M7",
+    "ID": 2202
+  },
+  "XJ": {
+    "card": "card_unit_p_80_shooting_star_daybreak",
+    "deck_code_id": "XJ",
+    "ID": 2323
+  },
+  "Xn": {
+    "card": "card_unit_xp_80_lulu_belle_daybreak",
+    "deck_code_id": "Xn",
+    "ID": 2345
+  },
+  "ZT": {
+    "card": "card_event_bombing_run",
+    "deck_code_id": "ZT",
+    "ID": 2189
+  },
+  "ZR": {
+    "card": "card_event_carrier_support",
+    "deck_code_id": "ZR",
+    "ID": 2191
+  },
+  "Ma": {
+    "card": "card_event_daybreak_beacon_of_liberty",
+    "deck_code_id": "Ma",
+    "ID": 2207
+  },
+  "ZG": {
+    "card": "card_event_dogfight_usa",
+    "deck_code_id": "ZG",
+    "ID": 2202
+  },
+  "ZB": {
+    "card": "card_event_flank_attack_sov",
+    "deck_code_id": "ZB",
+    "ID": 2207
+  },
+  "Z9": {
+    "card": "card_event_ruthless_planning",
+    "deck_code_id": "Z9",
+    "ID": 2235
+  },
+  "Z8": {
+    "card": "card_event_secret_service",
+    "deck_code_id": "Z8",
+    "ID": 2236
+  },
+  "YT": {
+    "card": "card_event_top_deck_play_test",
+    "deck_code_id": "YT",
+    "ID": 2251
+  },
+  "YI": {
+    "card": "card_unit_110th_infantry_regiment",
+    "deck_code_id": "YI",
+    "ID": 2262
+  },
+  "YH": {
+    "card": "card_unit_1st_pulk_piechoty",
+    "deck_code_id": "YH",
+    "ID": 2263
+  },
+  "YG": {
+    "card": "card_unit_211th_basargino",
+    "deck_code_id": "YG",
+    "ID": 2264
+  },
+  "XY": {
+    "card": "card_unit_jager_regiment_75",
+    "deck_code_id": "XY",
+    "ID": 2308
+  },
+  "XL": {
+    "card": "card_unit_oder_volkssturm_vet_daybreak",
+    "deck_code_id": "XL",
+    "ID": 2321
   }
 }

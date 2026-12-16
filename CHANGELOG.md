@@ -1,5 +1,12 @@
 # 更新记录
 
+## 2026-12-16 · Comet 4.7.5 公开版数据更新
+
+- 卡库新增 262 种卡牌，含新 DIY 内容和 XP-80 露露贝尔。卡组代码表新增 302 项，更新 U-2336 等卡牌的映射。
+- Windows 和 Linux 沿用 11 月 30 日公开版程序，首次部署的版本配置更新为 `Comet 4.7.5`。此包不包含正式服专用的在线验证服务。
+- **旧服升级前请停服并备份数据库、config.yaml 和 config 目录。** 163 个旧代码的卡牌对应关系发生变化，详见 [代码对照表](DECK-CODE-CHANGES.tsv)。已有卡组不会自动迁移，请先在副本上核对卡组。
+- 保留原有账号和密钥配置，在 config.yaml 的 game.version 列表中设置 `Comet 4.7.5`，同时更新 config/library_template.json 和 config/deck_code_library.json 后重启。自定义卡库请先合并改动。
+
 ## 2026-10-28
 
 - 新增 Linux x86_64 版本 `CometServer-linux-x86_64`（Ubuntu 24.04 编译，需要 glibc 2.38 或更新），与 Windows 版共用 `config/` 和 `admin_ui/`。

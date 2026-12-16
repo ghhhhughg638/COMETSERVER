@@ -12102,6 +12102,1840 @@
       "gold_card_count": 0,
       "id": 0,
       "recently_crafted_count": 0
+    },
+    {
+      "card_type": "card_unit_seaforth_highlanders_diy",
+      "count": 4,
+      "gold_card_count": 0,
+      "id": 0,
+      "recently_crafted_count": 0
+    },
+    {
+      "card_type": "card_event_air_dominance_over_the_sea",
+      "count": 4,
+      "gold_card_count": 0,
+      "id": 0,
+      "recently_crafted_count": 0
+    },
+    {
+      "card_type": "card_event_hero_sevastopool",
+      "count": 4,
+      "gold_card_count": 0,
+      "id": 0,
+      "recently_crafted_count": 0
+    },
+    {
+      "card_type": "card_unit_bm_8",
+      "count": 4,
+      "gold_card_count": 0,
+      "id": 0,
+      "recently_crafted_count": 0
+    },
+    {
+      "card_type": "card_event_wards_campaign_frostbite",
+      "count": 4,
+      "gold_card_count": 0,
+      "id": 0,
+      "recently_crafted_count": 0
+    },
+    {
+      "card_type": "card_event_wards_campaign_guadalcanal2_base_defense",
+      "count": 4,
+      "gold_card_count": 0,
+      "id": 0,
+      "recently_crafted_count": 0
+    },
+    {
+      "card_type": "card_event_wards_campaign_tunis3_counterattack",
+      "count": 4,
+      "gold_card_count": 0,
+      "id": 0,
+      "recently_crafted_count": 0
+    },
+    {
+      "card_type": "card_event_wards_desert_push_cam1",
+      "count": 4,
+      "gold_card_count": 0,
+      "id": 0,
+      "recently_crafted_count": 0
+    },
+    {
+      "card_type": "card_event_wards_flying_meteor",
+      "count": 4,
+      "gold_card_count": 0,
+      "id": 0,
+      "recently_crafted_count": 0
+    },
+    {
+      "card_type": "card_event_wards_mimijianting",
+      "count": 4,
+      "gold_card_count": 0,
+      "id": 0,
+      "recently_crafted_count": 0
+    },
+    {
+      "card_type": "card_event_wards_reserves_cam1",
+      "count": 4,
+      "gold_card_count": 0,
+      "id": 0,
+      "recently_crafted_count": 0
+    },
+    {
+      "card_type": "card_event_wards_soviet_promo3",
+      "count": 4,
+      "gold_card_count": 0,
+      "id": 0,
+      "recently_crafted_count": 0
+    },
+    {
+      "card_type": "card_event_wards_unity_is_strength_cam1",
+      "count": 4,
+      "gold_card_count": 0,
+      "id": 0,
+      "recently_crafted_count": 0
+    },
+    {
+      "card_type": "card_event_wards_usa_promo2",
+      "count": 4,
+      "gold_card_count": 0,
+      "id": 0,
+      "recently_crafted_count": 0
+    },
+    {
+      "card_type": "card_event_wards_yudizeqiang",
+      "count": 4,
+      "gold_card_count": 0,
+      "id": 0,
+      "recently_crafted_count": 0
+    },
+    {
+      "card_type": "card_unit_wards_1005th_rifles_cam1",
+      "count": 4,
+      "gold_card_count": 0,
+      "id": 0,
+      "recently_crafted_count": 0
+    },
+    {
+      "card_type": "card_unit_wards_722th_convert",
+      "count": 4,
+      "gold_card_count": 0,
+      "id": 0,
+      "recently_crafted_count": 0
+    },
+    {
+      "card_type": "card_unit_wards_g4m2e",
+      "count": 4,
+      "gold_card_count": 0,
+      "id": 0,
+      "recently_crafted_count": 0
+    },
+    {
+      "card_type": "card_unit_wards_naval_bombardment_cam1",
+      "count": 4,
+      "gold_card_count": 0,
+      "id": 0,
+      "recently_crafted_count": 0
+    },
+    {
+      "card_type": "card_event_freeport_anti_air_refit",
+      "count": 4,
+      "gold_card_count": 0,
+      "id": 0,
+      "recently_crafted_count": 0
+    },
+    {
+      "card_type": "card_event_freeport_armed_transport",
+      "count": 4,
+      "gold_card_count": 0,
+      "id": 0,
+      "recently_crafted_count": 0
+    },
+    {
+      "card_type": "card_event_freeport_coordinated_artillery",
+      "count": 4,
+      "gold_card_count": 0,
+      "id": 0,
+      "recently_crafted_count": 0
+    },
+    {
+      "card_type": "card_event_freeport_far_east_mobilization",
+      "count": 4,
+      "gold_card_count": 0,
+      "id": 0,
+      "recently_crafted_count": 0
+    },
+    {
+      "card_type": "card_event_freeport_fire_control",
+      "count": 4,
+      "gold_card_count": 0,
+      "id": 0,
+      "recently_crafted_count": 0
+    },
+    {
+      "card_type": "card_event_freeport_mobile_fortress",
+      "count": 4,
+      "gold_card_count": 0,
+      "id": 0,
+      "recently_crafted_count": 0
+    },
+    {
+      "card_type": "card_event_freeport_mobile_support",
+      "count": 4,
+      "gold_card_count": 0,
+      "id": 0,
+      "recently_crafted_count": 0
+    },
+    {
+      "card_type": "card_event_freeport_rail_capacity",
+      "count": 4,
+      "gold_card_count": 0,
+      "id": 0,
+      "recently_crafted_count": 0
+    },
+    {
+      "card_type": "card_event_freeport_rail_gun_conversion",
+      "count": 4,
+      "gold_card_count": 0,
+      "id": 0,
+      "recently_crafted_count": 0
+    },
+    {
+      "card_type": "card_event_freeport_relocate_artillery",
+      "count": 4,
+      "gold_card_count": 0,
+      "id": 0,
+      "recently_crafted_count": 0
+    },
+    {
+      "card_type": "card_event_freeport_tula_arsenal",
+      "count": 4,
+      "gold_card_count": 0,
+      "id": 0,
+      "recently_crafted_count": 0
+    },
+    {
+      "card_type": "card_event_freeport_wide_front",
+      "count": 4,
+      "gold_card_count": 0,
+      "id": 0,
+      "recently_crafted_count": 0
+    },
+    {
+      "card_type": "card_unit_freeport_129th_guards",
+      "count": 4,
+      "gold_card_count": 0,
+      "id": 0,
+      "recently_crafted_count": 0
+    },
+    {
+      "card_type": "card_unit_freeport_45mm1942",
+      "count": 4,
+      "gold_card_count": 0,
+      "id": 0,
+      "recently_crafted_count": 0
+    },
+    {
+      "card_type": "card_unit_freeport_76mm1927",
+      "count": 4,
+      "gold_card_count": 0,
+      "id": 0,
+      "recently_crafted_count": 0
+    },
+    {
+      "card_type": "card_unit_freeport_bp42",
+      "count": 4,
+      "gold_card_count": 0,
+      "id": 0,
+      "recently_crafted_count": 0
+    },
+    {
+      "card_type": "card_unit_freeport_br5",
+      "count": 4,
+      "gold_card_count": 0,
+      "id": 0,
+      "recently_crafted_count": 0
+    },
+    {
+      "card_type": "card_unit_freeport_d1",
+      "count": 4,
+      "gold_card_count": 0,
+      "id": 0,
+      "recently_crafted_count": 0
+    },
+    {
+      "card_type": "card_unit_freeport_mbv2",
+      "count": 4,
+      "gold_card_count": 0,
+      "id": 0,
+      "recently_crafted_count": 0
+    },
+    {
+      "card_type": "card_unit_freeport_soviet_armenia",
+      "count": 4,
+      "gold_card_count": 0,
+      "id": 0,
+      "recently_crafted_count": 0
+    },
+    {
+      "card_type": "card_unit_freeport_umt640",
+      "count": 4,
+      "gold_card_count": 0,
+      "id": 0,
+      "recently_crafted_count": 0
+    },
+    {
+      "card_type": "card_unit_freeport_zis3",
+      "count": 4,
+      "gold_card_count": 0,
+      "id": 0,
+      "recently_crafted_count": 0
+    },
+    {
+      "card_type": "card_event_abcd_encirclement",
+      "count": 4,
+      "gold_card_count": 0,
+      "id": 12,
+      "recently_crafted_count": 0
+    },
+    {
+      "card_type": "card_event_air_raid",
+      "count": 4,
+      "gold_card_count": 0,
+      "id": 12,
+      "recently_crafted_count": 0
+    },
+    {
+      "card_type": "card_event_alamo_scouts",
+      "count": 4,
+      "gold_card_count": 0,
+      "id": 12,
+      "recently_crafted_count": 0
+    },
+    {
+      "card_type": "card_event_aztec_eagles",
+      "count": 4,
+      "gold_card_count": 0,
+      "id": 12,
+      "recently_crafted_count": 0
+    },
+    {
+      "card_type": "card_event_battleship_row",
+      "count": 4,
+      "gold_card_count": 0,
+      "id": 12,
+      "recently_crafted_count": 0
+    },
+    {
+      "card_type": "card_event_brandenburgers",
+      "count": 4,
+      "gold_card_count": 0,
+      "id": 12,
+      "recently_crafted_count": 0
+    },
+    {
+      "card_type": "card_event_brotherhood_of_the_fbi",
+      "count": 4,
+      "gold_card_count": 0,
+      "id": 12,
+      "recently_crafted_count": 0
+    },
+    {
+      "card_type": "card_event_chance_encounter",
+      "count": 4,
+      "gold_card_count": 0,
+      "id": 12,
+      "recently_crafted_count": 0
+    },
+    {
+      "card_type": "card_event_code_talkers",
+      "count": 4,
+      "gold_card_count": 0,
+      "id": 12,
+      "recently_crafted_count": 0
+    },
+    {
+      "card_type": "card_event_command_and_conquer",
+      "count": 4,
+      "gold_card_count": 0,
+      "id": 12,
+      "recently_crafted_count": 0
+    },
+    {
+      "card_type": "card_event_counter_battery",
+      "count": 4,
+      "gold_card_count": 0,
+      "id": 12,
+      "recently_crafted_count": 0
+    },
+    {
+      "card_type": "card_event_dawn_and_dusk",
+      "count": 4,
+      "gold_card_count": 0,
+      "id": 12,
+      "recently_crafted_count": 0
+    },
+    {
+      "card_type": "card_event_defend_the_pass",
+      "count": 4,
+      "gold_card_count": 0,
+      "id": 12,
+      "recently_crafted_count": 0
+    },
+    {
+      "card_type": "card_event_disastrous_victory",
+      "count": 4,
+      "gold_card_count": 0,
+      "id": 12,
+      "recently_crafted_count": 0
+    },
+    {
+      "card_type": "card_event_final_attack",
+      "count": 4,
+      "gold_card_count": 0,
+      "id": 12,
+      "recently_crafted_count": 0
+    },
+    {
+      "card_type": "card_event_flying_tigers_inv",
+      "count": 4,
+      "gold_card_count": 0,
+      "id": 12,
+      "recently_crafted_count": 0
+    },
+    {
+      "card_type": "card_event_humble",
+      "count": 4,
+      "gold_card_count": 0,
+      "id": 12,
+      "recently_crafted_count": 0
+    },
+    {
+      "card_type": "card_event_intervention",
+      "count": 4,
+      "gold_card_count": 0,
+      "id": 12,
+      "recently_crafted_count": 0
+    },
+    {
+      "card_type": "card_event_invasion",
+      "count": 4,
+      "gold_card_count": 0,
+      "id": 12,
+      "recently_crafted_count": 0
+    },
+    {
+      "card_type": "card_event_line_of_fire_inv",
+      "count": 4,
+      "gold_card_count": 0,
+      "id": 12,
+      "recently_crafted_count": 0
+    },
+    {
+      "card_type": "card_event_metaxas_line",
+      "count": 4,
+      "gold_card_count": 0,
+      "id": 12,
+      "recently_crafted_count": 0
+    },
+    {
+      "card_type": "card_event_napalm_inv",
+      "count": 4,
+      "gold_card_count": 0,
+      "id": 12,
+      "recently_crafted_count": 0
+    },
+    {
+      "card_type": "card_event_patriotic_appeal",
+      "count": 4,
+      "gold_card_count": 0,
+      "id": 12,
+      "recently_crafted_count": 0
+    },
+    {
+      "card_type": "card_event_planned_offensive_sov",
+      "count": 4,
+      "gold_card_count": 0,
+      "id": 12,
+      "recently_crafted_count": 0
+    },
+    {
+      "card_type": "card_event_raging_battle",
+      "count": 4,
+      "gold_card_count": 0,
+      "id": 12,
+      "recently_crafted_count": 0
+    },
+    {
+      "card_type": "card_event_raiding_group",
+      "count": 4,
+      "gold_card_count": 0,
+      "id": 12,
+      "recently_crafted_count": 0
+    },
+    {
+      "card_type": "card_event_reactivation",
+      "count": 4,
+      "gold_card_count": 0,
+      "id": 12,
+      "recently_crafted_count": 0
+    },
+    {
+      "card_type": "card_event_road_to_rangoon",
+      "count": 4,
+      "gold_card_count": 0,
+      "id": 12,
+      "recently_crafted_count": 0
+    },
+    {
+      "card_type": "card_event_set_up_to_fall",
+      "count": 4,
+      "gold_card_count": 0,
+      "id": 12,
+      "recently_crafted_count": 0
+    },
+    {
+      "card_type": "card_event_shadow_scheme",
+      "count": 4,
+      "gold_card_count": 0,
+      "id": 12,
+      "recently_crafted_count": 0
+    },
+    {
+      "card_type": "card_event_strike_at_the_rear",
+      "count": 4,
+      "gold_card_count": 0,
+      "id": 12,
+      "recently_crafted_count": 0
+    },
+    {
+      "card_type": "card_event_tactical_maneuvers_ger",
+      "count": 4,
+      "gold_card_count": 0,
+      "id": 12,
+      "recently_crafted_count": 0
+    },
+    {
+      "card_type": "card_event_the_pact_expands",
+      "count": 4,
+      "gold_card_count": 0,
+      "id": 12,
+      "recently_crafted_count": 0
+    },
+    {
+      "card_type": "card_event_victory_monument",
+      "count": 4,
+      "gold_card_count": 0,
+      "id": 12,
+      "recently_crafted_count": 0
+    },
+    {
+      "card_type": "card_event_war_guarantees",
+      "count": 4,
+      "gold_card_count": 0,
+      "id": 12,
+      "recently_crafted_count": 0
+    },
+    {
+      "card_type": "card_event_y_service",
+      "count": 4,
+      "gold_card_count": 0,
+      "id": 12,
+      "recently_crafted_count": 0
+    },
+    {
+      "card_type": "card_unit_115_panzergrenadier",
+      "count": 4,
+      "gold_card_count": 0,
+      "id": 12,
+      "recently_crafted_count": 0
+    },
+    {
+      "card_type": "card_unit_125_border_defense",
+      "count": 4,
+      "gold_card_count": 0,
+      "id": 12,
+      "recently_crafted_count": 0
+    },
+    {
+      "card_type": "card_unit_154th_regiment",
+      "count": 4,
+      "gold_card_count": 0,
+      "id": 12,
+      "recently_crafted_count": 0
+    },
+    {
+      "card_type": "card_unit_159_infantry_regiment",
+      "count": 4,
+      "gold_card_count": 0,
+      "id": 12,
+      "recently_crafted_count": 0
+    },
+    {
+      "card_type": "card_unit_163rd_rifles",
+      "count": 4,
+      "gold_card_count": 0,
+      "id": 12,
+      "recently_crafted_count": 0
+    },
+    {
+      "card_type": "card_unit_16th_infantry_regiment",
+      "count": 4,
+      "gold_card_count": 0,
+      "id": 12,
+      "recently_crafted_count": 0
+    },
+    {
+      "card_type": "card_unit_172nd_rifle_regiment",
+      "count": 4,
+      "gold_card_count": 0,
+      "id": 12,
+      "recently_crafted_count": 0
+    },
+    {
+      "card_type": "card_unit_1st_canadian_parachute",
+      "count": 4,
+      "gold_card_count": 0,
+      "id": 12,
+      "recently_crafted_count": 0
+    },
+    {
+      "card_type": "card_unit_1st_transvaal",
+      "count": 4,
+      "gold_card_count": 0,
+      "id": 12,
+      "recently_crafted_count": 0
+    },
+    {
+      "card_type": "card_unit_211th_basargino_inv",
+      "count": 4,
+      "gold_card_count": 0,
+      "id": 12,
+      "recently_crafted_count": 0
+    },
+    {
+      "card_type": "card_unit_23rd_infantry_brigade",
+      "count": 4,
+      "gold_card_count": 0,
+      "id": 12,
+      "recently_crafted_count": 0
+    },
+    {
+      "card_type": "card_unit_28th_infantry_detachment",
+      "count": 4,
+      "gold_card_count": 0,
+      "id": 12,
+      "recently_crafted_count": 0
+    },
+    {
+      "card_type": "card_unit_51st_voroshilov",
+      "count": 4,
+      "gold_card_count": 0,
+      "id": 12,
+      "recently_crafted_count": 0
+    },
+    {
+      "card_type": "card_unit_52nd_rifle_regiment",
+      "count": 4,
+      "gold_card_count": 0,
+      "id": 12,
+      "recently_crafted_count": 0
+    },
+    {
+      "card_type": "card_unit_580_infantry_regiment",
+      "count": 4,
+      "gold_card_count": 0,
+      "id": 12,
+      "recently_crafted_count": 0
+    },
+    {
+      "card_type": "card_unit_6th_gurkha_rifles",
+      "count": 4,
+      "gold_card_count": 0,
+      "id": 12,
+      "recently_crafted_count": 0
+    },
+    {
+      "card_type": "card_unit_90_grenadier",
+      "count": 4,
+      "gold_card_count": 0,
+      "id": 12,
+      "recently_crafted_count": 0
+    },
+    {
+      "card_type": "card_unit_asahikawa_regiment",
+      "count": 4,
+      "gold_card_count": 0,
+      "id": 12,
+      "recently_crafted_count": 0
+    },
+    {
+      "card_type": "card_unit_casu_inv",
+      "count": 4,
+      "gold_card_count": 0,
+      "id": 12,
+      "recently_crafted_count": 0
+    },
+    {
+      "card_type": "card_unit_croatian_legion",
+      "count": 4,
+      "gold_card_count": 0,
+      "id": 12,
+      "recently_crafted_count": 0
+    },
+    {
+      "card_type": "card_unit_debrecen_division",
+      "count": 4,
+      "gold_card_count": 0,
+      "id": 12,
+      "recently_crafted_count": 0
+    },
+    {
+      "card_type": "card_unit_demons_of_tanba",
+      "count": 4,
+      "gold_card_count": 0,
+      "id": 12,
+      "recently_crafted_count": 0
+    },
+    {
+      "card_type": "card_unit_essex_regiment",
+      "count": 4,
+      "gold_card_count": 0,
+      "id": 12,
+      "recently_crafted_count": 0
+    },
+    {
+      "card_type": "card_unit_giretsu",
+      "count": 4,
+      "gold_card_count": 0,
+      "id": 12,
+      "recently_crafted_count": 0
+    },
+    {
+      "card_type": "card_unit_ki_48_lily",
+      "count": 4,
+      "gold_card_count": 0,
+      "id": 12,
+      "recently_crafted_count": 0
+    },
+    {
+      "card_type": "card_unit_m3a1_satan",
+      "count": 4,
+      "gold_card_count": 0,
+      "id": 12,
+      "recently_crafted_count": 0
+    },
+    {
+      "card_type": "card_unit_merril_marauder",
+      "count": 4,
+      "gold_card_count": 0,
+      "id": 12,
+      "recently_crafted_count": 0
+    },
+    {
+      "card_type": "card_unit_niigata_regiment",
+      "count": 4,
+      "gold_card_count": 0,
+      "id": 12,
+      "recently_crafted_count": 0
+    },
+    {
+      "card_type": "card_unit_ob_2_armored_train",
+      "count": 4,
+      "gold_card_count": 0,
+      "id": 12,
+      "recently_crafted_count": 0
+    },
+    {
+      "card_type": "card_unit_okayama_regiment_inv",
+      "count": 4,
+      "gold_card_count": 0,
+      "id": 12,
+      "recently_crafted_count": 0
+    },
+    {
+      "card_type": "card_unit_oldenburg_regiment",
+      "count": 4,
+      "gold_card_count": 0,
+      "id": 12,
+      "recently_crafted_count": 0
+    },
+    {
+      "card_type": "card_unit_panfilov_division",
+      "count": 4,
+      "gold_card_count": 0,
+      "id": 12,
+      "recently_crafted_count": 0
+    },
+    {
+      "card_type": "card_unit_rock_of_the_marne",
+      "count": 4,
+      "gold_card_count": 0,
+      "id": 12,
+      "recently_crafted_count": 0
+    },
+    {
+      "card_type": "card_unit_sampaio_regiment",
+      "count": 4,
+      "gold_card_count": 0,
+      "id": 12,
+      "recently_crafted_count": 0
+    },
+    {
+      "card_type": "card_unit_saucy_sixth",
+      "count": 4,
+      "gold_card_count": 0,
+      "id": 12,
+      "recently_crafted_count": 0
+    },
+    {
+      "card_type": "card_unit_sd_kfz_232_6_rad",
+      "count": 4,
+      "gold_card_count": 0,
+      "id": 12,
+      "recently_crafted_count": 0
+    },
+    {
+      "card_type": "card_unit_seafire_xv",
+      "count": 4,
+      "gold_card_count": 0,
+      "id": 12,
+      "recently_crafted_count": 0
+    },
+    {
+      "card_type": "card_unit_t17e1_staghound",
+      "count": 4,
+      "gold_card_count": 0,
+      "id": 12,
+      "recently_crafted_count": 0
+    },
+    {
+      "card_type": "card_unit_tatra_division",
+      "count": 4,
+      "gold_card_count": 0,
+      "id": 12,
+      "recently_crafted_count": 0
+    },
+    {
+      "card_type": "card_unit_the_lost_battalion",
+      "count": 4,
+      "gold_card_count": 0,
+      "id": 12,
+      "recently_crafted_count": 0
+    },
+    {
+      "card_type": "card_unit_the_steelbacks",
+      "count": 4,
+      "gold_card_count": 0,
+      "id": 12,
+      "recently_crafted_count": 0
+    },
+    {
+      "card_type": "card_unit_thunderbird_inv",
+      "count": 4,
+      "gold_card_count": 0,
+      "id": 12,
+      "recently_crafted_count": 0
+    },
+    {
+      "card_type": "card_unit_tuvan_people_army",
+      "count": 4,
+      "gold_card_count": 0,
+      "id": 12,
+      "recently_crafted_count": 0
+    },
+    {
+      "card_type": "card_unit_usaaf_spitfire_v",
+      "count": 4,
+      "gold_card_count": 0,
+      "id": 12,
+      "recently_crafted_count": 0
+    },
+    {
+      "card_type": "card_event_defense_council",
+      "count": 4,
+      "gold_card_count": 0,
+      "id": 12,
+      "recently_crafted_count": 0
+    },
+    {
+      "card_type": "card_event_go_time",
+      "count": 4,
+      "gold_card_count": 0,
+      "id": 12,
+      "recently_crafted_count": 0
+    },
+    {
+      "card_type": "card_event_red_sea_flotilla",
+      "count": 4,
+      "gold_card_count": 0,
+      "id": 12,
+      "recently_crafted_count": 0
+    },
+    {
+      "card_type": "card_event_westerplatte",
+      "count": 4,
+      "gold_card_count": 0,
+      "id": 12,
+      "recently_crafted_count": 0
+    },
+    {
+      "card_type": "card_event_whispering_death",
+      "count": 4,
+      "gold_card_count": 0,
+      "id": 12,
+      "recently_crafted_count": 0
+    },
+    {
+      "card_type": "card_location_crete_neutral",
+      "count": 4,
+      "gold_card_count": 0,
+      "id": 12,
+      "recently_crafted_count": 0
+    },
+    {
+      "card_type": "card_location_reykjavik_neutral",
+      "count": 4,
+      "gold_card_count": 0,
+      "id": 12,
+      "recently_crafted_count": 0
+    },
+    {
+      "card_type": "card_unit_13e_dble",
+      "count": 4,
+      "gold_card_count": 0,
+      "id": 12,
+      "recently_crafted_count": 0
+    },
+    {
+      "card_type": "card_unit_1er_spahis_marocains",
+      "count": 4,
+      "gold_card_count": 0,
+      "id": 12,
+      "recently_crafted_count": 0
+    },
+    {
+      "card_type": "card_unit_7th_ascari",
+      "count": 4,
+      "gold_card_count": 0,
+      "id": 12,
+      "recently_crafted_count": 0
+    },
+    {
+      "card_type": "card_unit_7th_infantry_regiment",
+      "count": 4,
+      "gold_card_count": 0,
+      "id": 12,
+      "recently_crafted_count": 0
+    },
+    {
+      "card_type": "card_unit_beaufighter_mk_21_anz",
+      "count": 4,
+      "gold_card_count": 0,
+      "id": 12,
+      "recently_crafted_count": 0
+    },
+    {
+      "card_type": "card_unit_blenheim_mk_iv_fin",
+      "count": 4,
+      "gold_card_count": 0,
+      "id": 12,
+      "recently_crafted_count": 0
+    },
+    {
+      "card_type": "card_unit_infantry_regiment_23",
+      "count": 4,
+      "gold_card_count": 0,
+      "id": 12,
+      "recently_crafted_count": 0
+    },
+    {
+      "card_type": "card_unit_l3_35",
+      "count": 4,
+      "gold_card_count": 0,
+      "id": 12,
+      "recently_crafted_count": 0
+    },
+    {
+      "card_type": "card_unit_polish_m3_stuart",
+      "count": 4,
+      "gold_card_count": 0,
+      "id": 12,
+      "recently_crafted_count": 0
+    },
+    {
+      "card_type": "card_unit_the_adelaide_rifles",
+      "count": 4,
+      "gold_card_count": 0,
+      "id": 12,
+      "recently_crafted_count": 0
+    },
+    {
+      "card_type": "card_unit_1er_marins_commandos_old",
+      "count": 4,
+      "gold_card_count": 0,
+      "id": 12,
+      "recently_crafted_count": 0
+    },
+    {
+      "card_type": "card_unit_1st_airborne_old",
+      "count": 4,
+      "gold_card_count": 0,
+      "id": 12,
+      "recently_crafted_count": 0
+    },
+    {
+      "card_type": "card_unit_2e_brigade_old",
+      "count": 4,
+      "gold_card_count": 0,
+      "id": 12,
+      "recently_crafted_count": 0
+    },
+    {
+      "card_type": "card_unit_2e_rima_old",
+      "count": 4,
+      "gold_card_count": 0,
+      "id": 12,
+      "recently_crafted_count": 0
+    },
+    {
+      "card_type": "card_unit_43e_regiment_motorise_old",
+      "count": 4,
+      "gold_card_count": 0,
+      "id": 12,
+      "recently_crafted_count": 0
+    },
+    {
+      "card_type": "card_unit_48e_regiment_old",
+      "count": 4,
+      "gold_card_count": 0,
+      "id": 12,
+      "recently_crafted_count": 0
+    },
+    {
+      "card_type": "card_unit_5th_parachute_brigade_old",
+      "count": 4,
+      "gold_card_count": 0,
+      "id": 12,
+      "recently_crafted_count": 0
+    },
+    {
+      "card_type": "card_unit_73e_regiment_infanterie_old",
+      "count": 4,
+      "gold_card_count": 0,
+      "id": 12,
+      "recently_crafted_count": 0
+    },
+    {
+      "card_type": "card_unit_french_p_36_old",
+      "count": 4,
+      "gold_card_count": 0,
+      "id": 12,
+      "recently_crafted_count": 0
+    },
+    {
+      "card_type": "card_event_against_all_odds_daybreak",
+      "count": 4,
+      "gold_card_count": 0,
+      "id": 12,
+      "recently_crafted_count": 0
+    },
+    {
+      "card_type": "card_event_anticipate_the_enemy_daybreak",
+      "count": 4,
+      "gold_card_count": 0,
+      "id": 12,
+      "recently_crafted_count": 0
+    },
+    {
+      "card_type": "card_event_army_youth_recruitment_daybreak",
+      "count": 4,
+      "gold_card_count": 0,
+      "id": 12,
+      "recently_crafted_count": 0
+    },
+    {
+      "card_type": "card_event_beacon_of_liberty_daybreak",
+      "count": 4,
+      "gold_card_count": 0,
+      "id": 12,
+      "recently_crafted_count": 0
+    },
+    {
+      "card_type": "card_event_behind_enemy_lines_daybreak",
+      "count": 4,
+      "gold_card_count": 0,
+      "id": 12,
+      "recently_crafted_count": 0
+    },
+    {
+      "card_type": "card_event_bide_your_time_daybreak",
+      "count": 4,
+      "gold_card_count": 0,
+      "id": 12,
+      "recently_crafted_count": 0
+    },
+    {
+      "card_type": "card_event_borrowed_blade_daybreak",
+      "count": 4,
+      "gold_card_count": 0,
+      "id": 12,
+      "recently_crafted_count": 0
+    },
+    {
+      "card_type": "card_event_carrier_task_force_daybreak",
+      "count": 4,
+      "gold_card_count": 0,
+      "id": 12,
+      "recently_crafted_count": 0
+    },
+    {
+      "card_type": "card_event_civil_guard_arsenal_daybreak",
+      "count": 4,
+      "gold_card_count": 0,
+      "id": 12,
+      "recently_crafted_count": 0
+    },
+    {
+      "card_type": "card_event_cordial_invitation_daybreak",
+      "count": 4,
+      "gold_card_count": 0,
+      "id": 12,
+      "recently_crafted_count": 0
+    },
+    {
+      "card_type": "card_event_courage_patience_creativity_daybreak",
+      "count": 4,
+      "gold_card_count": 0,
+      "id": 12,
+      "recently_crafted_count": 0
+    },
+    {
+      "card_type": "card_event_crosshairs_daybreak",
+      "count": 4,
+      "gold_card_count": 0,
+      "id": 12,
+      "recently_crafted_count": 0
+    },
+    {
+      "card_type": "card_event_deceive_the_heavens_daybreak",
+      "count": 4,
+      "gold_card_count": 0,
+      "id": 12,
+      "recently_crafted_count": 0
+    },
+    {
+      "card_type": "card_event_disappear_without_a_trace_daybreak",
+      "count": 4,
+      "gold_card_count": 0,
+      "id": 12,
+      "recently_crafted_count": 0
+    },
+    {
+      "card_type": "card_event_epoch_making_daybreak",
+      "count": 4,
+      "gold_card_count": 0,
+      "id": 12,
+      "recently_crafted_count": 0
+    },
+    {
+      "card_type": "card_event_eradicate_evil_daybreak",
+      "count": 4,
+      "gold_card_count": 0,
+      "id": 12,
+      "recently_crafted_count": 0
+    },
+    {
+      "card_type": "card_event_far_from_home_daybreak",
+      "count": 4,
+      "gold_card_count": 0,
+      "id": 12,
+      "recently_crafted_count": 0
+    },
+    {
+      "card_type": "card_event_fire_support_daybreak",
+      "count": 4,
+      "gold_card_count": 0,
+      "id": 12,
+      "recently_crafted_count": 0
+    },
+    {
+      "card_type": "card_event_fish_in_a_drying_rut_daybreak",
+      "count": 4,
+      "gold_card_count": 0,
+      "id": 12,
+      "recently_crafted_count": 0
+    },
+    {
+      "card_type": "card_event_free_trade_daybreak",
+      "count": 4,
+      "gold_card_count": 0,
+      "id": 12,
+      "recently_crafted_count": 0
+    },
+    {
+      "card_type": "card_event_great_expectations_daybreak",
+      "count": 4,
+      "gold_card_count": 0,
+      "id": 12,
+      "recently_crafted_count": 0
+    },
+    {
+      "card_type": "card_event_growing_wings_daybreak",
+      "count": 4,
+      "gold_card_count": 0,
+      "id": 12,
+      "recently_crafted_count": 0
+    },
+    {
+      "card_type": "card_event_heavens_favor_daybreak",
+      "count": 4,
+      "gold_card_count": 0,
+      "id": 12,
+      "recently_crafted_count": 0
+    },
+    {
+      "card_type": "card_event_hms_narcissus_daybreak",
+      "count": 4,
+      "gold_card_count": 0,
+      "id": 12,
+      "recently_crafted_count": 0
+    },
+    {
+      "card_type": "card_event_ijn_nagato_daybreak",
+      "count": 4,
+      "gold_card_count": 0,
+      "id": 12,
+      "recently_crafted_count": 0
+    },
+    {
+      "card_type": "card_event_ijn_shokaku_class_daybreak",
+      "count": 4,
+      "gold_card_count": 0,
+      "id": 12,
+      "recently_crafted_count": 0
+    },
+    {
+      "card_type": "card_event_incendiary_bombing_daybreak",
+      "count": 4,
+      "gold_card_count": 0,
+      "id": 12,
+      "recently_crafted_count": 0
+    },
+    {
+      "card_type": "card_event_intelligence_leak_daybreak",
+      "count": 4,
+      "gold_card_count": 0,
+      "id": 12,
+      "recently_crafted_count": 0
+    },
+    {
+      "card_type": "card_event_lie_in_wait_daybreak",
+      "count": 4,
+      "gold_card_count": 0,
+      "id": 12,
+      "recently_crafted_count": 0
+    },
+    {
+      "card_type": "card_event_motti_pocket_daybreak",
+      "count": 4,
+      "gold_card_count": 0,
+      "id": 12,
+      "recently_crafted_count": 0
+    },
+    {
+      "card_type": "card_event_mountain_march_daybreak",
+      "count": 4,
+      "gold_card_count": 0,
+      "id": 12,
+      "recently_crafted_count": 0
+    },
+    {
+      "card_type": "card_event_national_crisis_daybreak",
+      "count": 4,
+      "gold_card_count": 0,
+      "id": 12,
+      "recently_crafted_count": 0
+    },
+    {
+      "card_type": "card_event_only_through_blood_daybreak",
+      "count": 4,
+      "gold_card_count": 0,
+      "id": 12,
+      "recently_crafted_count": 0
+    },
+    {
+      "card_type": "card_event_orp_batory_daybreak",
+      "count": 4,
+      "gold_card_count": 0,
+      "id": 12,
+      "recently_crafted_count": 0
+    },
+    {
+      "card_type": "card_event_press_the_advantage_daybreak",
+      "count": 4,
+      "gold_card_count": 0,
+      "id": 12,
+      "recently_crafted_count": 0
+    },
+    {
+      "card_type": "card_event_reclaim_the_homeland_daybreak",
+      "count": 4,
+      "gold_card_count": 0,
+      "id": 12,
+      "recently_crafted_count": 0
+    },
+    {
+      "card_type": "card_event_reconnaissance_by_fire_daybreak",
+      "count": 4,
+      "gold_card_count": 0,
+      "id": 12,
+      "recently_crafted_count": 0
+    },
+    {
+      "card_type": "card_event_red_ball_express_daybreak",
+      "count": 4,
+      "gold_card_count": 0,
+      "id": 12,
+      "recently_crafted_count": 0
+    },
+    {
+      "card_type": "card_event_reich_journey_daybreak",
+      "count": 4,
+      "gold_card_count": 0,
+      "id": 12,
+      "recently_crafted_count": 0
+    },
+    {
+      "card_type": "card_event_reinforcements_daybreak",
+      "count": 4,
+      "gold_card_count": 0,
+      "id": 12,
+      "recently_crafted_count": 0
+    },
+    {
+      "card_type": "card_event_rm_zara_daybreak",
+      "count": 4,
+      "gold_card_count": 0,
+      "id": 12,
+      "recently_crafted_count": 0
+    },
+    {
+      "card_type": "card_event_seize_supplies_daybreak",
+      "count": 4,
+      "gold_card_count": 0,
+      "id": 12,
+      "recently_crafted_count": 0
+    },
+    {
+      "card_type": "card_event_snow_reconnaissance_daybreak",
+      "count": 4,
+      "gold_card_count": 0,
+      "id": 12,
+      "recently_crafted_count": 0
+    },
+    {
+      "card_type": "card_event_snowstorm_daybreak",
+      "count": 4,
+      "gold_card_count": 0,
+      "id": 12,
+      "recently_crafted_count": 0
+    },
+    {
+      "card_type": "card_event_space_development_program_daybreak",
+      "count": 4,
+      "gold_card_count": 0,
+      "id": 12,
+      "recently_crafted_count": 0
+    },
+    {
+      "card_type": "card_event_spirit_of_the_winged_hussars_daybreak",
+      "count": 4,
+      "gold_card_count": 0,
+      "id": 12,
+      "recently_crafted_count": 0
+    },
+    {
+      "card_type": "card_event_spring_cold_daybreak",
+      "count": 4,
+      "gold_card_count": 0,
+      "id": 12,
+      "recently_crafted_count": 0
+    },
+    {
+      "card_type": "card_event_stand_firm_daybreak",
+      "count": 4,
+      "gold_card_count": 0,
+      "id": 12,
+      "recently_crafted_count": 0
+    },
+    {
+      "card_type": "card_event_step_by_step_daybreak",
+      "count": 4,
+      "gold_card_count": 0,
+      "id": 12,
+      "recently_crafted_count": 0
+    },
+    {
+      "card_type": "card_event_the_eve_daybreak",
+      "count": 4,
+      "gold_card_count": 0,
+      "id": 12,
+      "recently_crafted_count": 0
+    },
+    {
+      "card_type": "card_event_the_hunt_daybreak",
+      "count": 4,
+      "gold_card_count": 0,
+      "id": 12,
+      "recently_crafted_count": 0
+    },
+    {
+      "card_type": "card_event_turn_the_tide_daybreak",
+      "count": 4,
+      "gold_card_count": 0,
+      "id": 12,
+      "recently_crafted_count": 0
+    },
+    {
+      "card_type": "card_event_turncoat_daybreak",
+      "count": 4,
+      "gold_card_count": 0,
+      "id": 12,
+      "recently_crafted_count": 0
+    },
+    {
+      "card_type": "card_event_unfinished_mission_daybreak",
+      "count": 4,
+      "gold_card_count": 0,
+      "id": 12,
+      "recently_crafted_count": 0
+    },
+    {
+      "card_type": "card_event_uss_gambier_bay_daybreak",
+      "count": 4,
+      "gold_card_count": 0,
+      "id": 12,
+      "recently_crafted_count": 0
+    },
+    {
+      "card_type": "card_event_uss_nevada_daybreak",
+      "count": 4,
+      "gold_card_count": 0,
+      "id": 12,
+      "recently_crafted_count": 0
+    },
+    {
+      "card_type": "card_event_wedding_to_the_sea_daybreak",
+      "count": 4,
+      "gold_card_count": 0,
+      "id": 12,
+      "recently_crafted_count": 0
+    },
+    {
+      "card_type": "card_event_winter_supplies_daybreak",
+      "count": 4,
+      "gold_card_count": 0,
+      "id": 12,
+      "recently_crafted_count": 0
+    },
+    {
+      "card_type": "card_unit_a6m2_k_zero_trainer_daybreak",
+      "count": 4,
+      "gold_card_count": 0,
+      "id": 12,
+      "recently_crafted_count": 0
+    },
+    {
+      "card_type": "card_unit_a6m3_zero_22_daybreak",
+      "count": 4,
+      "gold_card_count": 0,
+      "id": 12,
+      "recently_crafted_count": 0
+    },
+    {
+      "card_type": "card_unit_a6m5_zero_52_daybreak",
+      "count": 4,
+      "gold_card_count": 0,
+      "id": 12,
+      "recently_crafted_count": 0
+    },
+    {
+      "card_type": "card_unit_a6m7_zero_62_daybreak",
+      "count": 4,
+      "gold_card_count": 0,
+      "id": 12,
+      "recently_crafted_count": 0
+    },
+    {
+      "card_type": "card_unit_assault_regiment_238th_daybreak",
+      "count": 4,
+      "gold_card_count": 0,
+      "id": 12,
+      "recently_crafted_count": 0
+    },
+    {
+      "card_type": "card_unit_battleaxe_division_daybreak",
+      "count": 4,
+      "gold_card_count": 0,
+      "id": 12,
+      "recently_crafted_count": 0
+    },
+    {
+      "card_type": "card_unit_bersaglieri_1st_daybreak",
+      "count": 4,
+      "gold_card_count": 0,
+      "id": 12,
+      "recently_crafted_count": 0
+    },
+    {
+      "card_type": "card_unit_bersaglieri_3rd_daybreak",
+      "count": 4,
+      "gold_card_count": 0,
+      "id": 12,
+      "recently_crafted_count": 0
+    },
+    {
+      "card_type": "card_unit_bofors_40mm_daybreak",
+      "count": 4,
+      "gold_card_count": 0,
+      "id": 12,
+      "recently_crafted_count": 0
+    },
+    {
+      "card_type": "card_unit_caribbean_regiment_daybreak",
+      "count": 4,
+      "gold_card_count": 0,
+      "id": 12,
+      "recently_crafted_count": 0
+    },
+    {
+      "card_type": "card_unit_chaffee_the_hunter_daybreak",
+      "count": 4,
+      "gold_card_count": 0,
+      "id": 12,
+      "recently_crafted_count": 0
+    },
+    {
+      "card_type": "card_unit_douglas_tbd_1a_daybreak",
+      "count": 4,
+      "gold_card_count": 0,
+      "id": 12,
+      "recently_crafted_count": 0
+    },
+    {
+      "card_type": "card_unit_edsons_raiders_daybreak",
+      "count": 4,
+      "gold_card_count": 0,
+      "id": 12,
+      "recently_crafted_count": 0
+    },
+    {
+      "card_type": "card_unit_fallschirmjager_6th_daybreak",
+      "count": 4,
+      "gold_card_count": 0,
+      "id": 12,
+      "recently_crafted_count": 0
+    },
+    {
+      "card_type": "card_unit_flak_38_2cm_daybreak",
+      "count": 4,
+      "gold_card_count": 0,
+      "id": 12,
+      "recently_crafted_count": 0
+    },
+    {
+      "card_type": "card_unit_fw_190_d_13_daybreak",
+      "count": 4,
+      "gold_card_count": 0,
+      "id": 12,
+      "recently_crafted_count": 0
+    },
+    {
+      "card_type": "card_unit_golden_talon_division_daybreak",
+      "count": 4,
+      "gold_card_count": 0,
+      "id": 12,
+      "recently_crafted_count": 0
+    },
+    {
+      "card_type": "card_unit_grenadier_division_1st_daybreak",
+      "count": 4,
+      "gold_card_count": 0,
+      "id": 12,
+      "recently_crafted_count": 0
+    },
+    {
+      "card_type": "card_unit_grossdeutschland_spw_daybreak",
+      "count": 4,
+      "gold_card_count": 0,
+      "id": 12,
+      "recently_crafted_count": 0
+    },
+    {
+      "card_type": "card_unit_guard_rifles_173rd_daybreak",
+      "count": 4,
+      "gold_card_count": 0,
+      "id": 12,
+      "recently_crafted_count": 0
+    },
+    {
+      "card_type": "card_unit_guard_rifles_5th_daybreak",
+      "count": 4,
+      "gold_card_count": 0,
+      "id": 12,
+      "recently_crafted_count": 0
+    },
+    {
+      "card_type": "card_unit_independent_mountain_brigade_daybreak",
+      "count": 4,
+      "gold_card_count": 0,
+      "id": 12,
+      "recently_crafted_count": 0
+    },
+    {
+      "card_type": "card_unit_independent_transport_2nd_daybreak",
+      "count": 4,
+      "gold_card_count": 0,
+      "id": 12,
+      "recently_crafted_count": 0
+    },
+    {
+      "card_type": "card_unit_infantry_138th_daybreak",
+      "count": 4,
+      "gold_card_count": 0,
+      "id": 12,
+      "recently_crafted_count": 0
+    },
+    {
+      "card_type": "card_unit_infantry_division_5th_daybreak",
+      "count": 4,
+      "gold_card_count": 0,
+      "id": 12,
+      "recently_crafted_count": 0
+    },
+    {
+      "card_type": "card_unit_infantry_regiment_21st_fi_daybreak",
+      "count": 4,
+      "gold_card_count": 0,
+      "id": 12,
+      "recently_crafted_count": 0
+    },
+    {
+      "card_type": "card_unit_infantry_regiment_21st_jp_daybreak",
+      "count": 4,
+      "gold_card_count": 0,
+      "id": 12,
+      "recently_crafted_count": 0
+    },
+    {
+      "card_type": "card_unit_infantry_regiment_283rd_daybreak",
+      "count": 4,
+      "gold_card_count": 0,
+      "id": 12,
+      "recently_crafted_count": 0
+    },
+    {
+      "card_type": "card_unit_infantry_regiment_674th_daybreak",
+      "count": 4,
+      "gold_card_count": 0,
+      "id": 12,
+      "recently_crafted_count": 0
+    },
+    {
+      "card_type": "card_unit_infantry_regiment_69th_daybreak",
+      "count": 4,
+      "gold_card_count": 0,
+      "id": 12,
+      "recently_crafted_count": 0
+    },
+    {
+      "card_type": "card_unit_lowland_division_52nd_daybreak",
+      "count": 4,
+      "gold_card_count": 0,
+      "id": 12,
+      "recently_crafted_count": 0
+    },
+    {
+      "card_type": "card_unit_m3a3_pl_daybreak",
+      "count": 4,
+      "gold_card_count": 0,
+      "id": 12,
+      "recently_crafted_count": 0
+    },
+    {
+      "card_type": "card_unit_m4a1_76w_daybreak",
+      "count": 4,
+      "gold_card_count": 0,
+      "id": 12,
+      "recently_crafted_count": 0
+    },
+    {
+      "card_type": "card_unit_m4a3_e8_daybreak",
+      "count": 4,
+      "gold_card_count": 0,
+      "id": 12,
+      "recently_crafted_count": 0
+    },
+    {
+      "card_type": "card_unit_marines_29th_daybreak",
+      "count": 4,
+      "gold_card_count": 0,
+      "id": 12,
+      "recently_crafted_count": 0
+    },
+    {
+      "card_type": "card_unit_medical_battalion_302nd_daybreak",
+      "count": 4,
+      "gold_card_count": 0,
+      "id": 12,
+      "recently_crafted_count": 0
+    },
+    {
+      "card_type": "card_unit_mistel_2_daybreak",
+      "count": 4,
+      "gold_card_count": 0,
+      "id": 12,
+      "recently_crafted_count": 0
+    },
+    {
+      "card_type": "card_unit_oder_volkssturm_daybreak",
+      "count": 4,
+      "gold_card_count": 0,
+      "id": 12,
+      "recently_crafted_count": 0
+    },
+    {
+      "card_type": "card_unit_p_38j_lightning_fr_daybreak",
+      "count": 4,
+      "gold_card_count": 0,
+      "id": 12,
+      "recently_crafted_count": 0
+    },
+    {
+      "card_type": "card_unit_panzer_iv_f2_desert_daybreak",
+      "count": 4,
+      "gold_card_count": 0,
+      "id": 12,
+      "recently_crafted_count": 0
+    },
+    {
+      "card_type": "card_unit_panzergrenadier_6th_daybreak",
+      "count": 4,
+      "gold_card_count": 0,
+      "id": 12,
+      "recently_crafted_count": 0
+    },
+    {
+      "card_type": "card_unit_parachute_infantry_513th_daybreak",
+      "count": 4,
+      "gold_card_count": 0,
+      "id": 12,
+      "recently_crafted_count": 0
+    },
+    {
+      "card_type": "card_unit_pe_8_daybreak",
+      "count": 4,
+      "gold_card_count": 0,
+      "id": 12,
+      "recently_crafted_count": 0
+    },
+    {
+      "card_type": "card_unit_polish_independent_parachute_brigade_1st_daybreak",
+      "count": 4,
+      "gold_card_count": 0,
+      "id": 12,
+      "recently_crafted_count": 0
+    },
+    {
+      "card_type": "card_unit_ranger_battalion_1st_daybreak",
+      "count": 4,
+      "gold_card_count": 0,
+      "id": 12,
+      "recently_crafted_count": 0
+    },
+    {
+      "card_type": "card_unit_renault_r35_pl_daybreak",
+      "count": 4,
+      "gold_card_count": 0,
+      "id": 12,
+      "recently_crafted_count": 0
+    },
+    {
+      "card_type": "card_unit_rifle_regiment_44th_daybreak",
+      "count": 4,
+      "gold_card_count": 0,
+      "id": 12,
+      "recently_crafted_count": 0
+    },
+    {
+      "card_type": "card_unit_rifle_regiment_494th_daybreak",
+      "count": 4,
+      "gold_card_count": 0,
+      "id": 12,
+      "recently_crafted_count": 0
+    },
+    {
+      "card_type": "card_unit_sdkfz_234_2_daybreak",
+      "count": 4,
+      "gold_card_count": 0,
+      "id": 12,
+      "recently_crafted_count": 0
+    },
+    {
+      "card_type": "card_unit_sherman_mk_ii_daybreak",
+      "count": 4,
+      "gold_card_count": 0,
+      "id": 12,
+      "recently_crafted_count": 0
+    },
+    {
+      "card_type": "card_unit_spitfire_mk_ix_fr_daybreak",
+      "count": 4,
+      "gold_card_count": 0,
+      "id": 12,
+      "recently_crafted_count": 0
+    },
+    {
+      "card_type": "card_unit_spitfire_mk_vb_daybreak",
+      "count": 4,
+      "gold_card_count": 0,
+      "id": 12,
+      "recently_crafted_count": 0
+    },
+    {
+      "card_type": "card_unit_t_34_85_pl_daybreak",
+      "count": 4,
+      "gold_card_count": 0,
+      "id": 12,
+      "recently_crafted_count": 0
+    },
+    {
+      "card_type": "card_unit_tauchpanzer_iii_g_daybreak",
+      "count": 4,
+      "gold_card_count": 0,
+      "id": 12,
+      "recently_crafted_count": 0
+    },
+    {
+      "card_type": "card_unit_walking_stuka_daybreak",
+      "count": 4,
+      "gold_card_count": 0,
+      "id": 12,
+      "recently_crafted_count": 0
+    },
+    {
+      "card_type": "card_unit_zis_3_daybreak",
+      "count": 4,
+      "gold_card_count": 0,
+      "id": 12,
+      "recently_crafted_count": 0
+    },
+    {
+      "card_type": "card_unit_xp_80_lulu_belle_daybreak",
+      "count": 4,
+      "gold_card_count": 0,
+      "id": 12,
+      "recently_crafted_count": 0
     }
   ],
   "new_cards": []

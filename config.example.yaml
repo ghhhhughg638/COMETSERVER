@@ -7,7 +7,7 @@ http_server:
   do_name: 127.0.0.1:5231
 game:
   version:
-  - Comet 4.2.0
+  - Comet 4.7.5
 database:
   path: data/comet.db
 jwt:
